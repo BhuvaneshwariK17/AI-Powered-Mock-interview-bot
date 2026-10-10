@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI-Powered Mock Interview Bot</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="container">
+    <section class="card" id="setup">
+      <h1>AI-Powered Mock Interview Bot</h1>
+      <label>Interview Type</label>
+      <select id="interviewType">
+        <option value="CS">CS</option>
+        <option value="HR">HR</option>
+        <option value="Technical">Technical</option>
+      </select>
+
+      <label id="domainLabel">Domain</label>
+      <select id="domain">
+        <option value="General Computer Science">General Computer Science</option>
+      </select>
+
+      <button id="startBtn">Start Interview</button>
+      <p id="setupStatus" class="status"></p>
+    </section>
+
+    <section class="card hidden" id="interview">
+      <div class="topline">
+        <span id="progress">Question 1 of 5</span>
+        <span id="mode"></span>
+      </div>
+
+      <h2 id="question"></h2>
+      <textarea id="answer" rows="8" placeholder="Type your answer here..."></textarea>
+      <button id="submitBtn">Submit Answer</button>
+      <p id="answerStatus" class="status"></p>
+
+      <div id="result" class="result hidden">
+        <h3>AI Evaluation</h3>
+        <p><strong>Score:</strong> <span id="score"></span>/10 &nbsp; | &nbsp; <strong>Rating:</strong> <span id="rating"></span></p>
+        <p><strong>Why this score?</strong> <span id="feedback"></span></p>
+
+        <div class="evaluation-grid">
+          <div>
+            <h4>Strengths</h4>
+            <ul id="strength"></ul>
+          </div>
+          <div>
+            <h4>Concepts You Demonstrated</h4>
+            <ul id="covered"></ul>
+          </div>
+          <div>
+            <h4>Missing / Incorrect Concepts</h4>
+            <ul id="missing"></ul>
+          </div>
+          <div>
+            <h4>How to Improve</h4>
+            <ul id="suggestion"></ul>
+          </div>
+        </div>
+
+        <div class="tip"><strong>Interview Tip:</strong> <span id="tip"></span></div>
+        <button id="nextBtn">Next Question</button>
+      </div>
+    </section>
+
+    <section class="card hidden" id="final">
+      <h2>Interview Completed</h2>
+      <p class="finalScore">Average Score: <span id="average"></span>/10</p>
+      <p id="finalMessage"></p>
+
+      <div class="evaluation-grid final-grid">
+        <div>
+          <h4>Overall Strengths</h4>
+          <ul id="finalStrengths"></ul>
+        </div>
+        <div>
+          <h4>Concepts to Improve</h4>
+          <ul id="finalMissing"></ul>
+        </div>
+        <div>
+          <h4>Action Plan</h4>
+          <ul id="finalSuggestions"></ul>
+        </div>
+      </div>
+
+      <button onclick="location.reload()">Start New Interview</button>
+    </section>
+  </main>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

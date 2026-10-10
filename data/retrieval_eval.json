@@ -1,0 +1,82 @@
+[
+  {
+    "query": "Java inheritance and parent child classes",
+    "interview_type": "Technical",
+    "domain": "Java",
+    "relevant_ids": [
+      "TECH-003"
+    ]
+  },
+  {
+    "query": "Python dictionary key value mapping",
+    "interview_type": "Technical",
+    "domain": "Python",
+    "relevant_ids": [
+      "TECH-011"
+    ]
+  },
+  {
+    "query": "SQL filtering groups after GROUP BY",
+    "interview_type": "Technical",
+    "domain": "SQL",
+    "relevant_ids": [
+      "TECH-016"
+    ]
+  },
+  {
+    "query": "binary search time complexity",
+    "interview_type": "Technical",
+    "domain": "DSA",
+    "relevant_ids": [
+      "TECH-021"
+    ]
+  },
+  {
+    "query": "stack versus queue LIFO FIFO",
+    "interview_type": "Technical",
+    "domain": "DSA",
+    "relevant_ids": [
+      "TECH-022"
+    ]
+  },
+  {
+    "query": "tell me about yourself introduction skills",
+    "interview_type": "HR",
+    "domain": "General HR",
+    "relevant_ids": [
+      "HR-001"
+    ]
+  },
+  {
+    "query": "handling pressure and deadlines",
+    "interview_type": "HR",
+    "domain": "General HR",
+    "relevant_ids": [
+      "HR-009"
+    ]
+  },
+  {
+    "query": "team conflict communication solution",
+    "interview_type": "HR",
+    "domain": "General HR",
+    "relevant_ids": [
+      "HR-006"
+    ]
+  },
+  {
+    "query": "what is a process in operating systems",
+    "interview_type": "CS",
+    "domain": "General Computer Science",
+    "relevant_ids": [
+      "CS-011"
+    ]
+  },
+  {
+    "query": "TCP UDP reliable connection",
+    "interview_type": "CS",
+    "domain": "General Computer Science",
+    "relevant_ids": [
+      "CS-017"
+    ]
+  }
+]
