@@ -3,92 +3,786 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AI-Powered Mock Interview Bot</title>
+  <title>PrepAI — AI-Powered Mock Interview & Placement Portal</title>
+  <meta name="description" content="AI-Powered Mock Interview Platform for Students. Practice CS Fundamentals, Technical Programming, and HR Behavioral interviews with real-time AI evaluation, growth analytics, and personalized feedback.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
-<body>
-  <main class="container">
-    <section class="card" id="setup">
-      <h1>AI-Powered Mock Interview Bot</h1>
-      <label>Interview Type</label>
-      <select id="interviewType">
-        <option value="CS">CS</option>
-        <option value="HR">HR</option>
-        <option value="Technical">Technical</option>
-      </select>
+<body class="theme-dark">
+  <!-- Top Navigation Bar -->
+  <header class="app-header">
+    <div class="header-container">
+      <div class="brand">
+        <div class="brand-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z"></path>
+            <path d="M16 14v1a4 4 0 0 1-8 0v-1"></path>
+            <path d="M12 19v3"></path>
+            <path d="M8 22h8"></path>
+            <path d="M4 11v1a8 8 0 0 0 16 0v-1"></path>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">PrepAI</span>
+          <span class="brand-subtitle">Mock Interview & Placement Portal</span>
+        </div>
+      </div>
 
-      <label id="domainLabel">Domain</label>
-      <select id="domain">
-        <option value="General Computer Science">General Computer Science</option>
-      </select>
+      <!-- Navigation Tabs -->
+      <nav class="nav-tabs" aria-label="Main Navigation">
+        <button class="nav-tab active" data-tab="dashboardTab" id="tabBtnDashboard">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9"></rect><rect x="14" y="3" width="7" height="5"></rect><rect x="14" y="12" width="7" height="9"></rect><rect x="3" y="16" width="7" height="5"></rect></svg>
+          Dashboard
+        </button>
+        <button class="nav-tab" data-tab="interviewTab" id="tabBtnInterview">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8"></polygon></svg>
+          Mock Interview
+        </button>
+        <button class="nav-tab" data-tab="profileTab" id="tabBtnProfile">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+          Student Profile
+        </button>
+      </nav>
 
-      <button id="startBtn">Start Interview</button>
-      <p id="setupStatus" class="status"></p>
+      <!-- Right Header Actions -->
+      <div class="header-actions">
+        <!-- Theme Toggle -->
+        <button id="themeToggleBtn" class="icon-btn" title="Toggle Theme" aria-label="Toggle Light/Dark Theme">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+
+        <!-- Current Student User Pill / Switcher -->
+        <div class="user-pill" id="userPill" title="Click to view student account">
+          <div class="user-avatar" id="navUserAvatar">ST</div>
+          <div class="user-details">
+            <span class="user-name" id="navUserName">Loading Student...</span>
+            <span class="user-role" id="navUserRole">SDE Aspirant</span>
+          </div>
+          <button id="switchUserBtn" class="pill-btn" title="Switch or Log In as another Student">Switch</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="main-wrapper">
+    <!-- TAB 1: STUDENT DASHBOARD -->
+    <section id="dashboardTab" class="tab-pane active">
+      <!-- Welcome & Readiness Banner -->
+      <div class="hero-banner">
+        <div class="hero-content">
+          <div class="greeting-badge">
+            <span class="pulse-dot"></span>
+            <span id="ragStatusBadge">RAG Knowledge Base: Ready (300 Questions)</span>
+          </div>
+          <h1 class="hero-title">Welcome back, <span id="dashGreetingName">Student</span>! 👋</h1>
+          <p class="hero-subtext" id="dashGreetingSub">
+            Your personalized placement interview performance dashboard. Track tests, analyze growth, and sharpen your technical & behavioral answers.
+          </p>
+          <div class="hero-cta-row">
+            <button class="btn btn-primary" id="dashStartInterviewBtn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+              Start New Mock Interview
+            </button>
+            <button class="btn btn-secondary" id="dashEditProfileBtn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path></svg>
+              Edit Profile & Goals
+            </button>
+          </div>
+        </div>
+
+        <!-- Placement Readiness Score Gauge -->
+        <div class="readiness-card">
+          <div class="gauge-wrapper">
+            <svg class="progress-ring" width="140" height="140" viewBox="0 0 140 140">
+              <circle class="ring-bg" cx="70" cy="70" r="58" stroke-width="12"></circle>
+              <circle class="ring-fill" id="readinessRing" cx="70" cy="70" r="58" stroke-width="12"></circle>
+            </svg>
+            <div class="gauge-center">
+              <span class="gauge-value" id="readinessVal">0%</span>
+              <span class="gauge-label">Readiness</span>
+            </div>
+          </div>
+          <div class="readiness-desc">
+            <h4 id="readinessStatus">Evaluating Readiness...</h4>
+            <p id="readinessNote">Based on consistency, score average, and domain coverage.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- KEY METRICS ROW (Requested: Number of Tests Taken, Average Score, Growth Percentage) -->
+      <div class="stats-grid">
+        <!-- 1. Number of Tests Taken -->
+        <div class="stat-card">
+          <div class="stat-icon-wrapper icon-tests">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+          </div>
+          <div class="stat-info">
+            <span class="stat-label">Number of Tests Taken</span>
+            <div class="stat-value-row">
+              <span class="stat-number" id="statTestsTaken">0</span>
+              <span class="stat-subtext">Completed</span>
+            </div>
+            <div class="stat-footer" id="statTestsBreakdown">
+              <span>0 CS</span> &bull; <span>0 Tech</span> &bull; <span>0 HR</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Average Score -->
+        <div class="stat-card">
+          <div class="stat-icon-wrapper icon-score">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>
+          </div>
+          <div class="stat-info">
+            <span class="stat-label">Average Score</span>
+            <div class="stat-value-row">
+              <span class="stat-number" id="statAverageScore">0.0</span>
+              <span class="stat-max">/10</span>
+              <span class="rating-badge" id="statRatingBadge">N/A</span>
+            </div>
+            <div class="stat-footer">
+              <span id="statScorePct">0% accuracy rate across answers</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Growth Percentage -->
+        <div class="stat-card">
+          <div class="stat-icon-wrapper icon-growth">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
+          </div>
+          <div class="stat-info">
+            <span class="stat-label">Growth Percentage</span>
+            <div class="stat-value-row">
+              <span class="stat-number" id="statGrowthPct">0.0%</span>
+              <span class="trend-chip neutral" id="statGrowthChip">● No Tests Yet</span>
+            </div>
+            <div class="stat-footer">
+              <span id="statGrowthNote">Baseline performance vs recent interviews</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Questions Practiced -->
+        <div class="stat-card">
+          <div class="stat-icon-wrapper icon-questions">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+          </div>
+          <div class="stat-info">
+            <span class="stat-label">Questions Evaluated</span>
+            <div class="stat-value-row">
+              <span class="stat-number" id="statQuestionsPracticed">0</span>
+              <span class="stat-subtext">Detailed Feedback</span>
+            </div>
+            <div class="stat-footer">
+              <span>RAG instant match + Gemma LLM analysis</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ANALYTICS ROW: Performance Progression Chart & Student Profile Card -->
+      <div class="dashboard-grid">
+        <!-- Interactive Growth Chart -->
+        <div class="card chart-card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Score Progression & Growth Trend</h3>
+              <p class="card-subtitle">Visual timeline of mock interview scores over time</p>
+            </div>
+            <div class="chart-legend">
+              <span class="legend-item"><span class="legend-dot dot-score"></span> Test Score</span>
+              <span class="legend-item"><span class="legend-dot dot-target"></span> Target (8.0)</span>
+            </div>
+          </div>
+          <div class="chart-container">
+            <canvas id="growthChart" width="600" height="240"></canvas>
+            <div id="chartEmptyMessage" class="chart-empty hidden">
+              <p>No mock interview data yet. Take your first test to see your score progression!</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Student Profile Snippet Card -->
+        <div class="card profile-snippet-card">
+          <div class="card-header">
+            <h3 class="card-title">Candidate Profile</h3>
+            <button class="link-btn" id="snippetEditBtn">Edit Profile</button>
+          </div>
+          <div class="profile-hero">
+            <div class="profile-big-avatar" id="profAvatar">ST</div>
+            <div class="profile-primary">
+              <h4 id="profName">Student Name</h4>
+              <p class="prof-tag" id="profTargetRole">Software Development Engineer</p>
+              <p class="prof-institution" id="profCollege">University / College</p>
+            </div>
+          </div>
+          <div class="profile-meta-list">
+            <div class="meta-item">
+              <span class="meta-label">Graduation Year:</span>
+              <span class="meta-value" id="profGradYear">2026</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Email:</span>
+              <span class="meta-value" id="profEmail">student@university.edu</span>
+            </div>
+          </div>
+          <div class="profile-skills-block">
+            <span class="meta-label">Target Companies:</span>
+            <div class="tags-container" id="profCompanies">
+              <span class="tag">Google</span>
+              <span class="tag">Microsoft</span>
+              <span class="tag">Amazon</span>
+            </div>
+          </div>
+          <div class="profile-skills-block">
+            <span class="meta-label">Core Skills:</span>
+            <div class="tags-container" id="profSkills">
+              <span class="tag">Data Structures</span>
+              <span class="tag">Java</span>
+              <span class="tag">Python</span>
+              <span class="tag">SQL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DOMAIN PROFICIENCY BREAKDOWN -->
+      <div class="card domain-card">
+        <div class="card-header">
+          <div>
+            <h3 class="card-title">Domain Mastery & Topic Performance</h3>
+            <p class="card-subtitle">Performance breakdown across Computer Science, Technical Domains, and HR</p>
+          </div>
+          <span class="badge badge-info">6 Practice Tracks</span>
+        </div>
+        <div class="domain-grid" id="domainGrid">
+          <!-- Populated dynamically by JS -->
+          <div class="domain-item">
+            <div class="domain-header">
+              <span class="domain-name">☕ Java Programming</span>
+              <span class="domain-score" id="domScore-Java">Not Tested</span>
+            </div>
+            <div class="progress-bar-bg"><div class="progress-bar-fill" id="domFill-Java" style="width: 0%;"></div></div>
+          </div>
+          <div class="domain-item">
+            <div class="domain-header">
+              <span class="domain-name">🐍 Python</span>
+              <span class="domain-score" id="domScore-Python">Not Tested</span>
+            </div>
+            <div class="progress-bar-bg"><div class="progress-bar-fill" id="domFill-Python" style="width: 0%;"></div></div>
+          </div>
+          <div class="domain-item">
+            <div class="domain-header">
+              <span class="domain-name">🗄️ SQL & Databases</span>
+              <span class="domain-score" id="domScore-SQL">Not Tested</span>
+            </div>
+            <div class="progress-bar-bg"><div class="progress-bar-fill" id="domFill-SQL" style="width: 0%;"></div></div>
+          </div>
+          <div class="domain-item">
+            <div class="domain-header">
+              <span class="domain-name">🌲 Data Structures & Algorithms</span>
+              <span class="domain-score" id="domScore-DSA">Not Tested</span>
+            </div>
+            <div class="progress-bar-bg"><div class="progress-bar-fill" id="domFill-DSA" style="width: 0%;"></div></div>
+          </div>
+          <div class="domain-item">
+            <div class="domain-header">
+              <span class="domain-name">💻 CS Fundamentals (OS/CN/DBMS)</span>
+              <span class="domain-score" id="domScore-CS">Not Tested</span>
+            </div>
+            <div class="progress-bar-bg"><div class="progress-bar-fill" id="domFill-CS" style="width: 0%;"></div></div>
+          </div>
+          <div class="domain-item">
+            <div class="domain-header">
+              <span class="domain-name">🤝 HR & Behavioral</span>
+              <span class="domain-score" id="domScore-HR">Not Tested</span>
+            </div>
+            <div class="progress-bar-bg"><div class="progress-bar-fill" id="domFill-HR" style="width: 0%;"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RECENT TEST HISTORY TABLE -->
+      <div class="card history-card">
+        <div class="card-header">
+          <div>
+            <h3 class="card-title">Recent Mock Interview Sessions</h3>
+            <p class="card-subtitle">Review previous test scores, interview dates, and detailed question breakdowns</p>
+          </div>
+          <div class="table-actions">
+            <button class="btn btn-sm btn-outline danger" id="resetHistoryBtn" title="Clear test history for this student">Reset History</button>
+          </div>
+        </div>
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Test ID</th>
+                <th>Date & Time</th>
+                <th>Track & Domain</th>
+                <th>Questions</th>
+                <th>Avg Score</th>
+                <th>Rating</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="historyTableBody">
+              <!-- Dynamically populated -->
+            </tbody>
+          </table>
+        </div>
+      </div>
     </section>
 
-    <section class="card hidden" id="interview">
-      <div class="topline">
-        <span id="progress">Question 1 of 5</span>
-        <span id="mode"></span>
-      </div>
+    <!-- TAB 2: MOCK INTERVIEW ARENA -->
+    <section id="interviewTab" class="tab-pane">
+      <!-- SETUP STEP -->
+      <section class="card config-card" id="setup">
+        <div class="card-header-clean">
+          <div class="badge badge-primary">Step 1 of 3 &bull; Configuration</div>
+          <h2 class="section-title">Configure Your Mock Interview</h2>
+          <p class="section-subtitle">
+            Choose your interview track, target technical domain, and practice preferences. The system uses semantic RAG to select 5 targeted placement questions.
+          </p>
+        </div>
 
-      <h2 id="question"></h2>
-      <textarea id="answer" rows="8" placeholder="Type your answer here..."></textarea>
-      <button id="submitBtn">Submit Answer</button>
-      <p id="answerStatus" class="status"></p>
+        <div class="config-grid">
+          <div class="form-group">
+            <label for="interviewType">Interview Track</label>
+            <select id="interviewType" class="form-control">
+              <option value="CS">Computer Science Fundamentals (OS, CN, DBMS)</option>
+              <option value="Technical">Technical Programming & Problem Solving</option>
+              <option value="HR">HR, Cultural & Behavioral Fit (STAR Method)</option>
+            </select>
+            <span class="field-hint">Select the focus area for this interview session.</span>
+          </div>
 
-      <div id="result" class="result hidden">
-        <h3>AI Evaluation</h3>
-        <p><strong>Score:</strong> <span id="score"></span>/10 &nbsp; | &nbsp; <strong>Rating:</strong> <span id="rating"></span></p>
-        <p><strong>Why this score?</strong> <span id="feedback"></span></p>
+          <div class="form-group">
+            <label for="domain" id="domainLabel">Domain / Technology</label>
+            <select id="domain" class="form-control">
+              <option value="General Computer Science">General Computer Science</option>
+            </select>
+            <span class="field-hint">Specific language or topic domain.</span>
+          </div>
 
-        <div class="evaluation-grid">
-          <div>
-            <h4>Strengths</h4>
-            <ul id="strength"></ul>
+          <div class="form-group">
+            <label for="interviewRound">Interview Round / Level</label>
+            <select id="interviewRound" class="form-control">
+              <option value="Round 1: Technical Screening">Round 1: Campus Technical Screening</option>
+              <option value="Round 2: Technical Deep Dive">Round 2: Technical Deep Dive</option>
+              <option value="Round 3: Final Placement">Round 3: Final Placement / Behavioral</option>
+            </select>
+            <span class="field-hint">Simulate real multi-stage company hiring rounds.</span>
           </div>
-          <div>
-            <h4>Concepts You Demonstrated</h4>
-            <ul id="covered"></ul>
-          </div>
-          <div>
-            <h4>Missing / Incorrect Concepts</h4>
-            <ul id="missing"></ul>
-          </div>
-          <div>
-            <h4>How to Improve</h4>
-            <ul id="suggestion"></ul>
+
+          <div class="form-group">
+            <label for="answerModeSelect">Response Mode</label>
+            <select id="answerModeSelect" class="form-control">
+              <option value="both">Speech (Mic Voice) + Keyboard Typing</option>
+              <option value="text">Keyboard Typing Only</option>
+            </select>
+            <span class="field-hint">You can use your microphone to speak your answer just like in a live interview!</span>
           </div>
         </div>
 
-        <div class="tip"><strong>Interview Tip:</strong> <span id="tip"></span></div>
-        <button id="nextBtn">Next Question</button>
-      </div>
+        <div class="config-action-row">
+          <button id="startBtn" class="btn btn-primary btn-lg">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+            Start 5-Question Interview
+          </button>
+          <p id="setupStatus" class="status"></p>
+        </div>
+      </section>
+
+      <!-- ACTIVE INTERVIEW STEP -->
+      <section class="card interview-card hidden" id="interview">
+        <div class="interview-topline">
+          <div class="progress-stepper">
+            <span class="step-badge" id="progress">Question 1 of 5</span>
+            <div class="stepper-dots" id="stepperDots">
+              <span class="dot active"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+          </div>
+          <div class="interview-timer">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            <span id="questionTimer">00:00</span>
+          </div>
+        </div>
+
+        <!-- Question Display -->
+        <div class="question-container">
+          <div class="question-meta">
+            <span class="concept-chip" id="qConceptChip">Computer Science Core</span>
+            <span class="q-difficulty">Placement Question</span>
+          </div>
+          <h2 id="question" class="question-heading">Loading question...</h2>
+          <div class="answer-guidance">
+            <strong>Candidate Tip:</strong> Explain definitions clearly, structure with key bullet points, and provide an illustrative example.
+          </div>
+        </div>
+
+        <!-- Answer Workspace -->
+        <div class="answer-workspace">
+          <div class="textarea-header">
+            <label for="answer">Your Interview Answer:</label>
+            <div class="textarea-controls">
+              <!-- Voice Microphone Button -->
+              <button type="button" class="mic-btn" id="voiceMicBtn" title="Speak your answer using Microphone">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><line x1="12" y1="19" x2="12" y2="22"></line></svg>
+                <span id="micBtnText">Speak Answer</span>
+              </button>
+              <span class="word-counter" id="wordCount">0 words</span>
+            </div>
+          </div>
+          <textarea id="answer" rows="8" placeholder="Type or speak your answer here. Provide a well-structured technical or behavioral response..."></textarea>
+          <div class="workspace-actions">
+            <button id="submitBtn" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+              Submit Answer for Evaluation
+            </button>
+            <button type="button" class="btn btn-ghost" id="clearAnswerBtn">Clear</button>
+            <p id="answerStatus" class="status-msg"></p>
+          </div>
+        </div>
+
+        <!-- Evaluation Results Card -->
+        <div id="result" class="result-container hidden">
+          <div class="result-header">
+            <div class="score-ring-wrap">
+              <div class="score-circle">
+                <span class="score-num" id="score">0</span>
+                <span class="score-denom">/10</span>
+              </div>
+            </div>
+            <div class="score-summary">
+              <div class="rating-row">
+                <span class="rating-label">Performance Rating:</span>
+                <span class="rating-pill" id="rating">Developing</span>
+              </div>
+              <p class="score-feedback" id="feedback">Evaluating your response...</p>
+            </div>
+          </div>
+
+          <div class="evaluation-grid">
+            <div class="eval-card strengths-card">
+              <h4>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                Demonstrated Strengths
+              </h4>
+              <ul id="strength"></ul>
+            </div>
+
+            <div class="eval-card covered-card">
+              <h4>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 11 12 14 22 4"></polyline><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg>
+                Key Concepts Covered
+              </h4>
+              <ul id="covered"></ul>
+            </div>
+
+            <div class="eval-card missing-card">
+              <h4>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                Missing / Gaps to Clarify
+              </h4>
+              <ul id="missing"></ul>
+            </div>
+
+            <div class="eval-card suggestions-card">
+              <h4>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4"></path><path d="M12 18v4"></path><path d="M4.93 4.93l2.83 2.83"></path><path d="M16.24 16.24l2.83 2.83"></path><path d="M2 12h4"></path><path d="M18 12h4"></path><path d="M4.93 19.07l2.83-2.83"></path><path d="M16.24 7.76l2.83-2.83"></path></svg>
+                How to Make it Interview-Ready
+              </h4>
+              <ul id="suggestion"></ul>
+            </div>
+          </div>
+
+          <div class="tip-card">
+            <span class="tip-icon">💡</span>
+            <div class="tip-content">
+              <strong>Interviewer's Pro Tip:</strong>
+              <span id="tip">Use a structured framework: Definition → Core Concept → Real Example → Performance/Edge-case.</span>
+            </div>
+          </div>
+
+          <div class="next-action-row">
+            <button id="nextBtn" class="btn btn-primary btn-lg">
+              Proceed to Next Question
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- FINAL INTERVIEW COMPLETION & REPORT -->
+      <section class="card final-card hidden" id="final">
+        <div class="final-header">
+          <div class="celebration-badge">🎉 Mock Interview Completed</div>
+          <h2 class="final-title">Performance Summary & Assessment</h2>
+          <div class="final-score-display">
+            <span class="score-big" id="average">0.0</span>
+            <span class="score-sub">/ 10 Overall Average</span>
+          </div>
+          <p id="finalMessage" class="final-message"></p>
+        </div>
+
+        <div class="evaluation-grid final-grid">
+          <div class="eval-card strengths-card">
+            <h4>🌟 Overall Strengths Identified</h4>
+            <ul id="finalStrengths"></ul>
+          </div>
+          <div class="eval-card missing-card">
+            <h4>⚠️ Key Concepts to Review Before Placement</h4>
+            <ul id="finalMissing"></ul>
+          </div>
+          <div class="eval-card suggestions-card">
+            <h4>🚀 Recommended 3-Step Action Plan</h4>
+            <ul id="finalSuggestions"></ul>
+          </div>
+        </div>
+
+        <!-- QUESTION-BY-QUESTION DETAILED REVIEW (Requested by user) -->
+        <div class="test-review-container">
+          <div class="review-header-row">
+            <h3>Detailed Question-by-Question Review</h3>
+            <p>Review each question from this interview, your submitted answers, concepts demonstrated, and targeted suggestions:</p>
+          </div>
+          <div id="finalQuestionsReview" class="final-questions-review-list">
+            <!-- Dynamically populated with all 5 questions, student answers, and evaluations -->
+          </div>
+        </div>
+
+        <div class="final-actions">
+          <button class="btn btn-primary" id="finalNewInterviewBtn">Start Another Interview</button>
+          <button class="btn btn-secondary" id="finalViewDashboardBtn">View Updated Dashboard</button>
+        </div>
+      </section>
     </section>
 
-    <section class="card hidden" id="final">
-      <h2>Interview Completed</h2>
-      <p class="finalScore">Average Score: <span id="average"></span>/10</p>
-      <p id="finalMessage"></p>
+    <!-- STUDENT PROFILE & SETTINGS -->
+    <section id="profileTab" class="tab-pane">
+      <div class="card profile-full-card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Student Profile & Placement Goals</h2>
+            <p class="card-subtitle">Manage your candidate information, target companies, and practice preferences</p>
+          </div>
+          <button class="btn btn-primary" id="saveProfileBtn">Save Profile Changes</button>
+        </div>
 
-      <div class="evaluation-grid final-grid">
-        <div>
-          <h4>Overall Strengths</h4>
-          <ul id="finalStrengths"></ul>
-        </div>
-        <div>
-          <h4>Concepts to Improve</h4>
-          <ul id="finalMissing"></ul>
-        </div>
-        <div>
-          <h4>Action Plan</h4>
-          <ul id="finalSuggestions"></ul>
+        <form id="profileForm" class="profile-form">
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="formProfName">Full Name</label>
+              <input type="text" id="formProfName" class="form-control" required placeholder="e.g. Alex Johnson">
+            </div>
+            <div class="form-group">
+              <label for="formProfEmail">Email Address</label>
+              <input type="email" id="formProfEmail" class="form-control" required placeholder="e.g. student@college.edu">
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="formProfCollege">College / University</label>
+              <input type="text" id="formProfCollege" class="form-control" placeholder="e.g. State Institute of Technology">
+            </div>
+            <div class="form-group">
+              <label for="formProfDegree">Degree & Major</label>
+              <input type="text" id="formProfDegree" class="form-control" placeholder="e.g. B.Tech Computer Science & Engineering">
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="formProfGradYear">Graduation Year</label>
+              <input type="text" id="formProfGradYear" class="form-control" placeholder="e.g. 2026">
+            </div>
+            <div class="form-group">
+              <label for="formProfTargetRole">Target Role</label>
+              <input type="text" id="formProfTargetRole" class="form-control" placeholder="e.g. Software Development Engineer (SDE-1)">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="formProfCompanies">Target Companies (comma-separated)</label>
+            <input type="text" id="formProfCompanies" class="form-control" placeholder="e.g. Google, Microsoft, Amazon, Infosys, TCS">
+          </div>
+
+          <div class="form-group">
+            <label for="formProfSkills">Key Technical Skills (comma-separated)</label>
+            <input type="text" id="formProfSkills" class="form-control" placeholder="e.g. Data Structures, Algorithms, Java, Python, SQL, DBMS">
+          </div>
+
+          <div class="form-group">
+            <label for="formProfBio">Professional Bio / Summary</label>
+            <textarea id="formProfBio" class="form-control" rows="3" placeholder="Brief summary of your academic background and interview preparation goals..."></textarea>
+          </div>
+
+          <p id="profileSaveStatus" class="status-msg"></p>
+        </form>
+
+        <div class="account-danger-zone">
+          <h3>Account & Data Controls</h3>
+          <p>Any student can switch accounts or reset their test records at any time.</p>
+          <div class="danger-btn-row">
+            <button class="btn btn-outline" id="profileSwitchBtn">Switch to Another Student Account</button>
+            <button class="btn btn-outline danger" id="profileClearHistoryBtn">Clear My Mock Test History</button>
+          </div>
         </div>
       </div>
 
-      <button onclick="location.reload()">Start New Interview</button>
+      <!-- PERFORMANCE & DOMAIN MASTERY CARD IN PROFILE TAB -->
+      <div class="card domain-card" style="margin-top: 24px;">
+        <div class="card-header">
+          <div>
+            <h3 class="card-title">Candidate Domain Mastery & Topic Performance</h3>
+            <p class="card-subtitle">Real-time mastery across Computer Science, Technical Domains, and HR with respect to your profile</p>
+          </div>
+          <span class="badge badge-info">6 Practice Tracks</span>
+        </div>
+        <div class="domain-grid">
+          <div class="domain-item">
+            <div class="domain-header">
+              <span class="domain-name">☕ Java Programming</span>
+              <span class="domain-score prof-dom-Java">Not Tested</span>
+            </div>
+            <div class="progress-bar-bg"><div class="progress-bar-fill prof-fill-Java" style="width: 0%;"></div></div>
+          </div>
+          <div class="domain-item">
+            <div class="domain-header">
+              <span class="domain-name">🐍 Python</span>
+              <span class="domain-score prof-dom-Python">Not Tested</span>
+            </div>
+            <div class="progress-bar-bg"><div class="progress-bar-fill prof-fill-Python" style="width: 0%;"></div></div>
+          </div>
+          <div class="domain-item">
+            <div class="domain-header">
+              <span class="domain-name">🗄️ SQL & Databases</span>
+              <span class="domain-score prof-dom-SQL">Not Tested</span>
+            </div>
+            <div class="progress-bar-bg"><div class="progress-bar-fill prof-fill-SQL" style="width: 0%;"></div></div>
+          </div>
+          <div class="domain-item">
+            <div class="domain-header">
+              <span class="domain-name">🌲 Data Structures & Algorithms</span>
+              <span class="domain-score prof-dom-DSA">Not Tested</span>
+            </div>
+            <div class="progress-bar-bg"><div class="progress-bar-fill prof-fill-DSA" style="width: 0%;"></div></div>
+          </div>
+          <div class="domain-item">
+            <div class="domain-header">
+              <span class="domain-name">💻 CS Fundamentals (OS/CN/DBMS)</span>
+              <span class="domain-score prof-dom-CS">Not Tested</span>
+            </div>
+            <div class="progress-bar-bg"><div class="progress-bar-fill prof-fill-CS" style="width: 0%;"></div></div>
+          </div>
+          <div class="domain-item">
+            <div class="domain-header">
+              <span class="domain-name">🤝 HR & Behavioral</span>
+              <span class="domain-score prof-dom-HR">Not Tested</span>
+            </div>
+            <div class="progress-bar-bg"><div class="progress-bar-fill prof-fill-HR" style="width: 0%;"></div></div>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
+
+  <!-- AUTH / STUDENT LOGIN MODAL -->
+  <dialog id="authModal" class="modal-dialog">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="authModalTitle">Student Sign In & Profile</h3>
+        <button class="close-btn" id="closeAuthModalBtn" aria-label="Close dialog">&times;</button>
+      </div>
+
+      <div class="modal-tabs">
+        <button class="modal-tab active" id="authTabLogin">Sign In</button>
+        <button class="modal-tab" id="authTabRegister">Create New Student</button>
+      </div>
+
+      <!-- Sign In Form -->
+      <form id="loginForm" class="modal-body-form">
+        <p class="modal-info-text">
+          Enter your student email address to load your personal mock test history and performance metrics.
+        </p>
+        <div class="form-group">
+          <label for="loginEmail">Student Email Address</label>
+          <input type="email" id="loginEmail" class="form-control" placeholder="e.g. student@university.edu" required>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Sign In to Dashboard</button>
+
+        <div class="auth-divider"><span>OR</span></div>
+        <div class="quick-auth-buttons">
+          <button type="button" class="btn btn-outline btn-block" id="guestStudentBtn">
+            ✨ Register New Student (Start Fresh with 0 Tests)
+          </button>
+        </div>
+        <p id="loginStatus" class="status-msg"></p>
+      </form>
+
+      <!-- Register Form -->
+      <form id="registerForm" class="modal-body-form hidden">
+        <p class="modal-info-text">
+          Create your student profile. Your account starts fresh with 0 tests taken and tracks your progress as you practice.
+        </p>
+        <div class="form-group">
+          <label for="regName">Full Name</label>
+          <input type="text" id="regName" class="form-control" placeholder="e.g. Alex Johnson" required>
+        </div>
+        <div class="form-group">
+          <label for="regEmail">Email Address</label>
+          <input type="email" id="regEmail" class="form-control" placeholder="e.g. alex@college.edu" required>
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="regCollege">College / University</label>
+            <input type="text" id="regCollege" class="form-control" placeholder="e.g. State Institute of Technology">
+          </div>
+          <div class="form-group">
+            <label for="regTargetRole">Target Role</label>
+            <input type="text" id="regTargetRole" class="form-control" placeholder="e.g. Software Development Engineer">
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Create Student Account</button>
+        <p id="registerStatus" class="status-msg"></p>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- TEST DETAIL REVIEW MODAL -->
+  <dialog id="testDetailModal" class="modal-dialog">
+    <div class="modal-card modal-lg">
+      <div class="modal-header">
+        <h3 id="testDetailTitle">Mock Interview Session Details</h3>
+        <button class="close-btn" id="closeDetailModalBtn">&times;</button>
+      </div>
+      <div class="modal-body" id="testDetailBody">
+        <!-- Injected dynamically -->
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Footer -->
+  <footer class="app-footer">
+    <div class="footer-container">
+      <p>PrepAI — AI-Powered Mock Interview Platform &bull; Built with RAG & Local LLM Evaluation</p>
+      <div class="footer-links">
+        <span class="health-chip" id="footerHealthChip">Ollama & ChromaDB: Active</span>
+      </div>
+    </div>
+  </footer>
+
   <script src="{{ url_for('static', filename='script.js') }}"></script>
 </body>
 </html>

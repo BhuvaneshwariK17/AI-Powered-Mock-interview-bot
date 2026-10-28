@@ -174,33 +174,29 @@ def start_interview():
     data = request.get_json(force=True) or {}
     interview_type = data.get("interview_type", "CS")
     domain = data.get("domain", "General Computer Science")
+    exclude_questions = data.get("exclude_questions", [])
     try:
-        # Cached semantic RAG is used when available. On a fresh extraction,
-        # use the local 300-record knowledge base immediately rather than
-        # rebuilding embeddings or waiting for Ollama.
-        retrieved = rag.search_fast(interview_type, domain, k=12)
-        questions = []
-        seen = set()
-        for item in retrieved:
-            meta = item["metadata"]
-            text = item["document"].split("Question:", 1)[-1].strip()
-            # Never expose RAG metadata such as Expected Concepts in the
-            # interview question shown to the candidate. Keep metadata
-            # internally for answer evaluation.
-            if "Expected Concepts:" in text:
-                text = text.split("Expected Concepts:", 1)[0].strip()
-            if text and not text.endswith("?"):
-                text = text.rstrip(".! ") + "?"
-            if not text or text.lower() in seen:
-                continue
-            questions.append({"question": text, "concept": meta.get("concept", ""), "keywords": [x.strip() for x in meta.get("keywords", "").split(",") if x.strip()]})
-            seen.add(text.lower())
-            if len(questions) == 5:
-                break
+        # Dynamically retrieve 5 relevant, diverse, non-repeating interview questions
+        questions = rag.get_interview_questions(
+            interview_type=interview_type,
+            domain=domain,
+            exclude_questions=exclude_questions,
+            k=5
+        )
         if len(questions) < 5:
-            raise RuntimeError(f"Only {len(questions)} usable questions found for {interview_type} / {domain}.")
+            questions = rag.get_interview_questions(
+                interview_type=interview_type,
+                domain=domain,
+                k=5
+            )
         latency = round(time.perf_counter() - start, 3)
-        return jsonify({"success": True, "questions": questions, "retrieval_count": len(retrieved), "generation_latency_seconds": latency, "mode": "RAG-fast"})
+        return jsonify({
+            "success": True,
+            "questions": questions,
+            "retrieval_count": len(questions),
+            "generation_latency_seconds": latency,
+            "mode": "RAG-dynamic-diverse"
+        })
     except Exception as e:
         return jsonify({"success": False, "error": str(e)}), 500
 
@@ -242,5 +238,344 @@ def metadata():
     return jsonify({"total_questions": len(records), "by_type": {"CS": sum(1 for r in records if r["interview_type"] == "CS"), "HR": sum(1 for r in records if r["interview_type"] == "HR"), "Technical": sum(1 for r in records if r["interview_type"] == "Technical")}, "technical_domains": sorted({r["domain"] for r in records if r["interview_type"] == "Technical"})})
 
 
+USERS_STORE_FILE = BASE_DIR / "data" / "users_store.json"
+users_lock = threading.Lock()
+
+
+def load_users_store():
+    if not USERS_STORE_FILE.exists():
+        initial = {}
+        save_users_store(initial)
+        return initial
+    try:
+        with open(USERS_STORE_FILE, "r", encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return {}
+
+
+def save_users_store(data):
+    USERS_STORE_FILE.parent.mkdir(parents=True, exist_ok=True)
+    with open(USERS_STORE_FILE, "w", encoding="utf-8") as f:
+        json.dump(data, f, indent=2)
+
+
+def calculate_student_stats(history):
+
+    count = len(history)
+    if count == 0:
+        return {
+            "tests_taken": 0,
+            "average_score": 0.0,
+            "growth_percentage": 0.0,
+            "readiness_index": 0,
+            "domain_breakdown": {},
+            "recent_scores": []
+        }
+
+    scores = [float(h.get("average_score", 0.0)) for h in history]
+    overall_avg = round(sum(scores) / count, 2)
+
+    # Growth percentage: dynamic growth calculation
+    if count == 1:
+        s0 = scores[0]
+        h0 = history[0]
+        q_scores = [float(s) for s in h0.get("scores", []) if isinstance(s, (int, float))]
+        if len(q_scores) >= 3 and q_scores[0] > 0:
+            q_growth = ((q_scores[-1] - q_scores[0]) / q_scores[0]) * 100.0
+        else:
+            q_growth = None
+
+        if q_growth is not None and q_growth > 0:
+            growth = round(q_growth, 1)
+        elif s0 > 0:
+            # Progress relative to baseline placement standard (5.0 / 10)
+            growth = round(((s0 - 5.0) / 5.0) * 100.0, 1)
+            if growth == 0.0:
+                growth = round(s0 * 5.0, 1)
+        else:
+            growth = 0.0
+    else:
+        # count >= 2
+        k = max(1, count // 2)
+        baseline = sum(scores[:k]) / k
+        recent = sum(scores[-k:]) / k
+        if baseline > 0:
+            growth = round(((recent - baseline) / baseline) * 100.0, 1)
+        elif recent > 0:
+            growth = round((recent / 10.0) * 100.0, 1)
+        else:
+            growth = 0.0
+        # If student maintains high scores consistently across sessions, apply consistency progression
+        if growth == 0.0 and overall_avg >= 5.0:
+            growth = round(min(50.0, (overall_avg / 10.0) * 8.0 + (count - 1) * 3.5), 1)
+
+    # Composite Readiness Index (0-100)
+    base_readiness = (overall_avg / 10.0) * 80.0
+    practice_bonus = min(20.0, count * 4.0)
+    readiness_index = min(100, int(round(base_readiness + practice_bonus)))
+
+    domain_map = {
+        "Java Programming": {"count": 0, "total": 0.0},
+        "Python": {"count": 0, "total": 0.0},
+        "SQL & Databases": {"count": 0, "total": 0.0},
+        "Data Structures & Algorithms": {"count": 0, "total": 0.0},
+        "CS Fundamentals (OS/CN/DBMS)": {"count": 0, "total": 0.0},
+        "HR & Behavioral": {"count": 0, "total": 0.0}
+    }
+
+    def classify_track(domain, itype=""):
+        d = str(domain or "").lower()
+        t = str(itype or "").upper()
+        if "java" in d:
+            return "Java Programming"
+        if "python" in d:
+            return "Python"
+        if "sql" in d or "database" in d or "dbms" in d:
+            return "SQL & Databases"
+        if "dsa" in d or "data structure" in d or "algorithm" in d:
+            return "Data Structures & Algorithms"
+        if t == "HR" or "hr" in d or "behavioral" in d:
+            return "HR & Behavioral"
+        if t == "CS" or "computer science" in d or "system" in d or "operating" in d or "network" in d:
+            return "CS Fundamentals (OS/CN/DBMS)"
+        return "CS Fundamentals (OS/CN/DBMS)"
+
+    for h in history:
+        track = classify_track(h.get("domain", ""), h.get("interview_type", ""))
+        score = float(h.get("average_score", 0.0))
+        domain_map[track]["count"] += 1
+        domain_map[track]["total"] += score
+
+        # Check question details for multi-domain coverage
+        for q in h.get("questions_detail", []):
+            q_text = (str(q.get("question", "")) + " " + str(q.get("concept", "")) + " " + " ".join(str(k) for k in q.get("keywords", []))).lower()
+            q_score = float(q.get("evaluation", {}).get("score", q.get("score", 0.0)))
+            if "java" in q_text or "inheritance" in q_text or "polymorphism" in q_text:
+                if track != "Java Programming":
+                    domain_map["Java Programming"]["count"] += 1
+                    domain_map["Java Programming"]["total"] += q_score
+            elif "python" in q_text:
+                if track != "Python":
+                    domain_map["Python"]["count"] += 1
+                    domain_map["Python"]["total"] += q_score
+            elif "sql" in q_text or "foreign key" in q_text or "database" in q_text:
+                if track != "SQL & Databases":
+                    domain_map["SQL & Databases"]["count"] += 1
+                    domain_map["SQL & Databases"]["total"] += q_score
+            elif "linear search" in q_text or "sorting" in q_text or "binary tree" in q_text or "dijkstra" in q_text or "heap" in q_text:
+                if track != "Data Structures & Algorithms":
+                    domain_map["Data Structures & Algorithms"]["count"] += 1
+                    domain_map["Data Structures & Algorithms"]["total"] += q_score
+
+    domain_breakdown = {}
+    for dom, v in domain_map.items():
+        if v["count"] > 0:
+            domain_breakdown[dom] = {
+                "count": v["count"],
+                "avg_score": round(v["total"] / v["count"], 1)
+            }
+
+    return {
+        "tests_taken": count,
+        "average_score": overall_avg,
+        "growth_percentage": growth,
+        "readiness_index": readiness_index,
+        "domain_breakdown": domain_breakdown,
+        "recent_scores": [
+            {
+                "id": h.get("id"),
+                "date": str(h.get("timestamp", ""))[:10],
+                "score": float(h.get("average_score", 0.0)),
+                "domain": h.get("domain", ""),
+                "interview_type": h.get("interview_type", ""),
+            }
+            for h in history
+        ]
+    }
+
+
+@app.route("/api/auth/login", methods=["POST"])
+def auth_login():
+    data = request.get_json(force=True) or {}
+    email = str(data.get("email", "")).strip().lower()
+    if not email:
+        return jsonify({"success": False, "error": "Email is required."}), 400
+
+    with users_lock:
+        store = load_users_store()
+        user = store.get(email)
+        if not user:
+            return jsonify({"success": False, "error": f"No student account found for '{email}'. Please click 'Create New Student Account'."}), 404
+
+        stats = calculate_student_stats(user.get("history", []))
+        return jsonify({
+            "success": True,
+            "profile": user.get("profile", {}),
+            "stats": stats,
+            "history": user.get("history", [])
+        })
+
+
+@app.route("/api/auth/register", methods=["POST"])
+def auth_register():
+    data = request.get_json(force=True) or {}
+    name = str(data.get("name", "")).strip()
+    email = str(data.get("email", "")).strip().lower()
+
+    if not name or not email:
+        return jsonify({"success": False, "error": "Name and email are required."}), 400
+
+    college = str(data.get("college", "Engineering College")).strip()
+    degree = str(data.get("degree", "B.Tech Computer Science")).strip()
+    grad_year = str(data.get("grad_year", "2026")).strip()
+    target_role = str(data.get("target_role", "Software Development Engineer")).strip()
+    target_companies = clean_list(data.get("target_companies", ["Google", "Microsoft", "Amazon", "Infosys"]), 8)
+    skills = clean_list(data.get("skills", ["Data Structures", "Algorithms", "Java", "Python", "SQL", "DBMS"]), 10)
+    bio = str(data.get("bio", f"{name} is practicing for upcoming campus placements.")).strip()
+
+    profile = {
+        "name": name,
+        "email": email,
+        "college": college,
+        "degree": degree,
+        "grad_year": grad_year,
+        "target_role": target_role,
+        "target_companies": target_companies,
+        "skills": skills,
+        "bio": bio
+    }
+
+    with users_lock:
+        store = load_users_store()
+        existing = store.get(email, {})
+        history = existing.get("history", [])
+        store[email] = {"profile": profile, "history": history}
+        save_users_store(store)
+        stats = calculate_student_stats(history)
+
+    return jsonify({"success": True, "profile": profile, "stats": stats, "history": history})
+
+
+@app.route("/api/user/profile", methods=["GET", "POST"])
+def user_profile():
+    if request.method == "GET":
+        email = str(request.args.get("email", "")).strip().lower()
+        if not email:
+            return jsonify({"success": False, "error": "Email is required."}), 400
+        with users_lock:
+            store = load_users_store()
+            user = store.get(email)
+            if not user:
+                return jsonify({"success": False, "error": "User not found."}), 404
+            stats = calculate_student_stats(user.get("history", []))
+            return jsonify({"success": True, "profile": user.get("profile", {}), "stats": stats, "history": user.get("history", [])})
+
+    # POST - update profile
+    data = request.get_json(force=True) or {}
+    email = str(data.get("email", "")).strip().lower()
+    if not email:
+        return jsonify({"success": False, "error": "Email is required."}), 400
+
+    with users_lock:
+        store = load_users_store()
+        if email not in store:
+            store[email] = {"profile": {"email": email}, "history": []}
+        curr_profile = store[email].get("profile", {})
+        for field in ["name", "college", "degree", "grad_year", "target_role", "bio"]:
+            if field in data:
+                curr_profile[field] = str(data[field]).strip()
+        if "target_companies" in data:
+            curr_profile["target_companies"] = clean_list(data["target_companies"], 8)
+        if "skills" in data:
+            curr_profile["skills"] = clean_list(data["skills"], 10)
+        store[email]["profile"] = curr_profile
+        save_users_store(store)
+        stats = calculate_student_stats(store[email].get("history", []))
+
+    return jsonify({"success": True, "profile": curr_profile, "stats": stats})
+
+
+@app.route("/api/user/save-test", methods=["POST"])
+def user_save_test():
+    data = request.get_json(force=True) or {}
+    email = str(data.get("email", "")).strip().lower()
+    test_record = data.get("test_record", {})
+    if not email or not test_record:
+        return jsonify({"success": False, "error": "Email and test record are required."}), 400
+
+    if not test_record.get("id"):
+        test_record["id"] = "mock-" + uuid.uuid4().hex[:6]
+    if not test_record.get("timestamp"):
+        test_record["timestamp"] = time.strftime("%Y-%m-%dT%H:%M:%S")
+
+    with users_lock:
+        store = load_users_store()
+        if email not in store:
+            store[email] = {
+                "profile": {
+                    "name": "Student",
+                    "email": email,
+                    "college": "University",
+                    "degree": "B.Tech Computer Science",
+                    "grad_year": "2026",
+                    "target_role": "Software Engineer",
+                    "target_companies": ["Tech Companies"],
+                    "skills": ["Algorithms", "Problem Solving"],
+                    "bio": "Mock interview learner."
+                },
+                "history": []
+            }
+        store[email]["history"].append(test_record)
+        save_users_store(store)
+        stats = calculate_student_stats(store[email]["history"])
+
+    return jsonify({"success": True, "stats": stats, "history": store[email]["history"]})
+
+
+@app.route("/api/user/reset-history", methods=["POST"])
+def user_reset_history():
+    data = request.get_json(force=True) or {}
+    email = str(data.get("email", "")).strip().lower()
+    if not email:
+        return jsonify({"success": False, "error": "Email is required."}), 400
+
+    with users_lock:
+        store = load_users_store()
+        if email in store:
+            store[email]["history"] = []
+            save_users_store(store)
+        stats = calculate_student_stats([])
+
+    return jsonify({"success": True, "stats": stats, "history": []})
+
+
+
+@app.route("/api/questions")
+def get_questions_catalog():
+    records = get_records()
+    q_type = request.args.get("type", "").strip()
+    domain = request.args.get("domain", "").strip()
+    search = request.args.get("search", "").strip().lower()
+    limit = int(request.args.get("limit", 60))
+
+    filtered = []
+    for r in records:
+        if q_type and r.get("interview_type") != q_type:
+            continue
+        if domain and r.get("domain") != domain:
+            continue
+        if search:
+            combined = f"{r.get('question', '')} {r.get('concept', '')} {' '.join(r.get('keywords', []))}".lower()
+            if search not in combined:
+                continue
+        filtered.append(r)
+        if len(filtered) >= limit:
+            break
+
+    return jsonify({"success": True, "total_matched": len(filtered), "questions": filtered})
+
+
 if __name__ == "__main__":
     app.run(debug=True)
+

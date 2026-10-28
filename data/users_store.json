@@ -1,0 +1,2040 @@
+{
+  "bhuvi@123": {
+    "profile": {
+      "name": "Student",
+      "email": "bhuvi@123",
+      "college": "University",
+      "degree": "B.Tech Computer Science",
+      "grad_year": "2026",
+      "target_role": "Software Engineer",
+      "target_companies": [
+        "Tech Companies"
+      ],
+      "skills": [
+        "Algorithms",
+        "Problem Solving"
+      ],
+      "bio": "Mock interview learner."
+    },
+    "history": [
+      {
+        "id": "mock-596",
+        "timestamp": "2026-10-28T17:20:54.563Z",
+        "interview_type": "CS",
+        "domain": "General Computer Science",
+        "round": "Round 1: Technical Screening",
+        "duration_seconds": 44,
+        "questions_count": 5,
+        "average_score": 0,
+        "rating": "Developing",
+        "scores": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "summary": "General Computer Science mock interview with 5 questions completed.",
+        "questions_detail": [
+          {
+            "index": 1,
+            "question": "What is the difference between a min-heap and a max-heap?",
+            "concept": "What is the difference between a min-heap and a max-heap",
+            "keywords": [
+              "heap",
+              "min-heap",
+              "max-heap"
+            ],
+            "answer": "hoi",
+            "evaluation": {
+              "covered_concepts": [],
+              "feedback": "Instant preliminary evaluation: 0 of 3 expected concepts were matched.",
+              "interview_tip": "Use a clear structure: definition \u2192 key points \u2192 example \u2192 conclusion.",
+              "missing_concepts": [
+                "heap",
+                "min-heap",
+                "max-heap"
+              ],
+              "rating": "Needs Improvement",
+              "score": 0,
+              "strengths": [
+                "You gave a direct response to the question."
+              ],
+              "suggestions": [
+                "Cover the missing concepts: heap, min-heap, max-heap.",
+                "Add a short example or use case to make the explanation interview-ready."
+              ]
+            }
+          },
+          {
+            "index": 2,
+            "question": "What is the difference between authentication and authorization?",
+            "concept": "What is the difference between authentication and authorization",
+            "keywords": [
+              "authentication",
+              "authorization",
+              "security"
+            ],
+            "answer": "hello",
+            "evaluation": {
+              "covered_concepts": [],
+              "feedback": "Instant preliminary evaluation: 0 of 3 expected concepts were matched.",
+              "interview_tip": "Use a clear structure: definition \u2192 key points \u2192 example \u2192 conclusion.",
+              "missing_concepts": [
+                "authentication",
+                "authorization",
+                "security"
+              ],
+              "rating": "Needs Improvement",
+              "score": 0,
+              "strengths": [
+                "You gave a direct response to the question."
+              ],
+              "suggestions": [
+                "Cover the missing concepts: authentication, authorization, security.",
+                "Add a short example or use case to make the explanation interview-ready."
+              ]
+            }
+          },
+          {
+            "index": 3,
+            "question": "What is virtual memory?",
+            "concept": "What is virtual memory",
+            "keywords": [
+              "virtual memory",
+              "RAM",
+              "disk",
+              "pages"
+            ],
+            "answer": "123",
+            "evaluation": {
+              "covered_concepts": [],
+              "feedback": "Instant preliminary evaluation: 0 of 4 expected concepts were matched.",
+              "interview_tip": "Use a clear structure: definition \u2192 key points \u2192 example \u2192 conclusion.",
+              "missing_concepts": [
+                "virtual memory",
+                "RAM",
+                "disk",
+                "pages"
+              ],
+              "rating": "Needs Improvement",
+              "score": 0,
+              "strengths": [
+                "You gave a direct response to the question."
+              ],
+              "suggestions": [
+                "Cover the missing concepts: virtual memory, RAM, disk.",
+                "Add a short example or use case to make the explanation interview-ready."
+              ]
+            }
+          },
+          {
+            "index": 4,
+            "question": "What is the difference between BFS and DFS?",
+            "concept": "What is the difference between BFS and DFS",
+            "keywords": [
+              "BFS",
+              "DFS",
+              "queue",
+              "stack"
+            ],
+            "answer": "hii",
+            "evaluation": {
+              "covered_concepts": [],
+              "feedback": "Instant preliminary evaluation: 0 of 4 expected concepts were matched.",
+              "interview_tip": "Use a clear structure: definition \u2192 key points \u2192 example \u2192 conclusion.",
+              "missing_concepts": [
+                "BFS",
+                "DFS",
+                "queue",
+                "stack"
+              ],
+              "rating": "Needs Improvement",
+              "score": 0,
+              "strengths": [
+                "You gave a direct response to the question."
+              ],
+              "suggestions": [
+                "Cover the missing concepts: BFS, DFS, queue.",
+                "Add a short example or use case to make the explanation interview-ready."
+              ]
+            }
+          },
+          {
+            "index": 5,
+            "question": "What is REST?",
+            "concept": "What is REST",
+            "keywords": [
+              "REST",
+              "HTTP",
+              "resources",
+              "stateless"
+            ],
+            "answer": "hii",
+            "evaluation": {
+              "covered_concepts": [],
+              "feedback": "Instant preliminary evaluation: 0 of 4 expected concepts were matched.",
+              "interview_tip": "Use a clear structure: definition \u2192 key points \u2192 example \u2192 conclusion.",
+              "missing_concepts": [
+                "REST",
+                "HTTP",
+                "resources",
+                "stateless"
+              ],
+              "rating": "Needs Improvement",
+              "score": 0,
+              "strengths": [
+                "You gave a direct response to the question."
+              ],
+              "suggestions": [
+                "Cover the missing concepts: REST, HTTP, resources.",
+                "Add a short example or use case to make the explanation interview-ready."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "mock-757",
+        "timestamp": "2026-10-28T17:24:50.179Z",
+        "interview_type": "CS",
+        "domain": "General Computer Science",
+        "round": "Round 1: Technical Screening",
+        "duration_seconds": 181,
+        "questions_count": 5,
+        "average_score": 9,
+        "rating": "Excellent",
+        "scores": [
+          10,
+          7,
+          10,
+          10,
+          8
+        ],
+        "summary": "General Computer Science mock interview with 5 questions completed.",
+        "questions_detail": [
+          {
+            "index": 1,
+            "question": "What is linear search?",
+            "concept": "What is linear search",
+            "keywords": [
+              "linear search",
+              "sequential",
+              "O(n)"
+            ],
+            "answer": "1. Linear Search is a searching algorithm that checks each element sequentially to find the target value.\n2. It starts from the first element and compares each element with the target.\n3. If the element matches, its position is returned; otherwise, the search continues.\n4. It works on both sorted and unsorted arrays.\n5. Its time complexity is O(n) in the worst case and O(1) in the best case.",
+            "evaluation": {
+              "covered_concepts": [
+                "linear search",
+                "sequential",
+                "O(n)"
+              ],
+              "feedback": "Instant preliminary evaluation: 3 of 3 expected concepts were matched.",
+              "interview_tip": "Use a clear structure: definition \u2192 key points \u2192 example \u2192 conclusion.",
+              "missing_concepts": [],
+              "rating": "Excellent",
+              "score": 10,
+              "strengths": [
+                "You addressed: linear search, sequential, O(n).",
+                "Your answer contains enough explanation to assess the key points."
+              ],
+              "suggestions": [
+                "Add a short example or use case to make the explanation interview-ready."
+              ]
+            }
+          },
+          {
+            "index": 2,
+            "question": "What is the purpose of unit testing?",
+            "concept": "What is the purpose of unit testing",
+            "keywords": [
+              "unit testing",
+              "software testing",
+              "test case"
+            ],
+            "answer": "1. Unit testing is a software testing technique used to test individual components or functions independently.\n2. Its purpose is to verify that each unit works correctly as expected.\n3. It helps identify bugs and errors at an early stage of development.\n4. It simplifies debugging and improves software quality and reliability.\n5. Unit testing is commonly performed by developers using frameworks like JUnit for Java.",
+            "evaluation": {
+              "covered_concepts": [
+                "unit testing",
+                "software testing"
+              ],
+              "feedback": "Instant preliminary evaluation: 2 of 3 expected concepts were matched.",
+              "interview_tip": "Use a clear structure: definition \u2192 key points \u2192 example \u2192 conclusion.",
+              "missing_concepts": [
+                "test case"
+              ],
+              "rating": "Good",
+              "score": 7,
+              "strengths": [
+                "You addressed: unit testing, software testing.",
+                "Your answer contains enough explanation to assess the key points."
+              ],
+              "suggestions": [
+                "Cover the missing concepts: test case.",
+                "Add a short example or use case to make the explanation interview-ready."
+              ]
+            }
+          },
+          {
+            "index": 3,
+            "question": "What is the difference between stable and unstable sorting?",
+            "concept": "What is the difference between stable and unstable sorting",
+            "keywords": [
+              "stable sort",
+              "unstable sort",
+              "sorting"
+            ],
+            "answer": "1. Stable sorting preserves the relative order of elements with equal keys.\n2. Unstable sorting may change the relative order of elements with equal keys.\n3. Stable sorting maintains the original order of duplicate elements.\n4. Examples: Merge Sort and Insertion Sort are stable; Quick Sort and Heap Sort are generally unstable.\n5. Stability is important when sorting records based on multiple fields.",
+            "evaluation": {
+              "covered_concepts": [
+                "stable sort",
+                "unstable sort",
+                "sorting"
+              ],
+              "feedback": "Instant preliminary evaluation: 3 of 3 expected concepts were matched.",
+              "interview_tip": "Use a clear structure: definition \u2192 key points \u2192 example \u2192 conclusion.",
+              "missing_concepts": [],
+              "rating": "Excellent",
+              "score": 10,
+              "strengths": [
+                "You addressed: stable sort, unstable sort, sorting.",
+                "Your answer contains enough explanation to assess the key points."
+              ],
+              "suggestions": [
+                "Add a short example or use case to make the explanation interview-ready."
+              ]
+            }
+          },
+          {
+            "index": 4,
+            "question": "What is a foreign key?",
+            "concept": "What is a foreign key",
+            "keywords": [
+              "foreign key",
+              "table",
+              "reference",
+              "primary key"
+            ],
+            "answer": "1. A Foreign Key is a column or set of columns that references a primary key or a suitable unique key in another table.\n2. It establishes a relationship between two tables in a database.\n3. It maintains referential integrity by preventing invalid references.\n4. A foreign key can contain duplicate values and may allow `NULL`, depending on constraints.\n5. Example: `student_id` in the Marks table references `student_id` in the Student table.",
+            "evaluation": {
+              "covered_concepts": [
+                "foreign key",
+                "table",
+                "reference",
+                "primary key"
+              ],
+              "feedback": "Instant preliminary evaluation: 4 of 4 expected concepts were matched.",
+              "interview_tip": "Use a clear structure: definition \u2192 key points \u2192 example \u2192 conclusion.",
+              "missing_concepts": [],
+              "rating": "Excellent",
+              "score": 10,
+              "strengths": [
+                "You addressed: foreign key, table, reference.",
+                "Your answer contains enough explanation to assess the key points."
+              ],
+              "suggestions": [
+                "Add a short example or use case to make the explanation interview-ready."
+              ]
+            }
+          },
+          {
+            "index": 5,
+            "question": "What is inheritance?",
+            "concept": "What is inheritance",
+            "keywords": [
+              "inheritance",
+              "parent",
+              "child",
+              "reuse"
+            ],
+            "answer": "1. Inheritance is an OOP concept in which one class acquires the properties and methods of another class.\n2. The class being inherited is called the parent (super) class.\n3. The class that inherits is called the child (sub) class.\n4. It promotes code reusability and reduces code duplication.\n5. Types include Single, Multilevel, Hierarchical, Multiple, and Hybrid inheritance (Java supports multiple inheritance through interfaces).",
+            "evaluation": {
+              "covered_concepts": [
+                "inheritance",
+                "parent",
+                "child"
+              ],
+              "feedback": "Instant preliminary evaluation: 3 of 4 expected concepts were matched.",
+              "interview_tip": "Use a clear structure: definition \u2192 key points \u2192 example \u2192 conclusion.",
+              "missing_concepts": [
+                "reuse"
+              ],
+              "rating": "Very Good",
+              "score": 8,
+              "strengths": [
+                "You addressed: inheritance, parent, child.",
+                "Your answer contains enough explanation to assess the key points."
+              ],
+              "suggestions": [
+                "Cover the missing concepts: reuse.",
+                "Add a short example or use case to make the explanation interview-ready."
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "sample@student.edu": {
+    "profile": {
+      "name": "Aarav Sharma",
+      "email": "sample@student.edu",
+      "college": "National Institute of Technology",
+      "degree": "B.Tech in Computer Science & Engineering",
+      "grad_year": "2026",
+      "target_role": "Software Development Engineer (SDE-1)",
+      "target_companies": [
+        "Google",
+        "Microsoft",
+        "Amazon",
+        "Infosys",
+        "Adobe"
+      ],
+      "skills": [
+        "Data Structures",
+        "Algorithms",
+        "Java",
+        "Python",
+        "SQL",
+        "DBMS",
+        "Operating Systems",
+        "System Design"
+      ],
+      "bio": "Final-year Computer Science undergraduate actively training for campus placements and top tech company technical interviews."
+    },
+    "history": [
+      {
+        "id": "mock-cs-101",
+        "timestamp": "2026-10-24T10:15:00.000Z",
+        "interview_type": "CS",
+        "domain": "General Computer Science",
+        "round": "Round 1: CS Fundamentals",
+        "duration_seconds": 290,
+        "questions_count": 5,
+        "average_score": 7.2,
+        "rating": "Very Good",
+        "scores": [
+          7,
+          7,
+          7,
+          7,
+          8
+        ],
+        "summary": "General Computer Science mock interview covering Operating Systems, Networks, and Memory Management.",
+        "questions_detail": [
+          {
+            "index": 1,
+            "question": "What is the difference between a process and a thread?",
+            "concept": "Difference between a process and a thread",
+            "keywords": [
+              "process",
+              "thread",
+              "address space",
+              "memory sharing",
+              "context switch"
+            ],
+            "answer": "A process is an executing program instance with its own dedicated memory space, while a thread is a lightweight unit of execution that shares heap memory and code with other threads in the same process.",
+            "evaluation": {
+              "score": 7,
+              "rating": "Very Good",
+              "covered_concepts": [
+                "process",
+                "thread",
+                "memory sharing",
+                "context switch"
+              ],
+              "missing_concepts": [
+                "inter-process communication"
+              ],
+              "strengths": [
+                "Accurately highlighted virtual memory isolation vs thread shared memory."
+              ],
+              "suggestions": [
+                "Mention context switching cost difference."
+              ],
+              "feedback": "Strong foundational operating systems answer.",
+              "interview_tip": "Always contrast memory overhead and context switching cost."
+            }
+          },
+          {
+            "index": 2,
+            "question": "What is the difference between TCP and UDP?",
+            "concept": "Difference between TCP and UDP protocols",
+            "keywords": [
+              "TCP",
+              "UDP",
+              "connection-oriented",
+              "handshake",
+              "reliability",
+              "packet loss"
+            ],
+            "answer": "TCP is connection-oriented, guarantees packet ordering and delivery via a 3-way handshake and retransmission. UDP is connectionless and lightweight with no delivery guarantees, used for VoIP and live streaming.",
+            "evaluation": {
+              "score": 7,
+              "rating": "Very Good",
+              "covered_concepts": [
+                "TCP",
+                "UDP",
+                "three-way handshake",
+                "reliability",
+                "packet ordering"
+              ],
+              "missing_concepts": [
+                "flow control",
+                "congestion control"
+              ],
+              "strengths": [
+                "Clear comparison of reliability and speed tradeoffs."
+              ],
+              "suggestions": [
+                "Add window-based flow control."
+              ],
+              "feedback": "Concise and interview-ready networking comparison.",
+              "interview_tip": "Structure networking answers around reliability vs speed."
+            }
+          },
+          {
+            "index": 3,
+            "question": "Explain CPU scheduling algorithms: Round Robin vs Preemptive Priority.",
+            "concept": "CPU scheduling algorithms in Operating Systems",
+            "keywords": [
+              "CPU scheduling",
+              "Round Robin",
+              "time quantum",
+              "preemptive priority",
+              "starvation"
+            ],
+            "answer": "Round Robin assigns each process a fixed time quantum in a circular queue, ensuring fairness and starvation-free scheduling. Preemptive Priority schedules the highest priority process immediately, but low-priority jobs may suffer starvation without aging techniques.",
+            "evaluation": {
+              "score": 7,
+              "rating": "Very Good",
+              "covered_concepts": [
+                "Round Robin",
+                "time quantum",
+                "preemptive priority",
+                "starvation",
+                "aging"
+              ],
+              "missing_concepts": [
+                "context switch overhead when quantum is too small"
+              ],
+              "strengths": [
+                "Covered starvation prevention with aging."
+              ],
+              "suggestions": [
+                "Mention tradeoff between quantum size and response time."
+              ],
+              "feedback": "Very good operating systems concepts.",
+              "interview_tip": "Mention aging as the solution for starvation."
+            }
+          },
+          {
+            "index": 4,
+            "question": "How do you detect deadlocks and what are the four Coffman conditions?",
+            "concept": "Deadlock detection and Coffman conditions",
+            "keywords": [
+              "deadlock",
+              "Coffman conditions",
+              "Mutual Exclusion",
+              "Hold and Wait",
+              "No Preemption",
+              "Circular Wait"
+            ],
+            "answer": "The four Coffman conditions required for deadlock are: 1) Mutual Exclusion, 2) Hold and Wait, 3) No Preemption, and 4) Circular Wait. Deadlocks can be detected using cycle detection on a resource allocation wait-for graph.",
+            "evaluation": {
+              "score": 7,
+              "rating": "Very Good",
+              "covered_concepts": [
+                "Mutual Exclusion",
+                "Hold and Wait",
+                "No Preemption",
+                "Circular Wait",
+                "wait-for graph"
+              ],
+              "missing_concepts": [
+                "Banker's algorithm"
+              ],
+              "strengths": [
+                "Correctly listed all four Coffman conditions."
+              ],
+              "suggestions": [
+                "Mention Banker's algorithm for avoidance."
+              ],
+              "feedback": "Clean and accurate deadlock explanation.",
+              "interview_tip": "State that breaking Circular Wait via total resource ordering prevents deadlocks."
+            }
+          },
+          {
+            "index": 5,
+            "question": "Explain virtual memory and paging in modern operating systems.",
+            "concept": "Virtual memory and paging mechanics",
+            "keywords": [
+              "virtual memory",
+              "paging",
+              "page table",
+              "TLB",
+              "page fault",
+              "frame"
+            ],
+            "answer": "Virtual memory gives programs an illusion of continuous memory by mapping virtual pages to physical frames via page tables. The TLB caches frequent mappings. When a page is not resident in RAM, a page fault triggers the OS to fetch it from disk swap.",
+            "evaluation": {
+              "score": 8,
+              "rating": "Very Good",
+              "covered_concepts": [
+                "virtual memory",
+                "paging",
+                "page table",
+                "TLB",
+                "page fault",
+                "swap"
+              ],
+              "missing_concepts": [
+                "inverted page tables"
+              ],
+              "strengths": [
+                "Covered page table translation, TLB cache, and page fault handling."
+              ],
+              "suggestions": [
+                "Mention page replacement algorithms like LRU."
+              ],
+              "feedback": "Excellent, well-rounded operating systems answer.",
+              "interview_tip": "Mention TLB hit ratio importance for memory performance."
+            }
+          }
+        ]
+      },
+      {
+        "id": "mock-dsa-102",
+        "timestamp": "2026-10-25T14:30:00.000Z",
+        "interview_type": "Technical",
+        "domain": "Data Structures & Algorithms",
+        "round": "Round 2: Problem Solving & DSA",
+        "duration_seconds": 345,
+        "questions_count": 5,
+        "average_score": 8.0,
+        "rating": "Very Good",
+        "scores": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "summary": "Data Structures & Algorithms interview covering Trees, Graphs, Caches, and Dynamic Programming.",
+        "questions_detail": [
+          {
+            "index": 1,
+            "question": "What is the difference between a Binary Tree and a Binary Search Tree?",
+            "concept": "Binary Tree vs Binary Search Tree properties",
+            "keywords": [
+              "Binary Tree",
+              "Binary Search Tree",
+              "ordering property",
+              "left smaller",
+              "right greater",
+              "O(log N)"
+            ],
+            "answer": "A Binary Tree allows up to two children per node. A Binary Search Tree enforces the ordering invariant: every node in the left subtree is strictly less than the root, and every node in the right subtree is strictly greater. Inorder traversal yields sorted elements.",
+            "evaluation": {
+              "score": 8,
+              "rating": "Very Good",
+              "covered_concepts": [
+                "Binary Tree",
+                "ordering property",
+                "inorder traversal sorted",
+                "left smaller",
+                "right greater"
+              ],
+              "missing_concepts": [
+                "balanced self-balancing variants"
+              ],
+              "strengths": [
+                "Correctly highlighted that inorder traversal produces sorted order."
+              ],
+              "suggestions": [
+                "Mention AVL or Red-Black trees to avoid O(N) skew."
+              ],
+              "feedback": "Strong DSA foundation.",
+              "interview_tip": "Always mention that inorder traversal of BST gives sorted keys."
+            }
+          },
+          {
+            "index": 2,
+            "question": "Explain how Dijkstra's algorithm finds the shortest path in a weighted graph.",
+            "concept": "Dijkstra shortest path algorithm",
+            "keywords": [
+              "Dijkstra",
+              "shortest path",
+              "min-heap",
+              "priority queue",
+              "greedy",
+              "relaxation",
+              "non-negative"
+            ],
+            "answer": "Dijkstra is a greedy algorithm that finds the shortest path from a single source in non-negative weighted graphs. It extracts the vertex with minimum tentative distance from a min-heap priority queue and relaxes its adjacent edges in O((V + E) log V) time.",
+            "evaluation": {
+              "score": 8,
+              "rating": "Very Good",
+              "covered_concepts": [
+                "greedy",
+                "min-heap",
+                "priority queue",
+                "relaxation",
+                "non-negative weights",
+                "O((V+E)logV)"
+              ],
+              "missing_concepts": [],
+              "strengths": [
+                "Explicitly covered non-negative weight restriction and complexity."
+              ],
+              "suggestions": [
+                "Mention Bellman-Ford for negative edge weights."
+              ],
+              "feedback": "Outstanding algorithm explanation.",
+              "interview_tip": "Clarify why Dijkstra fails on negative weight cycles."
+            }
+          },
+          {
+            "index": 3,
+            "question": "How does an LRU Cache work and what data structures implement it in O(1)?",
+            "concept": "LRU Cache design with Hash Map and Doubly Linked List",
+            "keywords": [
+              "LRU Cache",
+              "doubly linked list",
+              "hash map",
+              "O(1) get",
+              "O(1) put",
+              "eviction"
+            ],
+            "answer": "An LRU Cache combines a Hash Map with a Doubly Linked List to achieve O(1) time complexity for both get and put operations. The hash map stores key-to-node references for instant lookup, while the doubly linked list maintains access recency order.",
+            "evaluation": {
+              "score": 8,
+              "rating": "Very Good",
+              "covered_concepts": [
+                "hash map",
+                "doubly linked list",
+                "O(1) get/put",
+                "recency ordering",
+                "eviction"
+              ],
+              "missing_concepts": [
+                "dummy head/tail sentinel nodes"
+              ],
+              "strengths": [
+                "Clear justification for why both data structures are combined."
+              ],
+              "suggestions": [
+                "Mention dummy sentinel head and tail nodes."
+              ],
+              "feedback": "Classic placement question executed clearly.",
+              "interview_tip": "Explain that singly linked lists cannot delete in O(1) without predecessor."
+            }
+          },
+          {
+            "index": 4,
+            "question": "Explain cycle detection in a linked list using Floyd's algorithm.",
+            "concept": "Floyd's Tortoise and Hare cycle detection algorithm",
+            "keywords": [
+              "Floyd's algorithm",
+              "two pointers",
+              "slow pointer",
+              "fast pointer",
+              "cycle detection",
+              "O(1) space"
+            ],
+            "answer": "Floyd's cycle detection uses two pointers: slow moving 1 step and fast moving 2 steps. If a cycle exists, the fast pointer will lap and meet the slow pointer in O(N) time and O(1) space.",
+            "evaluation": {
+              "score": 8,
+              "rating": "Very Good",
+              "covered_concepts": [
+                "slow pointer",
+                "fast pointer",
+                "cycle detection",
+                "O(1) space",
+                "O(N) time"
+              ],
+              "missing_concepts": [
+                "finding the start node of the cycle"
+              ],
+              "strengths": [
+                "Accurate relative speed proof."
+              ],
+              "suggestions": [
+                "Explain how resetting one pointer to head finds cycle entrance."
+              ],
+              "feedback": "Very clear two-pointer demonstration.",
+              "interview_tip": "Mention meeting point distance equals head distance."
+            }
+          },
+          {
+            "index": 5,
+            "question": "Explain dynamic programming with the 0/1 Knapsack problem.",
+            "concept": "0/1 Knapsack dynamic programming state and transitions",
+            "keywords": [
+              "0/1 Knapsack",
+              "dynamic programming",
+              "optimal substructure",
+              "overlapping subproblems",
+              "state DP[i][w]"
+            ],
+            "answer": "0/1 Knapsack defines DP[i][w] as the maximum value using first i items within weight limit w. State transition: DP[i][w] = max(DP[i-1][w], val[i] + DP[i-1][w - wt[i]]). Space can be optimized to 1D O(W) iterating backwards.",
+            "evaluation": {
+              "score": 8,
+              "rating": "Very Good",
+              "covered_concepts": [
+                "optimal substructure",
+                "state definition",
+                "recurrence relation",
+                "1D space optimization"
+              ],
+              "missing_concepts": [
+                "pseudo-polynomial time explanation"
+              ],
+              "strengths": [
+                "Included 1D reverse iteration optimization."
+              ],
+              "suggestions": [
+                "Clarify pseudo-polynomial vs polynomial time."
+              ],
+              "feedback": "Strong algorithmic formulation.",
+              "interview_tip": "Reverse 1D iteration prevents re-using the current item."
+            }
+          }
+        ]
+      },
+      {
+        "id": "mock-sql-103",
+        "timestamp": "2026-10-26T16:20:00.000Z",
+        "interview_type": "Technical",
+        "domain": "SQL & Databases",
+        "round": "Round 3: Database & Backend Systems",
+        "duration_seconds": 380,
+        "questions_count": 5,
+        "average_score": 8.6,
+        "rating": "Excellent",
+        "scores": [
+          8,
+          9,
+          9,
+          8,
+          9
+        ],
+        "summary": "SQL & Database Engineering interview covering ACID, B+ Tree Indexing, Foreign Keys, Normalization, and Concurrency.",
+        "questions_detail": [
+          {
+            "index": 1,
+            "question": "Explain ACID properties in relational database management systems.",
+            "concept": "ACID properties in database transactions",
+            "keywords": [
+              "Atomicity",
+              "Consistency",
+              "Isolation",
+              "Durability",
+              "transaction",
+              "WAL"
+            ],
+            "answer": "ACID guarantees transactional integrity. Atomicity ensures all operations commit or rollback. Consistency maintains database constraints. Isolation prevents concurrent transactions from interfering. Durability guarantees committed changes persist via Write-Ahead Logging (WAL).",
+            "evaluation": {
+              "score": 8,
+              "rating": "Very Good",
+              "covered_concepts": [
+                "Atomicity",
+                "Consistency",
+                "Isolation",
+                "Durability",
+                "WAL",
+                "rollback"
+              ],
+              "missing_concepts": [
+                "isolation levels: read committed vs serializable"
+              ],
+              "strengths": [
+                "Mentioned WAL logging for durability."
+              ],
+              "suggestions": [
+                "Discuss isolation levels like Read Committed vs Serializable."
+              ],
+              "feedback": "Solid, complete transaction summary.",
+              "interview_tip": "Give a quick banking debit/credit transfer example."
+            }
+          },
+          {
+            "index": 2,
+            "question": "What is a Foreign Key and how does it enforce referential integrity?",
+            "concept": "Foreign Key constraints and referential integrity",
+            "keywords": [
+              "foreign key",
+              "primary key",
+              "referential integrity",
+              "cascade delete",
+              "table constraint"
+            ],
+            "answer": "A Foreign Key is a field in one table referencing the Primary Key of another table. It enforces referential integrity by preventing orphaned records and supports actions like ON DELETE CASCADE or ON DELETE RESTRICT.",
+            "evaluation": {
+              "score": 9,
+              "rating": "Excellent",
+              "covered_concepts": [
+                "foreign key",
+                "primary key",
+                "referential integrity",
+                "cascade delete",
+                "orphan prevention"
+              ],
+              "missing_concepts": [],
+              "strengths": [
+                "Covered ON DELETE CASCADE and orphan prevention."
+              ],
+              "suggestions": [
+                "Mention indexing foreign key columns for JOIN performance."
+              ],
+              "feedback": "Clear, comprehensive database answer.",
+              "interview_tip": "Always index foreign key columns to avoid table scans on joins."
+            }
+          },
+          {
+            "index": 3,
+            "question": "Explain how B+ Trees optimize range queries in database indexing.",
+            "concept": "B+ Tree database index and range queries",
+            "keywords": [
+              "B+ Tree",
+              "database index",
+              "range query",
+              "leaf nodes",
+              "linked list",
+              "sequential scan"
+            ],
+            "answer": "In a B+ Tree, all data records are stored strictly in leaf nodes, and leaf nodes are linked sequentially in a doubly linked list. For range queries (BETWEEN x AND y), the engine traverses O(log N) to the start leaf and then simply scans sequentially along the leaf pointers without re-traversing the tree.",
+            "evaluation": {
+              "score": 9,
+              "rating": "Excellent",
+              "covered_concepts": [
+                "B+ Tree",
+                "leaf nodes",
+                "sequential linked list",
+                "range query",
+                "O(log N) entry point"
+              ],
+              "missing_concepts": [
+                "clustered vs secondary index difference"
+              ],
+              "strengths": [
+                "Accurately highlighted sequential leaf traversal."
+              ],
+              "suggestions": [
+                "Contrast clustered vs unclustered index storage."
+              ],
+              "feedback": "Exceptional depth on storage engine indexing.",
+              "interview_tip": "Sequential disk I/O on leaf pages is orders of magnitude faster than random seeks."
+            }
+          },
+          {
+            "index": 4,
+            "question": "Explain Database Normalization from 1NF through BCNF.",
+            "concept": "Database normalization forms and anomaly reduction",
+            "keywords": [
+              "normalization",
+              "1NF",
+              "2NF",
+              "3NF",
+              "BCNF",
+              "functional dependency",
+              "redundancy"
+            ],
+            "answer": "Normalization organizes database tables to eliminate redundancy and update/delete anomalies. 1NF requires atomic values; 2NF removes partial dependencies on composite keys; 3NF removes transitive dependencies; BCNF requires that for every functional dependency X -> Y, X must be a superkey.",
+            "evaluation": {
+              "score": 8,
+              "rating": "Very Good",
+              "covered_concepts": [
+                "1NF",
+                "2NF",
+                "3NF",
+                "BCNF",
+                "atomic values",
+                "functional dependency",
+                "transitive dependency"
+              ],
+              "missing_concepts": [
+                "denormalization for read-heavy workloads"
+              ],
+              "strengths": [
+                "Accurate mathematical definitions of dependencies across forms."
+              ],
+              "suggestions": [
+                "Mention when to denormalize for read-heavy analytics."
+              ],
+              "feedback": "Very strong relational modeling fundamentals.",
+              "interview_tip": "Remember: 3NF requires non-prime attributes depend only on the key."
+            }
+          },
+          {
+            "index": 5,
+            "question": "What is the difference between Optimistic and Pessimistic Locking?",
+            "concept": "Optimistic vs Pessimistic concurrency control in databases",
+            "keywords": [
+              "optimistic locking",
+              "pessimistic locking",
+              "concurrency control",
+              "version column",
+              "SELECT FOR UPDATE"
+            ],
+            "answer": "Pessimistic locking uses explicit database row locks (SELECT ... FOR UPDATE) to block concurrent writers, ideal for high-contention operations like bank transfers. Optimistic locking relies on a version or timestamp column; updates verify version matches before committing, yielding high throughput in low-contention environments.",
+            "evaluation": {
+              "score": 9,
+              "rating": "Excellent",
+              "covered_concepts": [
+                "pessimistic locking",
+                "optimistic locking",
+                "SELECT FOR UPDATE",
+                "version column",
+                "throughput vs contention"
+              ],
+              "missing_concepts": [
+                "deadlock handling in pessimistic locking"
+              ],
+              "strengths": [
+                "Contrasted performance tradeoffs with concrete practical use cases."
+              ],
+              "suggestions": [
+                "Mention potential deadlocks with multiple pessimistic locks."
+              ],
+              "feedback": "Clear, practical database engineering explanation.",
+              "interview_tip": "Use e-commerce checkout as example: pessimistic for scarce stock, optimistic for user profile."
+            }
+          }
+        ]
+      },
+      {
+        "id": "mock-java-104",
+        "timestamp": "2026-10-27T17:40:00.000Z",
+        "interview_type": "Technical",
+        "domain": "Java Programming",
+        "round": "Round 4: Java & Object-Oriented Engineering",
+        "duration_seconds": 420,
+        "questions_count": 5,
+        "average_score": 9.4,
+        "rating": "Excellent",
+        "scores": [
+          9,
+          10,
+          9,
+          9,
+          10
+        ],
+        "summary": "Java & OOP mock interview covering Polymorphism, Interfaces, Multithreading, Garbage Collection, and Python interoperability.",
+        "questions_detail": [
+          {
+            "index": 1,
+            "question": "Explain Inheritance and Polymorphism in Object-Oriented Programming with Java examples.",
+            "concept": "Inheritance and Polymorphism in Java",
+            "keywords": [
+              "inheritance",
+              "polymorphism",
+              "method overriding",
+              "method overloading",
+              "dynamic dispatch"
+            ],
+            "answer": "Inheritance allows a child class to inherit fields and methods from a parent class using 'extends'. Polymorphism allows objects to take multiple forms: compile-time polymorphism via method overloading, and runtime polymorphism via method overriding using dynamic method dispatch.",
+            "evaluation": {
+              "score": 9,
+              "rating": "Excellent",
+              "covered_concepts": [
+                "inheritance",
+                "polymorphism",
+                "method overriding",
+                "method overloading",
+                "dynamic method dispatch"
+              ],
+              "missing_concepts": [
+                "super keyword"
+              ],
+              "strengths": [
+                "Differentiated compile-time overloading from runtime dynamic dispatch."
+              ],
+              "suggestions": [
+                "Mention 'super' keyword for constructor chaining."
+              ],
+              "feedback": "Outstanding OOP answer.",
+              "interview_tip": "Dynamic dispatch relies on vtable in JVM."
+            }
+          },
+          {
+            "index": 2,
+            "question": "What is the difference between an Abstract Class and an Interface in Java 8+?",
+            "concept": "Abstract Class vs Interface in modern Java",
+            "keywords": [
+              "abstract class",
+              "interface",
+              "default methods",
+              "multiple inheritance",
+              "state"
+            ],
+            "answer": "An interface defines a contract; since Java 8, it can have default and static methods, and Java supports implementing multiple interfaces. An abstract class can maintain state with instance variables, constructors, and non-static fields, but Java only permits single class inheritance.",
+            "evaluation": {
+              "score": 10,
+              "rating": "Outstanding",
+              "covered_concepts": [
+                "interface",
+                "abstract class",
+                "default methods",
+                "multiple interface inheritance",
+                "state/constructors"
+              ],
+              "missing_concepts": [],
+              "strengths": [
+                "Accurately captured Java 8 default methods and single vs multiple inheritance."
+              ],
+              "suggestions": [
+                "None \u2014 textbook perfect."
+              ],
+              "feedback": "Exemplary answer demonstrating modern Java knowledge.",
+              "interview_tip": "Use interface for capabilities ('Comparable'), abstract class for base identity ('Animal')."
+            }
+          },
+          {
+            "index": 3,
+            "question": "How does Multithreading work in Java and what is the difference between synchronized and ReentrantLock?",
+            "concept": "Java multithreading and concurrency locks",
+            "keywords": [
+              "multithreading",
+              "synchronized",
+              "ReentrantLock",
+              "deadlock",
+              "fairness",
+              "tryLock"
+            ],
+            "answer": "Java multithreading executes concurrent tasks using Thread or ExecutorService. The 'synchronized' keyword provides implicit intrinsic monitor locks. ReentrantLock provides advanced capabilities: explicit lock/unlock, tryLock with timeout, fair locking policies, and multiple Condition variables.",
+            "evaluation": {
+              "score": 9,
+              "rating": "Excellent",
+              "covered_concepts": [
+                "multithreading",
+                "synchronized",
+                "ReentrantLock",
+                "tryLock timeout",
+                "fairness",
+                "Condition"
+              ],
+              "missing_concepts": [
+                "finally block for lock.unlock()"
+              ],
+              "strengths": [
+                "Covered tryLock with timeout and fairness policies."
+              ],
+              "suggestions": [
+                "Always emphasize putting lock.unlock() inside a finally block."
+              ],
+              "feedback": "High level concurrency comprehension.",
+              "interview_tip": "Always mention wrapping lock.unlock() in finally to prevent permanent deadlocks."
+            }
+          },
+          {
+            "index": 4,
+            "question": "In Python, what is the difference between list comprehensions and generators for memory efficiency?",
+            "concept": "Python list comprehensions vs generators",
+            "keywords": [
+              "Python",
+              "list comprehension",
+              "generator",
+              "yield",
+              "lazy evaluation",
+              "memory"
+            ],
+            "answer": "List comprehensions create the entire list in memory eagerly inside square brackets. Generators use parentheses or the 'yield' keyword to evaluate elements lazily on demand (one at a time), which avoids high RAM consumption when processing massive streams or datasets.",
+            "evaluation": {
+              "score": 9,
+              "rating": "Excellent",
+              "covered_concepts": [
+                "Python",
+                "list comprehension",
+                "generator",
+                "yield",
+                "lazy evaluation",
+                "memory efficiency"
+              ],
+              "missing_concepts": [
+                "generator __next__() iterator protocol"
+              ],
+              "strengths": [
+                "Clear explanation of lazy evaluation vs eager allocation."
+              ],
+              "suggestions": [
+                "Mention the iterator protocol (__iter__ and __next__)."
+              ],
+              "feedback": "Great cross-language Python memory explanation.",
+              "interview_tip": "Highlight that generators have O(1) space complexity."
+            }
+          },
+          {
+            "index": 5,
+            "question": "How does Garbage Collection work in the Java Virtual Machine (JVM)?",
+            "concept": "JVM Garbage Collection and Generational Heap",
+            "keywords": [
+              "JVM",
+              "Garbage Collection",
+              "Eden",
+              "Survivor",
+              "Tenured",
+              "Young Generation",
+              "Mark and Sweep"
+            ],
+            "answer": "The JVM heap is divided into Young Generation (Eden, S0, S1) and Old/Tenured Generation. New objects are allocated in Eden. Minor GC collects short-lived objects using Mark-Copy into Survivor spaces. Objects that survive multiple GC cycles get promoted to the Old Generation, where Major/Full GC runs using Mark-Sweep-Compact.",
+            "evaluation": {
+              "score": 10,
+              "rating": "Outstanding",
+              "covered_concepts": [
+                "JVM",
+                "Eden",
+                "Survivor spaces",
+                "Tenured generation",
+                "Minor GC",
+                "Major GC",
+                "Mark-Copy",
+                "Mark-Sweep-Compact"
+              ],
+              "missing_concepts": [],
+              "strengths": [
+                "Complete coverage of generational hypothesis and generational spaces."
+              ],
+              "suggestions": [
+                "Mention modern collectors like G1GC and ZGC."
+              ],
+              "feedback": "Perfect 10/10 JVM architecture answer.",
+              "interview_tip": "The generational hypothesis states most objects die young."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "demo@student.edu": {
+    "profile": {
+      "name": "Aarav Sharma",
+      "email": "demo@student.edu",
+      "college": "National Institute of Technology",
+      "degree": "B.Tech in Computer Science & Engineering",
+      "grad_year": "2026",
+      "target_role": "Software Development Engineer (SDE-1)",
+      "target_companies": [
+        "Google",
+        "Microsoft",
+        "Amazon",
+        "Infosys",
+        "Adobe"
+      ],
+      "skills": [
+        "Data Structures",
+        "Algorithms",
+        "Java",
+        "Python",
+        "SQL",
+        "DBMS",
+        "Operating Systems",
+        "System Design"
+      ],
+      "bio": "Final-year Computer Science undergraduate actively training for campus placements and top tech company technical interviews."
+    },
+    "history": [
+      {
+        "id": "mock-cs-101",
+        "timestamp": "2026-10-24T10:15:00.000Z",
+        "interview_type": "CS",
+        "domain": "General Computer Science",
+        "round": "Round 1: CS Fundamentals",
+        "duration_seconds": 290,
+        "questions_count": 5,
+        "average_score": 7.2,
+        "rating": "Very Good",
+        "scores": [
+          7,
+          7,
+          7,
+          7,
+          8
+        ],
+        "summary": "General Computer Science mock interview covering Operating Systems, Networks, and Memory Management.",
+        "questions_detail": [
+          {
+            "index": 1,
+            "question": "What is the difference between a process and a thread?",
+            "concept": "Difference between a process and a thread",
+            "keywords": [
+              "process",
+              "thread",
+              "address space",
+              "memory sharing",
+              "context switch"
+            ],
+            "answer": "A process is an executing program instance with its own dedicated memory space, while a thread is a lightweight unit of execution that shares heap memory and code with other threads in the same process.",
+            "evaluation": {
+              "score": 7,
+              "rating": "Very Good",
+              "covered_concepts": [
+                "process",
+                "thread",
+                "memory sharing",
+                "context switch"
+              ],
+              "missing_concepts": [
+                "inter-process communication"
+              ],
+              "strengths": [
+                "Accurately highlighted virtual memory isolation vs thread shared memory."
+              ],
+              "suggestions": [
+                "Mention context switching cost difference."
+              ],
+              "feedback": "Strong foundational operating systems answer.",
+              "interview_tip": "Always contrast memory overhead and context switching cost."
+            }
+          },
+          {
+            "index": 2,
+            "question": "What is the difference between TCP and UDP?",
+            "concept": "Difference between TCP and UDP protocols",
+            "keywords": [
+              "TCP",
+              "UDP",
+              "connection-oriented",
+              "handshake",
+              "reliability",
+              "packet loss"
+            ],
+            "answer": "TCP is connection-oriented, guarantees packet ordering and delivery via a 3-way handshake and retransmission. UDP is connectionless and lightweight with no delivery guarantees, used for VoIP and live streaming.",
+            "evaluation": {
+              "score": 7,
+              "rating": "Very Good",
+              "covered_concepts": [
+                "TCP",
+                "UDP",
+                "three-way handshake",
+                "reliability",
+                "packet ordering"
+              ],
+              "missing_concepts": [
+                "flow control",
+                "congestion control"
+              ],
+              "strengths": [
+                "Clear comparison of reliability and speed tradeoffs."
+              ],
+              "suggestions": [
+                "Add window-based flow control."
+              ],
+              "feedback": "Concise and interview-ready networking comparison.",
+              "interview_tip": "Structure networking answers around reliability vs speed."
+            }
+          },
+          {
+            "index": 3,
+            "question": "Explain CPU scheduling algorithms: Round Robin vs Preemptive Priority.",
+            "concept": "CPU scheduling algorithms in Operating Systems",
+            "keywords": [
+              "CPU scheduling",
+              "Round Robin",
+              "time quantum",
+              "preemptive priority",
+              "starvation"
+            ],
+            "answer": "Round Robin assigns each process a fixed time quantum in a circular queue, ensuring fairness and starvation-free scheduling. Preemptive Priority schedules the highest priority process immediately, but low-priority jobs may suffer starvation without aging techniques.",
+            "evaluation": {
+              "score": 7,
+              "rating": "Very Good",
+              "covered_concepts": [
+                "Round Robin",
+                "time quantum",
+                "preemptive priority",
+                "starvation",
+                "aging"
+              ],
+              "missing_concepts": [
+                "context switch overhead when quantum is too small"
+              ],
+              "strengths": [
+                "Covered starvation prevention with aging."
+              ],
+              "suggestions": [
+                "Mention tradeoff between quantum size and response time."
+              ],
+              "feedback": "Very good operating systems concepts.",
+              "interview_tip": "Mention aging as the solution for starvation."
+            }
+          },
+          {
+            "index": 4,
+            "question": "How do you detect deadlocks and what are the four Coffman conditions?",
+            "concept": "Deadlock detection and Coffman conditions",
+            "keywords": [
+              "deadlock",
+              "Coffman conditions",
+              "Mutual Exclusion",
+              "Hold and Wait",
+              "No Preemption",
+              "Circular Wait"
+            ],
+            "answer": "The four Coffman conditions required for deadlock are: 1) Mutual Exclusion, 2) Hold and Wait, 3) No Preemption, and 4) Circular Wait. Deadlocks can be detected using cycle detection on a resource allocation wait-for graph.",
+            "evaluation": {
+              "score": 7,
+              "rating": "Very Good",
+              "covered_concepts": [
+                "Mutual Exclusion",
+                "Hold and Wait",
+                "No Preemption",
+                "Circular Wait",
+                "wait-for graph"
+              ],
+              "missing_concepts": [
+                "Banker's algorithm"
+              ],
+              "strengths": [
+                "Correctly listed all four Coffman conditions."
+              ],
+              "suggestions": [
+                "Mention Banker's algorithm for avoidance."
+              ],
+              "feedback": "Clean and accurate deadlock explanation.",
+              "interview_tip": "State that breaking Circular Wait via total resource ordering prevents deadlocks."
+            }
+          },
+          {
+            "index": 5,
+            "question": "Explain virtual memory and paging in modern operating systems.",
+            "concept": "Virtual memory and paging mechanics",
+            "keywords": [
+              "virtual memory",
+              "paging",
+              "page table",
+              "TLB",
+              "page fault",
+              "frame"
+            ],
+            "answer": "Virtual memory gives programs an illusion of continuous memory by mapping virtual pages to physical frames via page tables. The TLB caches frequent mappings. When a page is not resident in RAM, a page fault triggers the OS to fetch it from disk swap.",
+            "evaluation": {
+              "score": 8,
+              "rating": "Very Good",
+              "covered_concepts": [
+                "virtual memory",
+                "paging",
+                "page table",
+                "TLB",
+                "page fault",
+                "swap"
+              ],
+              "missing_concepts": [
+                "inverted page tables"
+              ],
+              "strengths": [
+                "Covered page table translation, TLB cache, and page fault handling."
+              ],
+              "suggestions": [
+                "Mention page replacement algorithms like LRU."
+              ],
+              "feedback": "Excellent, well-rounded operating systems answer.",
+              "interview_tip": "Mention TLB hit ratio importance for memory performance."
+            }
+          }
+        ]
+      },
+      {
+        "id": "mock-dsa-102",
+        "timestamp": "2026-10-25T14:30:00.000Z",
+        "interview_type": "Technical",
+        "domain": "Data Structures & Algorithms",
+        "round": "Round 2: Problem Solving & DSA",
+        "duration_seconds": 345,
+        "questions_count": 5,
+        "average_score": 8.0,
+        "rating": "Very Good",
+        "scores": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "summary": "Data Structures & Algorithms interview covering Trees, Graphs, Caches, and Dynamic Programming.",
+        "questions_detail": [
+          {
+            "index": 1,
+            "question": "What is the difference between a Binary Tree and a Binary Search Tree?",
+            "concept": "Binary Tree vs Binary Search Tree properties",
+            "keywords": [
+              "Binary Tree",
+              "Binary Search Tree",
+              "ordering property",
+              "left smaller",
+              "right greater",
+              "O(log N)"
+            ],
+            "answer": "A Binary Tree allows up to two children per node. A Binary Search Tree enforces the ordering invariant: every node in the left subtree is strictly less than the root, and every node in the right subtree is strictly greater. Inorder traversal yields sorted elements.",
+            "evaluation": {
+              "score": 8,
+              "rating": "Very Good",
+              "covered_concepts": [
+                "Binary Tree",
+                "ordering property",
+                "inorder traversal sorted",
+                "left smaller",
+                "right greater"
+              ],
+              "missing_concepts": [
+                "balanced self-balancing variants"
+              ],
+              "strengths": [
+                "Correctly highlighted that inorder traversal produces sorted order."
+              ],
+              "suggestions": [
+                "Mention AVL or Red-Black trees to avoid O(N) skew."
+              ],
+              "feedback": "Strong DSA foundation.",
+              "interview_tip": "Always mention that inorder traversal of BST gives sorted keys."
+            }
+          },
+          {
+            "index": 2,
+            "question": "Explain how Dijkstra's algorithm finds the shortest path in a weighted graph.",
+            "concept": "Dijkstra shortest path algorithm",
+            "keywords": [
+              "Dijkstra",
+              "shortest path",
+              "min-heap",
+              "priority queue",
+              "greedy",
+              "relaxation",
+              "non-negative"
+            ],
+            "answer": "Dijkstra is a greedy algorithm that finds the shortest path from a single source in non-negative weighted graphs. It extracts the vertex with minimum tentative distance from a min-heap priority queue and relaxes its adjacent edges in O((V + E) log V) time.",
+            "evaluation": {
+              "score": 8,
+              "rating": "Very Good",
+              "covered_concepts": [
+                "greedy",
+                "min-heap",
+                "priority queue",
+                "relaxation",
+                "non-negative weights",
+                "O((V+E)logV)"
+              ],
+              "missing_concepts": [],
+              "strengths": [
+                "Explicitly covered non-negative weight restriction and complexity."
+              ],
+              "suggestions": [
+                "Mention Bellman-Ford for negative edge weights."
+              ],
+              "feedback": "Outstanding algorithm explanation.",
+              "interview_tip": "Clarify why Dijkstra fails on negative weight cycles."
+            }
+          },
+          {
+            "index": 3,
+            "question": "How does an LRU Cache work and what data structures implement it in O(1)?",
+            "concept": "LRU Cache design with Hash Map and Doubly Linked List",
+            "keywords": [
+              "LRU Cache",
+              "doubly linked list",
+              "hash map",
+              "O(1) get",
+              "O(1) put",
+              "eviction"
+            ],
+            "answer": "An LRU Cache combines a Hash Map with a Doubly Linked List to achieve O(1) time complexity for both get and put operations. The hash map stores key-to-node references for instant lookup, while the doubly linked list maintains access recency order.",
+            "evaluation": {
+              "score": 8,
+              "rating": "Very Good",
+              "covered_concepts": [
+                "hash map",
+                "doubly linked list",
+                "O(1) get/put",
+                "recency ordering",
+                "eviction"
+              ],
+              "missing_concepts": [
+                "dummy head/tail sentinel nodes"
+              ],
+              "strengths": [
+                "Clear justification for why both data structures are combined."
+              ],
+              "suggestions": [
+                "Mention dummy sentinel head and tail nodes."
+              ],
+              "feedback": "Classic placement question executed clearly.",
+              "interview_tip": "Explain that singly linked lists cannot delete in O(1) without predecessor."
+            }
+          },
+          {
+            "index": 4,
+            "question": "Explain cycle detection in a linked list using Floyd's algorithm.",
+            "concept": "Floyd's Tortoise and Hare cycle detection algorithm",
+            "keywords": [
+              "Floyd's algorithm",
+              "two pointers",
+              "slow pointer",
+              "fast pointer",
+              "cycle detection",
+              "O(1) space"
+            ],
+            "answer": "Floyd's cycle detection uses two pointers: slow moving 1 step and fast moving 2 steps. If a cycle exists, the fast pointer will lap and meet the slow pointer in O(N) time and O(1) space.",
+            "evaluation": {
+              "score": 8,
+              "rating": "Very Good",
+              "covered_concepts": [
+                "slow pointer",
+                "fast pointer",
+                "cycle detection",
+                "O(1) space",
+                "O(N) time"
+              ],
+              "missing_concepts": [
+                "finding the start node of the cycle"
+              ],
+              "strengths": [
+                "Accurate relative speed proof."
+              ],
+              "suggestions": [
+                "Explain how resetting one pointer to head finds cycle entrance."
+              ],
+              "feedback": "Very clear two-pointer demonstration.",
+              "interview_tip": "Mention meeting point distance equals head distance."
+            }
+          },
+          {
+            "index": 5,
+            "question": "Explain dynamic programming with the 0/1 Knapsack problem.",
+            "concept": "0/1 Knapsack dynamic programming state and transitions",
+            "keywords": [
+              "0/1 Knapsack",
+              "dynamic programming",
+              "optimal substructure",
+              "overlapping subproblems",
+              "state DP[i][w]"
+            ],
+            "answer": "0/1 Knapsack defines DP[i][w] as the maximum value using first i items within weight limit w. State transition: DP[i][w] = max(DP[i-1][w], val[i] + DP[i-1][w - wt[i]]). Space can be optimized to 1D O(W) iterating backwards.",
+            "evaluation": {
+              "score": 8,
+              "rating": "Very Good",
+              "covered_concepts": [
+                "optimal substructure",
+                "state definition",
+                "recurrence relation",
+                "1D space optimization"
+              ],
+              "missing_concepts": [
+                "pseudo-polynomial time explanation"
+              ],
+              "strengths": [
+                "Included 1D reverse iteration optimization."
+              ],
+              "suggestions": [
+                "Clarify pseudo-polynomial vs polynomial time."
+              ],
+              "feedback": "Strong algorithmic formulation.",
+              "interview_tip": "Reverse 1D iteration prevents re-using the current item."
+            }
+          }
+        ]
+      },
+      {
+        "id": "mock-sql-103",
+        "timestamp": "2026-10-26T16:20:00.000Z",
+        "interview_type": "Technical",
+        "domain": "SQL & Databases",
+        "round": "Round 3: Database & Backend Systems",
+        "duration_seconds": 380,
+        "questions_count": 5,
+        "average_score": 8.6,
+        "rating": "Excellent",
+        "scores": [
+          8,
+          9,
+          9,
+          8,
+          9
+        ],
+        "summary": "SQL & Database Engineering interview covering ACID, B+ Tree Indexing, Foreign Keys, Normalization, and Concurrency.",
+        "questions_detail": [
+          {
+            "index": 1,
+            "question": "Explain ACID properties in relational database management systems.",
+            "concept": "ACID properties in database transactions",
+            "keywords": [
+              "Atomicity",
+              "Consistency",
+              "Isolation",
+              "Durability",
+              "transaction",
+              "WAL"
+            ],
+            "answer": "ACID guarantees transactional integrity. Atomicity ensures all operations commit or rollback. Consistency maintains database constraints. Isolation prevents concurrent transactions from interfering. Durability guarantees committed changes persist via Write-Ahead Logging (WAL).",
+            "evaluation": {
+              "score": 8,
+              "rating": "Very Good",
+              "covered_concepts": [
+                "Atomicity",
+                "Consistency",
+                "Isolation",
+                "Durability",
+                "WAL",
+                "rollback"
+              ],
+              "missing_concepts": [
+                "isolation levels: read committed vs serializable"
+              ],
+              "strengths": [
+                "Mentioned WAL logging for durability."
+              ],
+              "suggestions": [
+                "Discuss isolation levels like Read Committed vs Serializable."
+              ],
+              "feedback": "Solid, complete transaction summary.",
+              "interview_tip": "Give a quick banking debit/credit transfer example."
+            }
+          },
+          {
+            "index": 2,
+            "question": "What is a Foreign Key and how does it enforce referential integrity?",
+            "concept": "Foreign Key constraints and referential integrity",
+            "keywords": [
+              "foreign key",
+              "primary key",
+              "referential integrity",
+              "cascade delete",
+              "table constraint"
+            ],
+            "answer": "A Foreign Key is a field in one table referencing the Primary Key of another table. It enforces referential integrity by preventing orphaned records and supports actions like ON DELETE CASCADE or ON DELETE RESTRICT.",
+            "evaluation": {
+              "score": 9,
+              "rating": "Excellent",
+              "covered_concepts": [
+                "foreign key",
+                "primary key",
+                "referential integrity",
+                "cascade delete",
+                "orphan prevention"
+              ],
+              "missing_concepts": [],
+              "strengths": [
+                "Covered ON DELETE CASCADE and orphan prevention."
+              ],
+              "suggestions": [
+                "Mention indexing foreign key columns for JOIN performance."
+              ],
+              "feedback": "Clear, comprehensive database answer.",
+              "interview_tip": "Always index foreign key columns to avoid table scans on joins."
+            }
+          },
+          {
+            "index": 3,
+            "question": "Explain how B+ Trees optimize range queries in database indexing.",
+            "concept": "B+ Tree database index and range queries",
+            "keywords": [
+              "B+ Tree",
+              "database index",
+              "range query",
+              "leaf nodes",
+              "linked list",
+              "sequential scan"
+            ],
+            "answer": "In a B+ Tree, all data records are stored strictly in leaf nodes, and leaf nodes are linked sequentially in a doubly linked list. For range queries (BETWEEN x AND y), the engine traverses O(log N) to the start leaf and then simply scans sequentially along the leaf pointers without re-traversing the tree.",
+            "evaluation": {
+              "score": 9,
+              "rating": "Excellent",
+              "covered_concepts": [
+                "B+ Tree",
+                "leaf nodes",
+                "sequential linked list",
+                "range query",
+                "O(log N) entry point"
+              ],
+              "missing_concepts": [
+                "clustered vs secondary index difference"
+              ],
+              "strengths": [
+                "Accurately highlighted sequential leaf traversal."
+              ],
+              "suggestions": [
+                "Contrast clustered vs unclustered index storage."
+              ],
+              "feedback": "Exceptional depth on storage engine indexing.",
+              "interview_tip": "Sequential disk I/O on leaf pages is orders of magnitude faster than random seeks."
+            }
+          },
+          {
+            "index": 4,
+            "question": "Explain Database Normalization from 1NF through BCNF.",
+            "concept": "Database normalization forms and anomaly reduction",
+            "keywords": [
+              "normalization",
+              "1NF",
+              "2NF",
+              "3NF",
+              "BCNF",
+              "functional dependency",
+              "redundancy"
+            ],
+            "answer": "Normalization organizes database tables to eliminate redundancy and update/delete anomalies. 1NF requires atomic values; 2NF removes partial dependencies on composite keys; 3NF removes transitive dependencies; BCNF requires that for every functional dependency X -> Y, X must be a superkey.",
+            "evaluation": {
+              "score": 8,
+              "rating": "Very Good",
+              "covered_concepts": [
+                "1NF",
+                "2NF",
+                "3NF",
+                "BCNF",
+                "atomic values",
+                "functional dependency",
+                "transitive dependency"
+              ],
+              "missing_concepts": [
+                "denormalization for read-heavy workloads"
+              ],
+              "strengths": [
+                "Accurate mathematical definitions of dependencies across forms."
+              ],
+              "suggestions": [
+                "Mention when to denormalize for read-heavy analytics."
+              ],
+              "feedback": "Very strong relational modeling fundamentals.",
+              "interview_tip": "Remember: 3NF requires non-prime attributes depend only on the key."
+            }
+          },
+          {
+            "index": 5,
+            "question": "What is the difference between Optimistic and Pessimistic Locking?",
+            "concept": "Optimistic vs Pessimistic concurrency control in databases",
+            "keywords": [
+              "optimistic locking",
+              "pessimistic locking",
+              "concurrency control",
+              "version column",
+              "SELECT FOR UPDATE"
+            ],
+            "answer": "Pessimistic locking uses explicit database row locks (SELECT ... FOR UPDATE) to block concurrent writers, ideal for high-contention operations like bank transfers. Optimistic locking relies on a version or timestamp column; updates verify version matches before committing, yielding high throughput in low-contention environments.",
+            "evaluation": {
+              "score": 9,
+              "rating": "Excellent",
+              "covered_concepts": [
+                "pessimistic locking",
+                "optimistic locking",
+                "SELECT FOR UPDATE",
+                "version column",
+                "throughput vs contention"
+              ],
+              "missing_concepts": [
+                "deadlock handling in pessimistic locking"
+              ],
+              "strengths": [
+                "Contrasted performance tradeoffs with concrete practical use cases."
+              ],
+              "suggestions": [
+                "Mention potential deadlocks with multiple pessimistic locks."
+              ],
+              "feedback": "Clear, practical database engineering explanation.",
+              "interview_tip": "Use e-commerce checkout as example: pessimistic for scarce stock, optimistic for user profile."
+            }
+          }
+        ]
+      },
+      {
+        "id": "mock-java-104",
+        "timestamp": "2026-10-27T17:40:00.000Z",
+        "interview_type": "Technical",
+        "domain": "Java Programming",
+        "round": "Round 4: Java & Object-Oriented Engineering",
+        "duration_seconds": 420,
+        "questions_count": 5,
+        "average_score": 9.4,
+        "rating": "Excellent",
+        "scores": [
+          9,
+          10,
+          9,
+          9,
+          10
+        ],
+        "summary": "Java & OOP mock interview covering Polymorphism, Interfaces, Multithreading, Garbage Collection, and Python interoperability.",
+        "questions_detail": [
+          {
+            "index": 1,
+            "question": "Explain Inheritance and Polymorphism in Object-Oriented Programming with Java examples.",
+            "concept": "Inheritance and Polymorphism in Java",
+            "keywords": [
+              "inheritance",
+              "polymorphism",
+              "method overriding",
+              "method overloading",
+              "dynamic dispatch"
+            ],
+            "answer": "Inheritance allows a child class to inherit fields and methods from a parent class using 'extends'. Polymorphism allows objects to take multiple forms: compile-time polymorphism via method overloading, and runtime polymorphism via method overriding using dynamic method dispatch.",
+            "evaluation": {
+              "score": 9,
+              "rating": "Excellent",
+              "covered_concepts": [
+                "inheritance",
+                "polymorphism",
+                "method overriding",
+                "method overloading",
+                "dynamic method dispatch"
+              ],
+              "missing_concepts": [
+                "super keyword"
+              ],
+              "strengths": [
+                "Differentiated compile-time overloading from runtime dynamic dispatch."
+              ],
+              "suggestions": [
+                "Mention 'super' keyword for constructor chaining."
+              ],
+              "feedback": "Outstanding OOP answer.",
+              "interview_tip": "Dynamic dispatch relies on vtable in JVM."
+            }
+          },
+          {
+            "index": 2,
+            "question": "What is the difference between an Abstract Class and an Interface in Java 8+?",
+            "concept": "Abstract Class vs Interface in modern Java",
+            "keywords": [
+              "abstract class",
+              "interface",
+              "default methods",
+              "multiple inheritance",
+              "state"
+            ],
+            "answer": "An interface defines a contract; since Java 8, it can have default and static methods, and Java supports implementing multiple interfaces. An abstract class can maintain state with instance variables, constructors, and non-static fields, but Java only permits single class inheritance.",
+            "evaluation": {
+              "score": 10,
+              "rating": "Outstanding",
+              "covered_concepts": [
+                "interface",
+                "abstract class",
+                "default methods",
+                "multiple interface inheritance",
+                "state/constructors"
+              ],
+              "missing_concepts": [],
+              "strengths": [
+                "Accurately captured Java 8 default methods and single vs multiple inheritance."
+              ],
+              "suggestions": [
+                "None \u2014 textbook perfect."
+              ],
+              "feedback": "Exemplary answer demonstrating modern Java knowledge.",
+              "interview_tip": "Use interface for capabilities ('Comparable'), abstract class for base identity ('Animal')."
+            }
+          },
+          {
+            "index": 3,
+            "question": "How does Multithreading work in Java and what is the difference between synchronized and ReentrantLock?",
+            "concept": "Java multithreading and concurrency locks",
+            "keywords": [
+              "multithreading",
+              "synchronized",
+              "ReentrantLock",
+              "deadlock",
+              "fairness",
+              "tryLock"
+            ],
+            "answer": "Java multithreading executes concurrent tasks using Thread or ExecutorService. The 'synchronized' keyword provides implicit intrinsic monitor locks. ReentrantLock provides advanced capabilities: explicit lock/unlock, tryLock with timeout, fair locking policies, and multiple Condition variables.",
+            "evaluation": {
+              "score": 9,
+              "rating": "Excellent",
+              "covered_concepts": [
+                "multithreading",
+                "synchronized",
+                "ReentrantLock",
+                "tryLock timeout",
+                "fairness",
+                "Condition"
+              ],
+              "missing_concepts": [
+                "finally block for lock.unlock()"
+              ],
+              "strengths": [
+                "Covered tryLock with timeout and fairness policies."
+              ],
+              "suggestions": [
+                "Always emphasize putting lock.unlock() inside a finally block."
+              ],
+              "feedback": "High level concurrency comprehension.",
+              "interview_tip": "Always mention wrapping lock.unlock() in finally to prevent permanent deadlocks."
+            }
+          },
+          {
+            "index": 4,
+            "question": "In Python, what is the difference between list comprehensions and generators for memory efficiency?",
+            "concept": "Python list comprehensions vs generators",
+            "keywords": [
+              "Python",
+              "list comprehension",
+              "generator",
+              "yield",
+              "lazy evaluation",
+              "memory"
+            ],
+            "answer": "List comprehensions create the entire list in memory eagerly inside square brackets. Generators use parentheses or the 'yield' keyword to evaluate elements lazily on demand (one at a time), which avoids high RAM consumption when processing massive streams or datasets.",
+            "evaluation": {
+              "score": 9,
+              "rating": "Excellent",
+              "covered_concepts": [
+                "Python",
+                "list comprehension",
+                "generator",
+                "yield",
+                "lazy evaluation",
+                "memory efficiency"
+              ],
+              "missing_concepts": [
+                "generator __next__() iterator protocol"
+              ],
+              "strengths": [
+                "Clear explanation of lazy evaluation vs eager allocation."
+              ],
+              "suggestions": [
+                "Mention the iterator protocol (__iter__ and __next__)."
+              ],
+              "feedback": "Great cross-language Python memory explanation.",
+              "interview_tip": "Highlight that generators have O(1) space complexity."
+            }
+          },
+          {
+            "index": 5,
+            "question": "How does Garbage Collection work in the Java Virtual Machine (JVM)?",
+            "concept": "JVM Garbage Collection and Generational Heap",
+            "keywords": [
+              "JVM",
+              "Garbage Collection",
+              "Eden",
+              "Survivor",
+              "Tenured",
+              "Young Generation",
+              "Mark and Sweep"
+            ],
+            "answer": "The JVM heap is divided into Young Generation (Eden, S0, S1) and Old/Tenured Generation. New objects are allocated in Eden. Minor GC collects short-lived objects using Mark-Copy into Survivor spaces. Objects that survive multiple GC cycles get promoted to the Old Generation, where Major/Full GC runs using Mark-Sweep-Compact.",
+            "evaluation": {
+              "score": 10,
+              "rating": "Outstanding",
+              "covered_concepts": [
+                "JVM",
+                "Eden",
+                "Survivor spaces",
+                "Tenured generation",
+                "Minor GC",
+                "Major GC",
+                "Mark-Copy",
+                "Mark-Sweep-Compact"
+              ],
+              "missing_concepts": [],
+              "strengths": [
+                "Complete coverage of generational hypothesis and generational spaces."
+              ],
+              "suggestions": [
+                "Mention modern collectors like G1GC and ZGC."
+              ],
+              "feedback": "Perfect 10/10 JVM architecture answer.",
+              "interview_tip": "The generational hypothesis states most objects die young."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

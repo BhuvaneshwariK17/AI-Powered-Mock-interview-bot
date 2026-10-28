@@ -564,7 +564,7 @@
     "domain": "General Computer Science",
     "category": "Data Structures",
     "concept": "What is a stack and where is it used",
-    "question": "How would you explain what is a stack and where is it used to an interviewer?",
+    "question": "What is a stack and where is it used?",
     "keywords": [
       "stack",
       "LIFO",
@@ -578,7 +578,7 @@
     "domain": "General Computer Science",
     "category": "Data Structures",
     "concept": "What is a queue and where is it used",
-    "question": "How would you explain what is a queue and where is it used to an interviewer?",
+    "question": "What is a queue and where is it used?",
     "keywords": [
       "queue",
       "FIFO",
@@ -592,7 +592,7 @@
     "domain": "General Computer Science",
     "category": "Data Structures",
     "concept": "What is a linked list",
-    "question": "How would you explain what is a linked list to an interviewer?",
+    "question": "What is a linked list?",
     "keywords": [
       "linked list",
       "node",
@@ -606,7 +606,7 @@
     "domain": "General Computer Science",
     "category": "Data Structures",
     "concept": "What is a binary tree",
-    "question": "How would you explain what is a binary tree to an interviewer?",
+    "question": "What is a binary tree?",
     "keywords": [
       "binary tree",
       "node",
@@ -620,7 +620,7 @@
     "domain": "General Computer Science",
     "category": "Data Structures",
     "concept": "What is a binary search tree",
-    "question": "How would you explain what is a binary search tree to an interviewer?",
+    "question": "What is a binary search tree?",
     "keywords": [
       "binary search tree",
       "left",
@@ -634,7 +634,7 @@
     "domain": "General Computer Science",
     "category": "Algorithms",
     "concept": "What is binary search and what is its time complexity",
-    "question": "How would you explain what is binary search and what is its time complexity to an interviewer?",
+    "question": "What is binary search and what is its time complexity?",
     "keywords": [
       "binary search",
       "sorted",
@@ -648,7 +648,7 @@
     "domain": "General Computer Science",
     "category": "Algorithms",
     "concept": "What is linear search",
-    "question": "How would you explain what is linear search to an interviewer?",
+    "question": "What is linear search?",
     "keywords": [
       "linear search",
       "sequential",
@@ -661,7 +661,7 @@
     "domain": "General Computer Science",
     "category": "Algorithms",
     "concept": "What is the difference between BFS and DFS",
-    "question": "How would you explain what is the difference between bfs and dfs to an interviewer?",
+    "question": "What is the difference between BFS and DFS?",
     "keywords": [
       "BFS",
       "DFS",
@@ -675,7 +675,7 @@
     "domain": "General Computer Science",
     "category": "Algorithms",
     "concept": "What is time complexity",
-    "question": "How would you explain what is time complexity to an interviewer?",
+    "question": "What is time complexity?",
     "keywords": [
       "time complexity",
       "input size",
@@ -689,7 +689,7 @@
     "domain": "General Computer Science",
     "category": "Algorithms",
     "concept": "What is space complexity",
-    "question": "How would you explain what is space complexity to an interviewer?",
+    "question": "What is space complexity?",
     "keywords": [
       "space complexity",
       "memory",
@@ -703,7 +703,7 @@
     "domain": "General Computer Science",
     "category": "Operating Systems",
     "concept": "What is a process",
-    "question": "How would you explain what is a process to an interviewer?",
+    "question": "What is a process?",
     "keywords": [
       "process",
       "program",
@@ -717,7 +717,7 @@
     "domain": "General Computer Science",
     "category": "Operating Systems",
     "concept": "What is a thread",
-    "question": "How would you explain what is a thread to an interviewer?",
+    "question": "What is a thread?",
     "keywords": [
       "thread",
       "process",
@@ -731,7 +731,7 @@
     "domain": "General Computer Science",
     "category": "Operating Systems",
     "concept": "What is a deadlock",
-    "question": "How would you explain what is a deadlock to an interviewer?",
+    "question": "What is a deadlock?",
     "keywords": [
       "deadlock",
       "process",
@@ -745,7 +745,7 @@
     "domain": "General Computer Science",
     "category": "Operating Systems",
     "concept": "What is virtual memory",
-    "question": "How would you explain what is virtual memory to an interviewer?",
+    "question": "What is virtual memory?",
     "keywords": [
       "virtual memory",
       "RAM",
@@ -759,7 +759,7 @@
     "domain": "General Computer Science",
     "category": "Operating Systems",
     "concept": "What is context switching",
-    "question": "How would you explain what is context switching to an interviewer?",
+    "question": "What is context switching?",
     "keywords": [
       "context switch",
       "process",
@@ -773,7 +773,7 @@
     "domain": "General Computer Science",
     "category": "Computer Networks",
     "concept": "What is an IP address",
-    "question": "How would you explain what is an ip address to an interviewer?",
+    "question": "What is an IP address?",
     "keywords": [
       "IP address",
       "network",
@@ -787,7 +787,7 @@
     "domain": "General Computer Science",
     "category": "Computer Networks",
     "concept": "What is the difference between TCP and UDP",
-    "question": "How would you explain what is the difference between tcp and udp to an interviewer?",
+    "question": "What is the difference between TCP and UDP?",
     "keywords": [
       "TCP",
       "UDP",
@@ -801,7 +801,7 @@
     "domain": "General Computer Science",
     "category": "Computer Networks",
     "concept": "What is DNS",
-    "question": "How would you explain what is dns to an interviewer?",
+    "question": "What is DNS?",
     "keywords": [
       "DNS",
       "domain",
@@ -815,7 +815,7 @@
     "domain": "General Computer Science",
     "category": "Computer Networks",
     "concept": "What is HTTP",
-    "question": "How would you explain what is http to an interviewer?",
+    "question": "What is HTTP?",
     "keywords": [
       "HTTP",
       "request",
@@ -829,7 +829,7 @@
     "domain": "General Computer Science",
     "category": "Databases",
     "concept": "What is a primary key",
-    "question": "How would you explain what is a primary key to an interviewer?",
+    "question": "What is a primary key?",
     "keywords": [
       "primary key",
       "unique",
@@ -843,7 +843,7 @@
     "domain": "General Computer Science",
     "category": "Databases",
     "concept": "What is a foreign key",
-    "question": "How would you explain what is a foreign key to an interviewer?",
+    "question": "What is a foreign key?",
     "keywords": [
       "foreign key",
       "table",
@@ -857,7 +857,7 @@
     "domain": "General Computer Science",
     "category": "Databases",
     "concept": "What is normalization",
-    "question": "How would you explain what is normalization to an interviewer?",
+    "question": "What is normalization?",
     "keywords": [
       "normalization",
       "redundancy",
@@ -871,7 +871,7 @@
     "domain": "General Computer Science",
     "category": "Databases",
     "concept": "What is a SQL JOIN",
-    "question": "How would you explain what is a sql join to an interviewer?",
+    "question": "What is a SQL join?",
     "keywords": [
       "JOIN",
       "tables",
@@ -885,7 +885,7 @@
     "domain": "General Computer Science",
     "category": "OOP",
     "concept": "What is encapsulation",
-    "question": "How would you explain what is encapsulation to an interviewer?",
+    "question": "What is encapsulation?",
     "keywords": [
       "encapsulation",
       "data",
@@ -899,7 +899,7 @@
     "domain": "General Computer Science",
     "category": "OOP",
     "concept": "What is inheritance",
-    "question": "How would you explain what is inheritance to an interviewer?",
+    "question": "What is inheritance?",
     "keywords": [
       "inheritance",
       "parent",
@@ -913,7 +913,7 @@
     "domain": "General Computer Science",
     "category": "OOP",
     "concept": "What is polymorphism",
-    "question": "How would you explain what is polymorphism to an interviewer?",
+    "question": "What is polymorphism?",
     "keywords": [
       "polymorphism",
       "overriding",
@@ -927,7 +927,7 @@
     "domain": "General Computer Science",
     "category": "OOP",
     "concept": "What is abstraction",
-    "question": "How would you explain what is abstraction to an interviewer?",
+    "question": "What is abstraction?",
     "keywords": [
       "abstraction",
       "details",
@@ -941,7 +941,7 @@
     "domain": "General Computer Science",
     "category": "Software Engineering",
     "concept": "What is the software development life cycle",
-    "question": "How would you explain what is the software development life cycle to an interviewer?",
+    "question": "What is the software development life cycle?",
     "keywords": [
       "SDLC",
       "requirements",
@@ -955,7 +955,7 @@
     "domain": "General Computer Science",
     "category": "Software Engineering",
     "concept": "What is version control",
-    "question": "How would you explain what is version control to an interviewer?",
+    "question": "What is version control?",
     "keywords": [
       "version control",
       "changes",
@@ -969,7 +969,7 @@
     "domain": "General Computer Science",
     "category": "AI",
     "concept": "What is artificial intelligence",
-    "question": "How would you explain what is artificial intelligence to an interviewer?",
+    "question": "What is artificial intelligence?",
     "keywords": [
       "AI",
       "machines",
@@ -983,7 +983,7 @@
     "domain": "General Computer Science",
     "category": "ML",
     "concept": "What is machine learning",
-    "question": "How would you explain what is machine learning to an interviewer?",
+    "question": "What is machine learning?",
     "keywords": [
       "machine learning",
       "data",
@@ -997,7 +997,7 @@
     "domain": "General Computer Science",
     "category": "ML",
     "concept": "What is supervised learning",
-    "question": "How would you explain what is supervised learning to an interviewer?",
+    "question": "What is supervised learning?",
     "keywords": [
       "supervised",
       "labeled",
@@ -1011,7 +1011,7 @@
     "domain": "General Computer Science",
     "category": "ML",
     "concept": "What is unsupervised learning",
-    "question": "How would you explain what is unsupervised learning to an interviewer?",
+    "question": "What is unsupervised learning?",
     "keywords": [
       "unsupervised",
       "unlabeled",
@@ -1025,7 +1025,7 @@
     "domain": "General Computer Science",
     "category": "AI",
     "concept": "What is natural language processing",
-    "question": "How would you explain what is natural language processing to an interviewer?",
+    "question": "What is natural language processing?",
     "keywords": [
       "NLP",
       "language",
@@ -1039,7 +1039,7 @@
     "domain": "General Computer Science",
     "category": "Security",
     "concept": "What is authentication",
-    "question": "How would you explain what is authentication to an interviewer?",
+    "question": "What is authentication?",
     "keywords": [
       "authentication",
       "identity",
@@ -1053,7 +1053,7 @@
     "domain": "General Computer Science",
     "category": "Security",
     "concept": "What is authorization",
-    "question": "How would you explain what is authorization to an interviewer?",
+    "question": "What is authorization?",
     "keywords": [
       "authorization",
       "permission",
@@ -1067,7 +1067,7 @@
     "domain": "General Computer Science",
     "category": "Web",
     "concept": "What is an API",
-    "question": "How would you explain what is an api to an interviewer?",
+    "question": "What is an API?",
     "keywords": [
       "API",
       "application",
@@ -1081,7 +1081,7 @@
     "domain": "General Computer Science",
     "category": "Web",
     "concept": "What is REST",
-    "question": "How would you explain what is rest to an interviewer?",
+    "question": "What is REST?",
     "keywords": [
       "REST",
       "HTTP",
@@ -1095,7 +1095,7 @@
     "domain": "General Computer Science",
     "category": "Cloud",
     "concept": "What is cloud computing",
-    "question": "How would you explain what is cloud computing to an interviewer?",
+    "question": "What is cloud computing?",
     "keywords": [
       "cloud",
       "internet",
@@ -1109,7 +1109,7 @@
     "domain": "General Computer Science",
     "category": "AI",
     "concept": "What is generative AI",
-    "question": "How would you explain what is generative ai to an interviewer?",
+    "question": "What is generative AI?",
     "keywords": [
       "generative AI",
       "content",
@@ -3256,7 +3256,7 @@
     "domain": "Java",
     "category": "Java",
     "concept": "Explain the difference between == and equals() in Java.",
-    "question": "How would you explain this in an interview: explain the difference between == and equals() in java.?",
+    "question": "Explain the difference between == and equals() in Java.",
     "keywords": [
       "==",
       "equals",
@@ -3270,7 +3270,7 @@
     "domain": "Java",
     "category": "Java",
     "concept": "What is method overloading in Java",
-    "question": "How would you explain this in an interview: what is method overloading in java?",
+    "question": "What is method overloading in Java?",
     "keywords": [
       "overloading",
       "same name",
@@ -3284,7 +3284,7 @@
     "domain": "Java",
     "category": "Java",
     "concept": "What is method overriding in Java",
-    "question": "How would you explain this in an interview: what is method overriding in java?",
+    "question": "What is method overriding in Java?",
     "keywords": [
       "overriding",
       "child",
@@ -3298,7 +3298,7 @@
     "domain": "Java",
     "category": "Java",
     "concept": "What is an interface in Java",
-    "question": "How would you explain this in an interview: what is an interface in java?",
+    "question": "What is an interface in Java?",
     "keywords": [
       "interface",
       "methods",
@@ -3312,7 +3312,7 @@
     "domain": "Java",
     "category": "Java",
     "concept": "What is an abstract class",
-    "question": "How would you explain this in an interview: what is an abstract class?",
+    "question": "What is an abstract class?",
     "keywords": [
       "abstract",
       "class",
@@ -3326,7 +3326,7 @@
     "domain": "Java",
     "category": "Java",
     "concept": "What is a HashMap",
-    "question": "How would you explain this in an interview: what is a hashmap?",
+    "question": "What is a hashmap?",
     "keywords": [
       "HashMap",
       "key",
@@ -3340,7 +3340,7 @@
     "domain": "Java",
     "category": "Java",
     "concept": "How does exception handling work in Java",
-    "question": "How would you explain this in an interview: how does exception handling work in java?",
+    "question": "How does exception handling work in Java?",
     "keywords": [
       "exception",
       "try",
@@ -3354,7 +3354,7 @@
     "domain": "Java",
     "category": "Java",
     "concept": "What is the difference between ArrayList and LinkedList",
-    "question": "How would you explain this in an interview: what is the difference between arraylist and linkedlist?",
+    "question": "What is the difference between arraylist and linkedlist?",
     "keywords": [
       "ArrayList",
       "LinkedList",
@@ -3368,7 +3368,7 @@
     "domain": "Python",
     "category": "Python",
     "concept": "What is a list in Python",
-    "question": "How would you explain this in an interview: what is a list in python?",
+    "question": "What is a list in Python?",
     "keywords": [
       "list",
       "ordered",
@@ -3382,7 +3382,7 @@
     "domain": "Python",
     "category": "Python",
     "concept": "What is a tuple in Python",
-    "question": "How would you explain this in an interview: what is a tuple in python?",
+    "question": "What is a tuple in Python?",
     "keywords": [
       "tuple",
       "ordered",
@@ -3396,7 +3396,7 @@
     "domain": "Python",
     "category": "Python",
     "concept": "What is a dictionary in Python",
-    "question": "How would you explain this in an interview: what is a dictionary in python?",
+    "question": "What is a dictionary in Python?",
     "keywords": [
       "dictionary",
       "key",
@@ -3410,7 +3410,7 @@
     "domain": "Python",
     "category": "Python",
     "concept": "What is a set in Python",
-    "question": "How would you explain this in an interview: what is a set in python?",
+    "question": "What is a set in Python?",
     "keywords": [
       "set",
       "unique",
@@ -3424,7 +3424,7 @@
     "domain": "Python",
     "category": "Python",
     "concept": "What is a Python function",
-    "question": "How would you explain this in an interview: what is a python function?",
+    "question": "What is a Python function?",
     "keywords": [
       "function",
       "def",
@@ -3438,7 +3438,7 @@
     "domain": "Python",
     "category": "Python",
     "concept": "What is list comprehension",
-    "question": "How would you explain this in an interview: what is list comprehension?",
+    "question": "What is list comprehension?",
     "keywords": [
       "list comprehension",
       "list",
@@ -3452,7 +3452,7 @@
     "domain": "SQL",
     "category": "SQL",
     "concept": "What is the difference between WHERE and HAVING",
-    "question": "How would you explain this in an interview: what is the difference between where and having?",
+    "question": "What is the difference between where and having?",
     "keywords": [
       "WHERE",
       "HAVING",
@@ -3466,7 +3466,7 @@
     "domain": "SQL",
     "category": "SQL",
     "concept": "What is GROUP BY in SQL",
-    "question": "How would you explain this in an interview: what is group by in sql?",
+    "question": "What is group by in SQL?",
     "keywords": [
       "GROUP BY",
       "aggregate",
@@ -3480,7 +3480,7 @@
     "domain": "SQL",
     "category": "SQL",
     "concept": "What is an INNER JOIN",
-    "question": "How would you explain this in an interview: what is an inner join?",
+    "question": "What is an inner join?",
     "keywords": [
       "INNER JOIN",
       "matching",
@@ -3494,7 +3494,7 @@
     "domain": "SQL",
     "category": "SQL",
     "concept": "What is a subquery",
-    "question": "How would you explain this in an interview: what is a subquery?",
+    "question": "What is a subquery?",
     "keywords": [
       "subquery",
       "query",
@@ -3508,7 +3508,7 @@
     "domain": "SQL",
     "category": "SQL",
     "concept": "What is an index in a database",
-    "question": "How would you explain this in an interview: what is an index in a database?",
+    "question": "What is an index in a database?",
     "keywords": [
       "index",
       "search",
@@ -3522,7 +3522,7 @@
     "domain": "SQL",
     "category": "SQL",
     "concept": "What is ACID in databases",
-    "question": "How would you explain this in an interview: what is acid in databases?",
+    "question": "What is ACID in databases?",
     "keywords": [
       "ACID",
       "atomicity",
@@ -3536,7 +3536,7 @@
     "domain": "DSA",
     "category": "DSA",
     "concept": "What is the time complexity of binary search",
-    "question": "How would you explain this in an interview: what is the time complexity of binary search?",
+    "question": "What is the time complexity of binary search?",
     "keywords": [
       "binary search",
       "sorted",
@@ -3550,7 +3550,7 @@
     "domain": "DSA",
     "category": "DSA",
     "concept": "What is the difference between stack and queue",
-    "question": "How would you explain this in an interview: what is the difference between stack and queue?",
+    "question": "What is the difference between stack and queue?",
     "keywords": [
       "stack",
       "queue",
@@ -3564,7 +3564,7 @@
     "domain": "DSA",
     "category": "DSA",
     "concept": "What is recursion",
-    "question": "How would you explain this in an interview: what is recursion?",
+    "question": "What is recursion?",
     "keywords": [
       "recursion",
       "function",
@@ -3578,7 +3578,7 @@
     "domain": "DSA",
     "category": "DSA",
     "concept": "What is a hash table",
-    "question": "How would you explain this in an interview: what is a hash table?",
+    "question": "What is a hash table?",
     "keywords": [
       "hash table",
       "key",
@@ -3592,7 +3592,7 @@
     "domain": "DSA",
     "category": "DSA",
     "concept": "What is sorting",
-    "question": "How would you explain this in an interview: what is sorting?",
+    "question": "What is sorting?",
     "keywords": [
       "sorting",
       "order",
@@ -4396,5 +4396,1598 @@
       "between",
       "adjacency"
     ]
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Java",
+    "category": "Java",
+    "concept": "Serialization and transient keyword",
+    "question": "What is object serialization in Java, and what is the role of the transient keyword?",
+    "keywords": [
+      "serialization",
+      "transient",
+      "Serializable",
+      "stream",
+      "deserialization",
+      "byte stream"
+    ],
+    "id": "TECH-ENR-0301"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Java",
+    "category": "Java",
+    "concept": "Volatile keyword and Java Memory Model",
+    "question": "How does the volatile keyword work in Java, and how does it prevent thread caching issues?",
+    "keywords": [
+      "volatile",
+      "visibility",
+      "main memory",
+      "caching",
+      "atomicity",
+      "Java Memory Model"
+    ],
+    "id": "TECH-ENR-0303"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Java",
+    "category": "Java",
+    "concept": "Fail-fast vs Fail-safe iterators",
+    "question": "What is the difference between fail-fast and fail-safe iterators in the Java Collections Framework?",
+    "keywords": [
+      "fail-fast",
+      "fail-safe",
+      "ConcurrentModificationException",
+      "copy",
+      "iterator",
+      "modification"
+    ],
+    "id": "TECH-ENR-0305"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Java",
+    "category": "Java",
+    "concept": "Comparable vs Comparator",
+    "question": "Explain the difference between the Comparable and Comparator interfaces in Java.",
+    "keywords": [
+      "Comparable",
+      "Comparator",
+      "compareTo",
+      "compare",
+      "custom sorting",
+      "natural ordering"
+    ],
+    "id": "TECH-ENR-0307"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Java",
+    "category": "Java",
+    "concept": "ConcurrentHashMap vs SynchronizedMap",
+    "question": "How does ConcurrentHashMap achieve thread safety without locking the entire map like SynchronizedMap?",
+    "keywords": [
+      "ConcurrentHashMap",
+      "SynchronizedMap",
+      "segment lock",
+      "bucket level",
+      "CAS",
+      "concurrency"
+    ],
+    "id": "TECH-ENR-0309"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Java",
+    "category": "Java",
+    "concept": "Java 8 Functional Interfaces and Lambdas",
+    "question": "What are functional interfaces in Java 8, and how do they enable lambda expressions?",
+    "keywords": [
+      "functional interface",
+      "Single Abstract Method",
+      "lambda",
+      "SAM",
+      "Predicate",
+      "Function"
+    ],
+    "id": "TECH-ENR-0311"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Java",
+    "category": "Java",
+    "concept": "Java 8 Stream API",
+    "question": "How does the Java 8 Stream API work, and what is the difference between intermediate and terminal operations?",
+    "keywords": [
+      "Stream API",
+      "intermediate",
+      "terminal",
+      "map",
+      "filter",
+      "lazy evaluation",
+      "collect"
+    ],
+    "id": "TECH-ENR-0313"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Java",
+    "category": "Java",
+    "concept": "Optional class in Java 8",
+    "question": "Why was the Optional class introduced in Java 8, and how does it help prevent NullPointerExceptions?",
+    "keywords": [
+      "Optional",
+      "NullPointerException",
+      "ofNullable",
+      "isPresent",
+      "orElse",
+      "wrapper"
+    ],
+    "id": "TECH-ENR-0315"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Java",
+    "category": "Java",
+    "concept": "JVM Memory Areas",
+    "question": "Explain the key runtime data areas of the JVM including Heap, Stack, and Metaspace.",
+    "keywords": [
+      "Heap",
+      "Stack",
+      "Metaspace",
+      "JVM",
+      "garbage collection",
+      "memory management"
+    ],
+    "id": "TECH-ENR-0317"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Java",
+    "category": "Java",
+    "concept": "Garbage Collection algorithms in Java",
+    "question": "What are the common Garbage Collection collectors in Java such as G1, CMS, and ZGC?",
+    "keywords": [
+      "Garbage Collector",
+      "G1",
+      "CMS",
+      "ZGC",
+      "stop the world",
+      "throughput",
+      "low latency"
+    ],
+    "id": "TECH-ENR-0319"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Java",
+    "category": "Java",
+    "concept": "Java String Pool",
+    "question": "What is the String Constant Pool in Java, and how does string interning optimize memory?",
+    "keywords": [
+      "String Constant Pool",
+      "intern",
+      "heap",
+      "immutable",
+      "literal",
+      "memory optimization"
+    ],
+    "id": "TECH-ENR-0321"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Java",
+    "category": "Java",
+    "concept": "ClassLoader Hierarchy",
+    "question": "Explain the ClassLoader hierarchy in Java and how the delegation principle works.",
+    "keywords": [
+      "ClassLoader",
+      "delegation principle",
+      "Bootstrap",
+      "Extension",
+      "Application",
+      "JVM"
+    ],
+    "id": "TECH-ENR-0323"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Java",
+    "category": "Java",
+    "concept": "Reflection in Java",
+    "question": "What is Reflection in Java, and what are its main use cases and drawbacks?",
+    "keywords": [
+      "Reflection",
+      "Class object",
+      "inspect metadata",
+      "dynamic invocation",
+      "performance overhead"
+    ],
+    "id": "TECH-ENR-0325"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Java",
+    "category": "Java",
+    "concept": "Shallow copy vs Deep copy in Java",
+    "question": "What is the difference between a shallow copy and a deep copy when cloning objects in Java?",
+    "keywords": [
+      "shallow copy",
+      "deep copy",
+      "clone",
+      "references",
+      "nested objects",
+      "Cloneable"
+    ],
+    "id": "TECH-ENR-0327"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Java",
+    "category": "Java",
+    "concept": "Generics and Type Erasure",
+    "question": "What is Type Erasure in Java Generics, and why did the designers implement it this way?",
+    "keywords": [
+      "Generics",
+      "Type Erasure",
+      "backward compatibility",
+      "bytecode",
+      "compile time",
+      "raw type"
+    ],
+    "id": "TECH-ENR-0329"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Java",
+    "category": "Java",
+    "concept": "Deadlocks in Java Multithreading",
+    "question": "What causes a deadlock in Java multithreaded programming, and how can it be avoided?",
+    "keywords": [
+      "deadlock",
+      "mutual exclusion",
+      "lock ordering",
+      "wait and hold",
+      "circular wait",
+      "synchronized"
+    ],
+    "id": "TECH-ENR-0331"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Java",
+    "category": "Java",
+    "concept": "Thread pool and ExecutorService",
+    "question": "What is an ExecutorService in Java, and why is it preferred over manually spawning threads?",
+    "keywords": [
+      "ExecutorService",
+      "thread pool",
+      "Callable",
+      "Future",
+      "resource reuse",
+      "concurrency"
+    ],
+    "id": "TECH-ENR-0333"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Java",
+    "category": "Java",
+    "concept": "try-with-resources and AutoCloseable",
+    "question": "How does the try-with-resources statement in Java work, and what interface must a resource implement?",
+    "keywords": [
+      "try-with-resources",
+      "AutoCloseable",
+      "close()",
+      "automatic cleanup",
+      "exception handling"
+    ],
+    "id": "TECH-ENR-0335"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Python",
+    "category": "Python",
+    "concept": "Global Interpreter Lock (GIL)",
+    "question": "What is the Global Interpreter Lock (GIL) in Python, and how does it affect CPU-bound multithreading?",
+    "keywords": [
+      "GIL",
+      "CPython",
+      "thread safety",
+      "multiprocessing",
+      "CPU bound",
+      "single thread execution"
+    ],
+    "id": "TECH-ENR-0337"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Python",
+    "category": "Python",
+    "concept": "Generators and yield",
+    "question": "Explain how Python generators work and how the yield statement enables memory-efficient iteration.",
+    "keywords": [
+      "generator",
+      "yield",
+      "iterator",
+      "memory efficient",
+      "lazy evaluation",
+      "state preservation"
+    ],
+    "id": "TECH-ENR-0339"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Python",
+    "category": "Python",
+    "concept": "List comprehension vs Generator expression",
+    "question": "What is the difference between a list comprehension and a generator expression in Python?",
+    "keywords": [
+      "list comprehension",
+      "generator expression",
+      "brackets",
+      "parentheses",
+      "memory allocation",
+      "lazy"
+    ],
+    "id": "TECH-ENR-0341"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Python",
+    "category": "Python",
+    "concept": "args and kwargs unpacking",
+    "question": "How do *args and **kwargs work in Python function definitions and calls?",
+    "keywords": [
+      "*args",
+      "**kwargs",
+      "variable arguments",
+      "positional",
+      "keyword arguments",
+      "unpacking"
+    ],
+    "id": "TECH-ENR-0343"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Python",
+    "category": "Python",
+    "concept": "Python Decorators",
+    "question": "What is a decorator in Python, and how does it wrap another function using the @ syntax?",
+    "keywords": [
+      "decorator",
+      "higher-order function",
+      "wrapper",
+      "@ syntax",
+      "closure",
+      "extend behavior"
+    ],
+    "id": "TECH-ENR-0345"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Python",
+    "category": "Python",
+    "concept": "Deepcopy vs Shallow copy in Python",
+    "question": "Explain the difference between copy.copy() and copy.deepcopy() in Python.",
+    "keywords": [
+      "copy",
+      "deepcopy",
+      "shallow copy",
+      "references",
+      "nested lists",
+      "mutable objects"
+    ],
+    "id": "TECH-ENR-0347"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Python",
+    "category": "Python",
+    "concept": "Context Managers and with statement",
+    "question": "How do context managers work in Python, and what do the __enter__ and __exit__ methods do?",
+    "keywords": [
+      "context manager",
+      "with statement",
+      "__enter__",
+      "__exit__",
+      "resource management",
+      "cleanup"
+    ],
+    "id": "TECH-ENR-0349"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Python",
+    "category": "Python",
+    "concept": "init vs new magic methods",
+    "question": "What is the difference between __new__ and __init__ in Python object creation?",
+    "keywords": [
+      "__new__",
+      "__init__",
+      "instance creation",
+      "initialization",
+      "magic methods",
+      "singleton"
+    ],
+    "id": "TECH-ENR-0351"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Python",
+    "category": "Python",
+    "concept": "Python Memory Management and Garbage Collection",
+    "question": "How does Python manage memory through reference counting and cyclic garbage collection?",
+    "keywords": [
+      "reference counting",
+      "garbage collection",
+      "cyclic references",
+      "gc module",
+      "memory management"
+    ],
+    "id": "TECH-ENR-0353"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Python",
+    "category": "Python",
+    "concept": "Mutable default arguments trap",
+    "question": "Why should you avoid using mutable default arguments like empty lists or dictionaries in Python functions?",
+    "keywords": [
+      "mutable default",
+      "default argument",
+      "function definition time",
+      "None default",
+      "shared state"
+    ],
+    "id": "TECH-ENR-0355"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Python",
+    "category": "Python",
+    "concept": "staticmethod vs classmethod",
+    "question": "Explain the difference between @staticmethod and @classmethod in Python.",
+    "keywords": [
+      "@staticmethod",
+      "@classmethod",
+      "cls",
+      "self",
+      "factory method",
+      "class namespace"
+    ],
+    "id": "TECH-ENR-0357"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Python",
+    "category": "Python",
+    "concept": "Method Resolution Order (MRO)",
+    "question": "What is Method Resolution Order (MRO) in Python, and how does the C3 linearization algorithm work?",
+    "keywords": [
+      "MRO",
+      "C3 linearization",
+      "multiple inheritance",
+      "super()",
+      "__mro__",
+      "diamond problem"
+    ],
+    "id": "TECH-ENR-0359"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Python",
+    "category": "Python",
+    "concept": "Threading vs Multiprocessing in Python",
+    "question": "When should you use the multiprocessing module instead of the threading module in Python?",
+    "keywords": [
+      "multiprocessing",
+      "threading",
+      "GIL bypass",
+      "CPU bound",
+      "I/O bound",
+      "process memory"
+    ],
+    "id": "TECH-ENR-0361"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Python",
+    "category": "Python",
+    "concept": "Duck Typing in Python",
+    "question": "What does 'duck typing' mean in Python, and how does it relate to dynamic typing?",
+    "keywords": [
+      "duck typing",
+      "dynamic typing",
+      "EAFP",
+      "interfaces",
+      "behavior",
+      "hasattr"
+    ],
+    "id": "TECH-ENR-0363"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Python",
+    "category": "Python",
+    "concept": "is vs == operator",
+    "question": "Explain the difference between the 'is' operator and the '==' operator in Python.",
+    "keywords": [
+      "is",
+      "==",
+      "identity",
+      "equality",
+      "id()",
+      "memory address",
+      "value comparison"
+    ],
+    "id": "TECH-ENR-0365"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Python",
+    "category": "Python",
+    "concept": "Python Closures",
+    "question": "What is a closure in Python, and what criteria must be met for a function to be a closure?",
+    "keywords": [
+      "closure",
+      "nested function",
+      "enclosing scope",
+      "free variable",
+      "nonlocal",
+      "return function"
+    ],
+    "id": "TECH-ENR-0367"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Python",
+    "category": "Python",
+    "concept": "Pickling and Serialization",
+    "question": "What is pickling and unpickling in Python, and what are the security risks associated with it?",
+    "keywords": [
+      "pickle",
+      "serialization",
+      "byte stream",
+      "unpickling",
+      "arbitrary code execution",
+      "security risk"
+    ],
+    "id": "TECH-ENR-0369"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Python",
+    "category": "Python",
+    "concept": "Python Virtual Environments",
+    "question": "Why are virtual environments essential in Python development, and how do tools like venv work?",
+    "keywords": [
+      "virtual environment",
+      "venv",
+      "dependency isolation",
+      "site-packages",
+      "version conflict"
+    ],
+    "id": "TECH-ENR-0371"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Python",
+    "category": "Python",
+    "concept": "Asyncio and Event Loop Concurrency",
+    "question": "How does asynchronous programming with asyncio and async/await work in Python?",
+    "keywords": [
+      "asyncio",
+      "async",
+      "await",
+      "event loop",
+      "coroutine",
+      "non-blocking I/O",
+      "cooperative"
+    ],
+    "id": "TECH-ENR-0373"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Python",
+    "category": "Python",
+    "concept": "Python Sets and Hash Tables",
+    "question": "How are Python sets and dictionaries implemented internally, and what makes lookups O(1)?",
+    "keywords": [
+      "hash table",
+      "hash map",
+      "O(1)",
+      "__hash__",
+      "collision resolution",
+      "open addressing"
+    ],
+    "id": "TECH-ENR-0375"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Python",
+    "category": "Python",
+    "concept": "Lambda Functions in Python",
+    "question": "What are lambda functions in Python, and what are their limitations compared to def statements?",
+    "keywords": [
+      "lambda",
+      "anonymous function",
+      "single expression",
+      "inline function",
+      "map",
+      "filter"
+    ],
+    "id": "TECH-ENR-0377"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Python",
+    "category": "Python",
+    "concept": "Monkey Patching in Python",
+    "question": "What is monkey patching in Python, and why should it be used with extreme caution?",
+    "keywords": [
+      "monkey patching",
+      "runtime modification",
+      "dynamic attributes",
+      "testing",
+      "side effects"
+    ],
+    "id": "TECH-ENR-0379"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Python",
+    "category": "Python",
+    "concept": "Type Hinting in Python",
+    "question": "What is Python type hinting, and how does static analysis like mypy enhance code reliability?",
+    "keywords": [
+      "type hinting",
+      "mypy",
+      "typing module",
+      "annotations",
+      "static analysis",
+      "documentation"
+    ],
+    "id": "TECH-ENR-0381"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Python",
+    "category": "Python",
+    "concept": "Metaclasses in Python",
+    "question": "What is a metaclass in Python, and how does 'type' act as the metaclass for all classes?",
+    "keywords": [
+      "metaclass",
+      "type",
+      "class creation",
+      "__metaclass__",
+      "class factory",
+      "inheritance"
+    ],
+    "id": "TECH-ENR-0383"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Python",
+    "category": "Python",
+    "concept": "Custom Exceptions in Python",
+    "question": "How do you define and raise a custom exception class in Python?",
+    "keywords": [
+      "custom exception",
+      "Exception class",
+      "raise",
+      "inheritance",
+      "error handling",
+      "__str__"
+    ],
+    "id": "TECH-ENR-0385"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "Python",
+    "category": "Python",
+    "concept": "zip and enumerate utilities",
+    "question": "How do the built-in zip() and enumerate() functions improve iteration efficiency in Python?",
+    "keywords": [
+      "zip",
+      "enumerate",
+      "index iteration",
+      "parallel iteration",
+      "tuple pairs",
+      "iterator"
+    ],
+    "id": "TECH-ENR-0387"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "SQL",
+    "category": "SQL",
+    "concept": "Primary Key vs Unique Key",
+    "question": "Explain the difference between a Primary Key and a Unique Key constraint in SQL.",
+    "keywords": [
+      "Primary Key",
+      "Unique Key",
+      "NULL values",
+      "clustered index",
+      "constraint",
+      "unique identity"
+    ],
+    "id": "TECH-ENR-0389"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "SQL",
+    "category": "SQL",
+    "concept": "Clustered vs Non-Clustered Indexes",
+    "question": "What is the fundamental difference between a Clustered Index and a Non-Clustered Index?",
+    "keywords": [
+      "Clustered Index",
+      "Non-Clustered Index",
+      "physical order",
+      "B-tree",
+      "pointer",
+      "lookup"
+    ],
+    "id": "TECH-ENR-0391"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "SQL",
+    "category": "SQL",
+    "concept": "INNER JOIN vs LEFT OUTER JOIN",
+    "question": "What is the difference between an INNER JOIN and a LEFT OUTER JOIN in SQL queries?",
+    "keywords": [
+      "INNER JOIN",
+      "LEFT JOIN",
+      "matching rows",
+      "NULL values",
+      "outer join",
+      "Cartesian"
+    ],
+    "id": "TECH-ENR-0393"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "SQL",
+    "category": "SQL",
+    "concept": "HAVING vs WHERE clause",
+    "question": "When must you use the HAVING clause instead of the WHERE clause in an SQL statement?",
+    "keywords": [
+      "HAVING",
+      "WHERE",
+      "GROUP BY",
+      "aggregate functions",
+      "filtering",
+      "row level"
+    ],
+    "id": "TECH-ENR-0395"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "SQL",
+    "category": "SQL",
+    "concept": "Database Normalization Forms",
+    "question": "Explain database normalization and define the conditions for 1NF, 2NF, and 3NF.",
+    "keywords": [
+      "normalization",
+      "1NF",
+      "2NF",
+      "3NF",
+      "redundancy",
+      "functional dependency",
+      "anomalies"
+    ],
+    "id": "TECH-ENR-0397"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "SQL",
+    "category": "SQL",
+    "concept": "ACID Properties in Transactions",
+    "question": "What are the ACID properties in database management systems, and why are they critical?",
+    "keywords": [
+      "ACID",
+      "Atomicity",
+      "Consistency",
+      "Isolation",
+      "Durability",
+      "transaction integrity"
+    ],
+    "id": "TECH-ENR-0399"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "SQL",
+    "category": "SQL",
+    "concept": "SQL Window Functions",
+    "question": "What is a window function in SQL, and how do ROW_NUMBER(), RANK(), and DENSE_RANK() differ?",
+    "keywords": [
+      "window function",
+      "OVER",
+      "PARTITION BY",
+      "ROW_NUMBER",
+      "RANK",
+      "DENSE_RANK",
+      "ties"
+    ],
+    "id": "TECH-ENR-0401"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "SQL",
+    "category": "SQL",
+    "concept": "Common Table Expressions (CTE)",
+    "question": "What is a Common Table Expression (CTE) in SQL, and what advantages does it have over subqueries?",
+    "keywords": [
+      "CTE",
+      "WITH clause",
+      "readability",
+      "recursion",
+      "subquery",
+      "temporary result set"
+    ],
+    "id": "TECH-ENR-0403"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "SQL",
+    "category": "SQL",
+    "concept": "Views vs Materialized Views",
+    "question": "What is the difference between a standard View and a Materialized View in a relational database?",
+    "keywords": [
+      "View",
+      "Materialized View",
+      "virtual table",
+      "physical storage",
+      "refresh",
+      "query performance"
+    ],
+    "id": "TECH-ENR-0405"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "SQL",
+    "category": "SQL",
+    "concept": "Stored Procedures vs Functions",
+    "question": "Explain the key differences between a Stored Procedure and a User-Defined Function (UDF) in SQL.",
+    "keywords": [
+      "Stored Procedure",
+      "Function",
+      "return value",
+      "DML operations",
+      "precompiled",
+      "SELECT query"
+    ],
+    "id": "TECH-ENR-0407"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "SQL",
+    "category": "SQL",
+    "concept": "Database Triggers",
+    "question": "What is a database trigger, and what are some common use cases and risks of triggers?",
+    "keywords": [
+      "trigger",
+      "BEFORE",
+      "AFTER",
+      "audit log",
+      "automated action",
+      "performance overhead"
+    ],
+    "id": "TECH-ENR-0409"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "SQL",
+    "category": "SQL",
+    "concept": "UNION vs UNION ALL",
+    "question": "What is the difference between UNION and UNION ALL in SQL, and why is UNION ALL faster?",
+    "keywords": [
+      "UNION",
+      "UNION ALL",
+      "duplicates",
+      "sorting",
+      "performance",
+      "combine result sets"
+    ],
+    "id": "TECH-ENR-0411"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "SQL",
+    "category": "SQL",
+    "concept": "Foreign Key and CASCADE Constraints",
+    "question": "How does a Foreign Key constraint maintain referential integrity, and what does ON DELETE CASCADE do?",
+    "keywords": [
+      "Foreign Key",
+      "referential integrity",
+      "ON DELETE CASCADE",
+      "parent table",
+      "child table"
+    ],
+    "id": "TECH-ENR-0413"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "SQL",
+    "category": "SQL",
+    "concept": "Transaction Isolation Levels",
+    "question": "Explain the four transaction isolation levels and the phenomena they prevent (dirty reads, non-repeatable reads, phantom reads).",
+    "keywords": [
+      "isolation levels",
+      "Read Uncommitted",
+      "Read Committed",
+      "Repeatable Read",
+      "Serializable",
+      "phantom read"
+    ],
+    "id": "TECH-ENR-0415"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "SQL",
+    "category": "SQL",
+    "concept": "SQL Injection and Parameterized Queries",
+    "question": "What is an SQL injection attack, and how do prepared statements and parameterized queries prevent it?",
+    "keywords": [
+      "SQL injection",
+      "prepared statement",
+      "parameterized query",
+      "sanitization",
+      "security"
+    ],
+    "id": "TECH-ENR-0417"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "SQL",
+    "category": "SQL",
+    "concept": "Correlated vs Uncorrelated Subqueries",
+    "question": "What is a correlated subquery in SQL, and why does it typically execute slower than an uncorrelated subquery?",
+    "keywords": [
+      "correlated subquery",
+      "outer query",
+      "row by row evaluation",
+      "uncorrelated",
+      "performance"
+    ],
+    "id": "TECH-ENR-0419"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "SQL",
+    "category": "SQL",
+    "concept": "Database Index Optimization",
+    "question": "How does an SQL query optimizer use EXPLAIN or execution plans to identify full table scans and index misses?",
+    "keywords": [
+      "EXPLAIN",
+      "execution plan",
+      "table scan",
+      "index scan",
+      "query optimizer",
+      "cost"
+    ],
+    "id": "TECH-ENR-0421"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "SQL",
+    "category": "SQL",
+    "concept": "Self Join in SQL",
+    "question": "What is a Self Join in SQL, and when would you use it in real-world employee-manager data?",
+    "keywords": [
+      "Self Join",
+      "same table",
+      "table aliases",
+      "hierarchical data",
+      "employee manager"
+    ],
+    "id": "TECH-ENR-0423"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "SQL",
+    "category": "SQL",
+    "concept": "COALESCE and NULL Handling",
+    "question": "How do you handle NULL values in SQL, and what is the advantage of using COALESCE()?",
+    "keywords": [
+      "COALESCE",
+      "NULL",
+      "IS NULL",
+      "IFNULL",
+      "fallback value",
+      "three-valued logic"
+    ],
+    "id": "TECH-ENR-0425"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "SQL",
+    "category": "SQL",
+    "concept": "Database Sharding vs Partitioning",
+    "question": "Explain the difference between horizontal partitioning within a single database and database sharding across servers.",
+    "keywords": [
+      "sharding",
+      "partitioning",
+      "horizontal partitioning",
+      "distributed database",
+      "scalability",
+      "shard key"
+    ],
+    "id": "TECH-ENR-0427"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "SQL",
+    "category": "SQL",
+    "concept": "Cross Join and Cartesian Product",
+    "question": "What is a CROSS JOIN in SQL, and what is its resulting row count?",
+    "keywords": [
+      "CROSS JOIN",
+      "Cartesian product",
+      "multiplication of rows",
+      "combinations"
+    ],
+    "id": "TECH-ENR-0429"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "SQL",
+    "category": "SQL",
+    "concept": "Denormalization Tradeoffs",
+    "question": "Why would an engineering team deliberately denormalize a database schema for analytical workloads?",
+    "keywords": [
+      "denormalization",
+      "read performance",
+      "analytical queries",
+      "join elimination",
+      "redundancy trade-off"
+    ],
+    "id": "TECH-ENR-0431"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "SQL",
+    "category": "SQL",
+    "concept": "Database Deadlocks and Prevention",
+    "question": "What causes a deadlock in a database system, and how does the DBMS detect and resolve it?",
+    "keywords": [
+      "deadlock",
+      "locks",
+      "transaction rollback",
+      "wait-for graph",
+      "deadlock detector"
+    ],
+    "id": "TECH-ENR-0433"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "SQL",
+    "category": "SQL",
+    "concept": "Composite Indexes in SQL",
+    "question": "What is a Composite Index in SQL, and why does column order matter according to the leftmost prefix rule?",
+    "keywords": [
+      "Composite Index",
+      "multi-column index",
+      "leftmost prefix rule",
+      "index ordering",
+      "B-tree"
+    ],
+    "id": "TECH-ENR-0435"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "SQL",
+    "category": "SQL",
+    "concept": "DROP vs TRUNCATE vs DELETE",
+    "question": "Explain the differences between DROP, TRUNCATE, and DELETE statements in SQL.",
+    "keywords": [
+      "DROP",
+      "TRUNCATE",
+      "DELETE",
+      "DDL vs DML",
+      "rollback",
+      "transaction log",
+      "where clause"
+    ],
+    "id": "TECH-ENR-0437"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "SQL",
+    "category": "SQL",
+    "concept": "Database Replication: Master-Slave vs Multi-Master",
+    "question": "How does database replication work, and what is the difference between Master-Slave and Multi-Master architectures?",
+    "keywords": [
+      "replication",
+      "master-slave",
+      "read replicas",
+      "write scaling",
+      "eventual consistency",
+      "high availability"
+    ],
+    "id": "TECH-ENR-0439"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "DSA",
+    "category": "DSA",
+    "concept": "Time and Space Complexity Analysis",
+    "question": "What is Big-O notation, and how do you calculate the time and space complexity of an algorithm?",
+    "keywords": [
+      "Big-O notation",
+      "time complexity",
+      "space complexity",
+      "asymptotic analysis",
+      "worst case",
+      "constant space"
+    ],
+    "id": "TECH-ENR-0441"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "DSA",
+    "category": "DSA",
+    "concept": "Detect Cycle in a Linked List",
+    "question": "How does Floyd's Cycle-Finding Algorithm (Tortoise and Hare) detect a loop in a linked list in O(1) space?",
+    "keywords": [
+      "Floyd's algorithm",
+      "two pointers",
+      "slow pointer",
+      "fast pointer",
+      "cycle detection",
+      "O(1) space"
+    ],
+    "id": "TECH-ENR-0443"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "DSA",
+    "category": "DSA",
+    "concept": "Binary Search Tree properties and validation",
+    "question": "What are the core properties of a Binary Search Tree (BST), and how do you validate whether a binary tree is a valid BST?",
+    "keywords": [
+      "BST",
+      "left subtree smaller",
+      "right subtree greater",
+      "inorder traversal",
+      "min-max range",
+      "validation"
+    ],
+    "id": "TECH-ENR-0445"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "DSA",
+    "category": "DSA",
+    "concept": "Breadth-First Search (BFS) vs Depth-First Search (DFS)",
+    "question": "Compare Breadth-First Search (BFS) and Depth-First Search (DFS) in graph traversal, including data structures used.",
+    "keywords": [
+      "BFS",
+      "DFS",
+      "queue",
+      "stack",
+      "recursion",
+      "shortest path",
+      "graph traversal"
+    ],
+    "id": "TECH-ENR-0447"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "DSA",
+    "category": "DSA",
+    "concept": "Merge Sort vs Quick Sort",
+    "question": "Compare Merge Sort and Quick Sort in terms of average time complexity, worst-case complexity, stability, and space overhead.",
+    "keywords": [
+      "Merge Sort",
+      "Quick Sort",
+      "O(N log N)",
+      "stable sort",
+      "pivot",
+      "in-place",
+      "worst case O(N^2)"
+    ],
+    "id": "TECH-ENR-0449"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "DSA",
+    "category": "DSA",
+    "concept": "Heap data structure and Priority Queue",
+    "question": "How is a binary heap implemented using an array, and how does a Priority Queue maintain Min-Heap or Max-Heap order?",
+    "keywords": [
+      "binary heap",
+      "Priority Queue",
+      "Min-Heap",
+      "heapify",
+      "parent index",
+      "child index",
+      "O(log N)"
+    ],
+    "id": "TECH-ENR-0451"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "DSA",
+    "category": "DSA",
+    "concept": "Hash Table Collision Resolution",
+    "question": "Explain how hash tables resolve collisions using separate chaining and open addressing (linear/quadratic probing).",
+    "keywords": [
+      "hash collision",
+      "separate chaining",
+      "open addressing",
+      "linear probing",
+      "load factor",
+      "linked list"
+    ],
+    "id": "TECH-ENR-0453"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "DSA",
+    "category": "DSA",
+    "concept": "Dynamic Programming vs Divide and Conquer",
+    "question": "What is the difference between Dynamic Programming and Divide-and-Conquer, and what are overlapping subproblems?",
+    "keywords": [
+      "dynamic programming",
+      "divide and conquer",
+      "overlapping subproblems",
+      "optimal substructure",
+      "memoization",
+      "tabulation"
+    ],
+    "id": "TECH-ENR-0455"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "DSA",
+    "category": "DSA",
+    "concept": "0/1 Knapsack Problem",
+    "question": "How do you solve the 0/1 Knapsack problem using dynamic programming, and what is its state transition equation?",
+    "keywords": [
+      "0/1 Knapsack",
+      "DP table",
+      "capacity",
+      "weights",
+      "values",
+      "state transition",
+      "pseudo-polynomial"
+    ],
+    "id": "TECH-ENR-0457"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "DSA",
+    "category": "DSA",
+    "concept": "Graph Representations: Adjacency Matrix vs List",
+    "question": "When should a graph be represented with an Adjacency List versus an Adjacency Matrix?",
+    "keywords": [
+      "Adjacency List",
+      "Adjacency Matrix",
+      "sparse graph",
+      "dense graph",
+      "space complexity",
+      "lookup time"
+    ],
+    "id": "TECH-ENR-0459"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "DSA",
+    "category": "DSA",
+    "concept": "Dijkstra's Shortest Path Algorithm",
+    "question": "How does Dijkstra's algorithm find the shortest path from a single source in a weighted graph, and why does it fail with negative edges?",
+    "keywords": [
+      "Dijkstra",
+      "shortest path",
+      "greedy",
+      "priority queue",
+      "negative weights",
+      "relaxation"
+    ],
+    "id": "TECH-ENR-0461"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "DSA",
+    "category": "DSA",
+    "concept": "Topological Sort in Directed Acyclic Graphs",
+    "question": "What is a Topological Sort, and how can it be computed using Kahn's algorithm (indegree) or DFS?",
+    "keywords": [
+      "Topological Sort",
+      "DAG",
+      "Kahn's algorithm",
+      "indegree",
+      "dependency resolution",
+      "cycle detection"
+    ],
+    "id": "TECH-ENR-0463"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "DSA",
+    "category": "DSA",
+    "concept": "Trie (Prefix Tree) Data Structure",
+    "question": "What is a Trie data structure, and why is it preferred for search autocomplete and prefix matching over a hash table?",
+    "keywords": [
+      "Trie",
+      "prefix tree",
+      "autocomplete",
+      "isEndOfWord",
+      "character nodes",
+      "O(L) search time"
+    ],
+    "id": "TECH-ENR-0465"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "DSA",
+    "category": "DSA",
+    "concept": "Two-Pointer Technique",
+    "question": "How does the two-pointer technique reduce time complexity from O(N^2) to O(N) in sorted array problems?",
+    "keywords": [
+      "two pointer",
+      "left right",
+      "sorted array",
+      "Two Sum",
+      "O(N) time",
+      "converging pointers"
+    ],
+    "id": "TECH-ENR-0467"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "DSA",
+    "category": "DSA",
+    "concept": "Sliding Window Technique",
+    "question": "Explain the sliding window technique and how it optimizes finding maximum sums or unique character substrings.",
+    "keywords": [
+      "sliding window",
+      "fixed window",
+      "variable window",
+      "substring",
+      "subarray",
+      "O(N) time"
+    ],
+    "id": "TECH-ENR-0469"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "DSA",
+    "category": "DSA",
+    "concept": "Longest Common Subsequence (LCS)",
+    "question": "Explain the dynamic programming approach to find the Longest Common Subsequence (LCS) between two strings.",
+    "keywords": [
+      "LCS",
+      "longest common subsequence",
+      "DP grid",
+      "character match",
+      "subsequence vs substring",
+      "O(M*N)"
+    ],
+    "id": "TECH-ENR-0471"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "DSA",
+    "category": "DSA",
+    "concept": "Minimum Spanning Tree: Kruskal vs Prim",
+    "question": "Compare Kruskal's and Prim's algorithms for finding a Minimum Spanning Tree (MST) in an undirected graph.",
+    "keywords": [
+      "MST",
+      "Minimum Spanning Tree",
+      "Kruskal",
+      "Prim",
+      "greedy",
+      "Disjoint Set",
+      "priority queue"
+    ],
+    "id": "TECH-ENR-0473"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "DSA",
+    "category": "DSA",
+    "concept": "Self-Balancing Trees: AVL vs Red-Black",
+    "question": "What is the difference between an AVL tree and a Red-Black tree in terms of balance factor and rotation overhead?",
+    "keywords": [
+      "AVL tree",
+      "Red-Black tree",
+      "balance factor",
+      "rotations",
+      "strict balance",
+      "lookup vs insert"
+    ],
+    "id": "TECH-ENR-0475"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "DSA",
+    "category": "DSA",
+    "concept": "Binary Tree Traversals",
+    "question": "Explain the difference between Inorder, Preorder, and Postorder tree traversals and their common applications.",
+    "keywords": [
+      "Inorder",
+      "Preorder",
+      "Postorder",
+      "depth first",
+      "expression tree",
+      "BST sorting"
+    ],
+    "id": "TECH-ENR-0477"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "DSA",
+    "category": "DSA",
+    "concept": "Kadane's Algorithm for Maximum Subarray",
+    "question": "How does Kadane's algorithm find the contiguous subarray with the largest sum in O(N) time?",
+    "keywords": [
+      "Kadane's algorithm",
+      "maximum subarray",
+      "O(N) time",
+      "current sum",
+      "global max",
+      "contiguous"
+    ],
+    "id": "TECH-ENR-0479"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "DSA",
+    "category": "DSA",
+    "concept": "Monotonic Stack",
+    "question": "What is a monotonic stack, and how does it solve the Next Greater Element problem in O(N) time?",
+    "keywords": [
+      "monotonic stack",
+      "Next Greater Element",
+      "increasing stack",
+      "decreasing stack",
+      "O(N) linear time"
+    ],
+    "id": "TECH-ENR-0481"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "DSA",
+    "category": "DSA",
+    "concept": "Disjoint Set Union (Union-Find)",
+    "question": "How does the Disjoint Set Union (DSU) data structure achieve near-constant time operations using path compression and union by rank?",
+    "keywords": [
+      "Union-Find",
+      "DSU",
+      "path compression",
+      "union by rank",
+      "connected components",
+      "inverse Ackermann"
+    ],
+    "id": "TECH-ENR-0483"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "DSA",
+    "category": "DSA",
+    "concept": "Circular Queue Implementation",
+    "question": "How does a circular queue overcome the memory limitation of a standard linear queue implemented with an array?",
+    "keywords": [
+      "circular queue",
+      "modulo arithmetic",
+      "front rear pointers",
+      "wrap around",
+      "overflow condition"
+    ],
+    "id": "TECH-ENR-0485"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "DSA",
+    "category": "DSA",
+    "concept": "Inverting a Binary Tree",
+    "question": "How do you invert (mirror) a binary tree using recursive and iterative approaches?",
+    "keywords": [
+      "invert binary tree",
+      "mirror tree",
+      "swap left right",
+      "recursion",
+      "level order queue"
+    ],
+    "id": "TECH-ENR-0487"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "DSA",
+    "category": "DSA",
+    "concept": "Binary Search on Answer Space",
+    "question": "Explain the concept of 'Binary Search on Answer' and give an example problem where it applies.",
+    "keywords": [
+      "binary search on answer",
+      "monotonic predicate",
+      "min-max optimization",
+      "search space",
+      "O(log N)"
+    ],
+    "id": "TECH-ENR-0489"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "DSA",
+    "category": "DSA",
+    "concept": "Lowest Common Ancestor (LCA)",
+    "question": "How do you find the Lowest Common Ancestor (LCA) of two nodes in a Binary Search Tree versus a general Binary Tree?",
+    "keywords": [
+      "Lowest Common Ancestor",
+      "LCA",
+      "BST properties",
+      "recursion",
+      "split point",
+      "binary tree traversal"
+    ],
+    "id": "TECH-ENR-0491"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "DSA",
+    "category": "DSA",
+    "concept": "Coin Change Problem",
+    "question": "How do you solve the minimum coin change problem using dynamic programming?",
+    "keywords": [
+      "Coin Change",
+      "unbounded knapsack",
+      "DP array",
+      "minimum coins",
+      "subproblems",
+      "O(amount * n)"
+    ],
+    "id": "TECH-ENR-0493"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "DSA",
+    "category": "DSA",
+    "concept": "Level Order Traversal with Line Breaks",
+    "question": "How do you perform level-order traversal of a binary tree grouping nodes by their level depth?",
+    "keywords": [
+      "level order",
+      "BFS",
+      "queue",
+      "queue size per level",
+      "tree levels",
+      "zigzag traversal"
+    ],
+    "id": "TECH-ENR-0495"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "DSA",
+    "category": "DSA",
+    "concept": "QuickSelect for Kth Largest Element",
+    "question": "How does the QuickSelect algorithm find the Kth largest element in an unsorted array in O(N) average time?",
+    "keywords": [
+      "QuickSelect",
+      "Kth largest",
+      "partitioning",
+      "pivot",
+      "O(N) average",
+      "binary search hybrid"
+    ],
+    "id": "TECH-ENR-0497"
+  },
+  {
+    "interview_type": "Technical",
+    "domain": "DSA",
+    "category": "DSA",
+    "concept": "LRU Cache Design",
+    "question": "How do you design a Least Recently Used (LRU) Cache with O(1) get and put operations using a Hash Map and Doubly Linked List?",
+    "keywords": [
+      "LRU Cache",
+      "Hash Map",
+      "Doubly Linked List",
+      "O(1) get put",
+      "eviction policy",
+      "dummy head tail"
+    ],
+    "id": "TECH-ENR-0499"
   }
 ]

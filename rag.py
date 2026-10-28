@@ -148,31 +148,151 @@ class RAGStore:
                     break
         return matches[:k]
 
-    def search_fast(self, interview_type: str, domain: str, k: int = 8) -> List[Dict[str, Any]]:
-        """Fast interview retrieval: cached semantic IDs first, local KB fallback."""
-        cached_ids = self.retrieval_cache.get(self._cache_key(interview_type, domain), [])
-        if cached_ids and self.collection.count() > 0:
-            wanted = cached_ids[:max(k, 8)]
-            result = self.collection.get(ids=wanted, include=["documents", "metadatas"])
-            by_id = {rid: i for i, rid in enumerate(result.get("ids", []))}
-            out = []
-            for rid in wanted:
-                i = by_id.get(rid)
-                if i is not None:
-                    out.append({"id": rid, "document": result["documents"][i], "metadata": result["metadatas"][i] or {}, "distance": None})
-            if len(out) >= k:
-                return out[:k]
-        # Fresh extractions do not block on Ollama. Use the same local knowledge
-        # base and domain/type constraints immediately.
+    def get_interview_questions(
+        self,
+        interview_type: str,
+        domain: str,
+        exclude_questions: List[str] = None,
+        k: int = 5
+    ) -> List[Dict[str, Any]]:
+        """Retrieve a diverse, non-repeating set of k interview questions."""
         with open(DATA_FILE, "r", encoding="utf-8") as f:
             raw = json.load(f)
-        candidates = [r for r in raw if r.get("interview_type") == interview_type and r.get("domain") == domain]
-        candidates.sort(key=lambda r: r.get("id", ""))
-        return [{"id": r.get("id", ""), "document": to_document(r), "metadata": {"interview_type": r.get("interview_type", ""), "domain": r.get("domain", ""), "category": r.get("category", ""), "concept": r.get("concept", ""), "keywords": ", ".join(r.get("keywords", []))}, "distance": None} for r in candidates[:k]]
+
+        # Filter candidates based on interview_type and domain
+        itype_norm = str(interview_type or "CS").strip().lower()
+        domain_norm = str(domain or "").strip().lower()
+
+        candidates = []
+        for r in raw:
+            r_type = str(r.get("interview_type", "")).strip().lower()
+            r_domain = str(r.get("domain", "")).strip().lower()
+
+            if itype_norm == "technical":
+                if r_type == "technical" and (not domain_norm or r_domain == domain_norm):
+                    candidates.append(r)
+            elif itype_norm in ("cs", "computer science"):
+                if r_type == "cs" or r_domain == "general computer science":
+                    candidates.append(r)
+            elif itype_norm in ("hr", "behavioral"):
+                if r_type == "hr" or r_domain == "general hr":
+                    candidates.append(r)
+            else:
+                if r_type == itype_norm or r_domain == domain_norm:
+                    candidates.append(r)
+
+        if not candidates:
+            # Fallback to any questions in this interview type or domain
+            candidates = [r for r in raw if r.get("interview_type", "").lower() == itype_norm or r.get("domain", "").lower() == domain_norm]
+        if not candidates:
+            candidates = raw[:k]
+
+        def normalize_q_text(text: str) -> str:
+            text = str(text or "").strip()
+            if "Expected Concepts:" in text:
+                text = text.split("Expected Concepts:", 1)[0].strip()
+            # Strip meta-interview wrappers requested by user
+            import re
+            text = re.sub(r"\s+to an interviewer[\.\?\!]*$", "", text, flags=re.IGNORECASE).strip()
+            text = re.sub(r"^how would you explain this in an interview:\s*", "", text, flags=re.IGNORECASE).strip()
+            text = re.sub(r"^how would you explain what (is|are)\s+", r"What \1 ", text, flags=re.IGNORECASE).strip()
+            text = re.sub(r"^how would you explain how\s+", "How ", text, flags=re.IGNORECASE).strip()
+            text = re.sub(r"^how would you explain the difference\s+", "What is the difference ", text, flags=re.IGNORECASE).strip()
+            text = re.sub(r"^how would you explain\s+(what|how|why|where|when|can)\s+", r"\1 ", text, flags=re.IGNORECASE).strip()
+            text = re.sub(r"[\.\!\?]+$", "", text).strip()
+
+            first_word = text.split()[0].lower() if text.split() else ""
+            if first_word in ("what", "how", "why", "where", "when", "can", "which", "is", "are", "do", "does", "who"):
+                text = text + "?"
+            elif first_word in ("explain", "describe", "tell", "compare", "define"):
+                text = text + "."
+            else:
+                text = text + "?"
+
+            if text:
+                text = text[0].upper() + text[1:]
+            for acr in ["Java", "Python", "SQL", "DSA", "IP", "TCP", "UDP", "DNS", "HTTP", "API", "REST", "AI", "ML", "NLP", "BFS", "DFS", "SDLC", "ACID", "HTML", "CSS", "OS", "DBMS", "CN", "OOP", "BST", "JVM"]:
+                text = re.sub(r"\b" + re.escape(acr) + r"\b", acr, text, flags=re.IGNORECASE)
+            return text
+
+        # Clean all candidates
+        cleaned_pool = []
+        seen_q = set()
+        for r in candidates:
+            q_text = normalize_q_text(r.get("question", ""))
+            if not q_text or q_text.lower() in seen_q:
+                continue
+            seen_q.add(q_text.lower())
+
+            kw = r.get("keywords", [])
+            if isinstance(kw, str):
+                kw = [x.strip() for x in kw.split(",") if x.strip()]
+
+            cleaned_pool.append({
+                "id": r.get("id", ""),
+                "question": q_text,
+                "concept": r.get("concept", "") or r.get("category", "") or domain,
+                "keywords": kw[:8],
+                "category": r.get("category", ""),
+                "domain": r.get("domain", domain)
+            })
+
+        # Exclude questions already asked to this user
+        ex_set = set(normalize_q_text(q).lower() for q in (exclude_questions or []) if q)
+        non_excluded = [c for c in cleaned_pool if c["question"].lower() not in ex_set]
+
+        if len(non_excluded) >= k:
+            pool = non_excluded
+        else:
+            # Pool exhausted: reset exclusions so user can practice continuously
+            pool = cleaned_pool
+
+        # Concept-diverse selection: group by concept to avoid picking questions on the same topic
+        by_concept: Dict[str, List[Dict[str, Any]]] = {}
+        for item in pool:
+            concept_key = (item.get("concept") or item.get("category") or item["id"]).strip().lower()
+            by_concept.setdefault(concept_key, []).append(item)
+
+        concept_keys = list(by_concept.keys())
+        random.shuffle(concept_keys)
+
+        selected = []
+        for ck in concept_keys[:k]:
+            q_choice = random.choice(by_concept[ck])
+            selected.append(q_choice)
+
+        # If we need more to reach k, sample from remaining items
+        if len(selected) < k:
+            selected_ids = {s["id"] for s in selected}
+            remaining = [c for c in pool if c["id"] not in selected_ids]
+            if remaining:
+                needed = min(k - len(selected), len(remaining))
+                selected.extend(random.sample(remaining, needed))
+
+        random.shuffle(selected)
+        return selected[:k]
+
+    def search_fast(self, interview_type: str, domain: str, k: int = 8) -> List[Dict[str, Any]]:
+        """Fast interview retrieval: dynamic concept-diverse sampling."""
+        questions = self.get_interview_questions(interview_type, domain, k=k)
+        return [
+            {
+                "id": q["id"],
+                "document": f"Question: {q['question']}\nExpected Concepts: {', '.join(q['keywords'])}",
+                "metadata": {
+                    "interview_type": interview_type,
+                    "domain": domain,
+                    "concept": q["concept"],
+                    "keywords": ", ".join(q["keywords"]),
+                    "category": q.get("category", "")
+                },
+                "distance": None
+            }
+            for q in questions
+        ]
 
     def search(self, query: str, interview_type: str, domain: str, k: int = 8) -> List[Dict[str, Any]]:
-        # Live path: use the precomputed semantic RAG result list. No Ollama
-        # embedding call is needed during an interview.
+        # Live path: use the precomputed semantic RAG result list.
         cached_ids = self.retrieval_cache.get(self._cache_key(interview_type, domain), [])
         if cached_ids:
             wanted = cached_ids[:max(k, 8)]
@@ -186,3 +306,4 @@ class RAGStore:
                 matches.append({"id": rid, "document": result["documents"][i], "metadata": result["metadatas"][i] or {}, "distance": None})
             return matches[:k]
         return self._semantic_search(query, interview_type, domain, k=k)
+
