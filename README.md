@@ -1,159 +1,198 @@
-# AI-Powered Mock Interview Bot — Final RAG Version
+# PrepAI — AI-Powered Mock Interview & Placement Portal
 
-## Project domain
-Education / EdTech
+PrepAI is an intelligent, full-stack mock interview platform designed to prepare students for campus placements and top technical company interviews. It integrates **Retrieval-Augmented Generation (RAG)** over a comprehensive question knowledge base with a **local Large Language Model (Ollama / Gemma)** for real-time interview evaluation, behavioral scoring (STAR method), and student progress analytics.
 
-## Main course concepts implemented
-1. Prompt Engineering
-2. Retrieval-Augmented Generation (RAG)
-3. Embeddings
-4. Vector Database (ChromaDB)
-5. NLP/Text preprocessing
-6. Generation hyperparameters
-7. Quantitative retrieval and latency evaluation
-8. Hallucination mitigation / grounding
-9. Local LLM serving through Ollama
+---
 
-## Architecture
+## 🔑 Demo Student Credentials
 
-Dataset → preprocessing → embeddings → ChromaDB → retrieval → prompt augmentation → Ollama LLM → question generation → student answer → AI evaluation → Flask UI
+The application uses passwordless student email sign-in:
 
-## Dataset
-`data/questions.json` contains 300 interview records:
-- 100 CS
-- 100 HR
-- 100 Technical
-- Technical domains: Java, Python, SQL, DSA
+| Field | Demo Credential | Alternative |
+|---|---|---|
+| **Email Address** | `demo@student.edu` | `sample@student.edu` |
+| **Password** | *None required* | *None required* |
+| **Candidate Name** | Aarav Sharma | Aarav Sharma |
+| **Degree & College** | B.Tech CSE — National Institute of Technology (2026) | Same |
+| **Target Role** | Software Development Engineer (SDE-1) | Same |
+| **Pre-loaded Sessions** | **5 Completed Tests** (CS, DSA, SQL, Java, HR) | Same |
 
-The dataset is a knowledge base for RAG. The LLM is NOT fine-tuned on the dataset.
+> **How to Sign In:**
+> 1. Launch the web application and click **Switch** or the user pill in the top-right header.
+> 2. Enter `demo@student.edu` in the **Student Email Address** field.
+> 3. Click **Sign In to Dashboard**. All analytics, readiness scores, domain progress bars, and past interview logs will load instantly.
 
-## Prerequisites
-- Python 3.10+
-- Ollama installed and running
-- A chat model available in Ollama
-- `nomic-embed-text` available for embeddings
+---
 
-## 1. Create environment
+## 🚀 Key Features
 
-Windows PowerShell:
+* **Multi-Domain Practice Tracks:**
+  * **CS Fundamentals:** Operating Systems, Computer Networks, DBMS, System Design, and Security.
+  * **Technical Programming:** Data Structures & Algorithms (DSA), Java, Python, and SQL.
+  * **HR & Behavioral:** Behavioral questions evaluated using the **STAR methodology** (Situation, Task, Action, Result) with answer-concept criteria rather than question-keyword matching.
+* **Dual-Stage Answer Evaluation:**
+  * **Stage 1 (Instant):** High-speed preliminary concept matching with support for synonyms, stems, and multi-word phrases.
+  * **Stage 2 (Background AI):** Asynchronous evaluation powered by a local LLM (Gemma via Ollama) generating tailored strengths, missing points, and actionable interview tips without blocking the UI.
+* **Student Performance Dashboard:**
+  * **Placement Readiness Index:** Dynamic 0–100% composite score based on consistency, test volume, and domain breadth.
+  * **Growth Analytics:** Longitudinal score tracking and progression trends.
+  * **Domain Mastery Bars:** Visual skill tracking across 6 distinct tracks (Java, Python, SQL, DSA, CS Fundamentals, HR).
+  * **Session Review Modal:** Detailed question-by-question breakdown of past interviews with candidate answers and evaluator feedback.
+* **Speech-to-Text Support:** Integrated Web Speech API microphone for realistic verbal interview practice.
+
+---
+
+## 🏗️ System Architecture
+
+```text
+[ Question Knowledge Base (data/questions.json) ]
+                     │
+                     ▼
+             [ Preprocessing ]
+                     │
+                     ▼
+          [ ChromaDB Vector Store ]
+                     │
+         Semantic Search / Diversity Filter
+                     │
+                     ▼
+        [ 5-Question Interview Session ]
+                     │
+             Candidate Response
+                     │
+        ┌────────────┴────────────┐
+        ▼                         ▼
+[ Instant Concept Match ]  [ Background Gemma LLM ]
+ (Synonyms & Stems)         (STAR Framework / Deep Feedback)
+        └────────────┬────────────┘
+                     ▼
+      [ Scoring & Student Analytics ]
+                     │
+                     ▼
+  [ users_store.json & Interactive Web UI ]
+```
+
+---
+
+## 📦 Prerequisites
+
+1. **Python 3.10+**
+2. **Ollama** installed and running locally ([ollama.com](https://ollama.com/))
+3. Required Ollama models:
+   * **Embedding Model:** `nomic-embed-text`
+   * **Chat/Evaluation Model:** `gemma4:latest` (or `gemma:7b`, `gemma:2b`, `llama3:8b`)
+
+---
+
+## 🛠️ Installation & Setup
+
+### 1. Clone & Navigate to Project Directory
+
+```powershell
+cd c:\Users\HP\Downloads\AI-Mock-Interview-Bot-Final123
+```
+
+### 2. Create and Activate Virtual Environment
 
 ```powershell
 python -m venv venv
 .\venv\Scripts\Activate.ps1
+```
+
+### 3. Install Dependencies
+
+```powershell
 pip install -r requirements.txt
 ```
 
-## 2. Pull the embedding model
+### 4. Pull Required Ollama Models
+
+Make sure the Ollama desktop service is running, then run:
 
 ```powershell
 ollama pull nomic-embed-text
+ollama pull gemma4:latest
 ```
 
-## 3. Choose a chat model
+*(Note: You can configure any available Ollama model via environment variables.)*
 
-The default is:
-
-```text
-gemma3:4b
-```
-
-If you already have another model such as `gemma4`, set it before starting Flask:
-
-```powershell
-$env:OLLAMA_MODEL="gemma4"
-```
-
-Check installed models:
-
-```powershell
-ollama list
-```
-
-## 4. Start the application
+### 5. Start the Application
 
 ```powershell
 python app.py
 ```
 
-Open:
-
+Open your browser and navigate to:
+```text
 http://127.0.0.1:5000
-
-## 5. First run
-
-The first interview request automatically builds the ChromaDB index. This may take some time because the 300 records are embedded.
-
-If you want to build it manually:
-
-```powershell
-Invoke-RestMethod -Method POST http://127.0.0.1:5000/build-index
 ```
 
-## 6. Retrieval evaluation
+---
 
-After the index is built:
+## ⚙️ Environment Variables (Optional)
 
+You can customize the models and service URLs if needed:
+
+| Variable | Default Value | Description |
+|---|---|---|
+| `OLLAMA_MODEL` | `gemma4:latest` | Local LLM used for deep answer evaluation |
+| `OLLAMA_EMBED_MODEL` | `nomic-embed-text` | Embedding model for vector similarity |
+| `OLLAMA_URL` | `http://localhost:11434` | Ollama service endpoint |
+
+In Windows PowerShell:
 ```powershell
-python evaluate_retrieval.py
-```
-
-This reports:
-- Precision@5
-- Recall@5
-- Hit@5
-
-## API endpoints
-
-- `GET /` — web UI
-- `GET /health` — system health
-- `GET /metadata` — dataset statistics
-- `POST /build-index` — rebuild ChromaDB
-- `POST /start-interview` — RAG retrieval + 5-question generation
-- `POST /evaluate-answer` — AI answer evaluation
-
-## Environment variables
-
-Optional:
-
-```powershell
-$env:OLLAMA_MODEL="gemma3:4b"
-$env:OLLAMA_EMBED_MODEL="nomic-embed-text"
+$env:OLLAMA_MODEL="gemma4:latest"
 $env:OLLAMA_URL="http://localhost:11434"
+python app.py
 ```
 
-## Guardrails
+---
 
-The question-generation prompt tells the model to:
-- use only retrieved concepts
-- stay within the selected interview type/domain
-- avoid unrelated concepts
-- return structured JSON
+## 📡 REST API Reference
 
-A fallback uses retrieved questions if the LLM times out or returns invalid JSON.
+| Method | Endpoint | Description |
+|---|---|---|
+| `GET` | `/` | Web UI single-page dashboard and interview portal |
+| `GET` | `/health` | Verifies Ollama connectivity and ChromaDB status |
+| `GET` | `/metadata` | Returns total questions count and domain breakdown |
+| `POST` | `/start-interview` | Retrieves 5 non-repeating, diverse interview questions |
+| `POST` | `/evaluate-answer` | Evaluates answer (instant preliminary + schedules LLM task) |
+| `GET` | `/evaluation-status/<job_id>` | Checks status of background LLM evaluation |
+| `POST` | `/api/auth/login` | Authenticates student email and loads test history & stats |
+| `POST` | `/api/auth/register` | Registers a new student account (starts fresh with 0 tests) |
+| `GET` | `/api/user/profile?email=...` | Retrieves user profile, computed stats, and test history |
+| `POST` | `/api/user/profile` | Updates candidate profile (college, target role, skills, etc.) |
+| `POST` | `/api/user/history` | Saves completed mock interview session to student history |
+| `POST` | `/api/user/reset` | Clears mock test history for the current account |
+| `POST` | `/build-index` | Re-indexes question collection in ChromaDB |
 
-Answer evaluation also has a local keyword-based fallback.
+---
 
-## Important viva statement
+## 📂 Project Structure
 
-Do NOT say:
-> "We trained Gemma using 300 questions."
+```text
+├── app.py                      # Flask backend, auth, APIs, and background jobs
+├── evaluation.py               # Keyword scoring, concept synonym matching, and metrics
+├── preprocess.py               # Text cleaning, normalization, and RAG document formatting
+├── rag.py                      # ChromaDB vector store and semantic question retrieval
+├── requirements.txt            # Python dependencies
+├── data/
+│   ├── questions.json          # 400 curated interview questions (CS, Technical, HR)
+│   └── users_store.json        # Persistent student profiles, statistics, and test history
+├── static/
+│   ├── script.js               # Frontend controller, charts, timer, and state management
+│   └── style.css               # Modern responsive styling (Dark/Light theme)
+└── templates/
+    └── index.html              # Single-page UI with Dashboard, Interview, and Profile tabs
+```
 
-Say:
-> "We use the 300-question dataset as an external knowledge base for RAG. The local LLM is not fine-tuned on this dataset."
+---
 
-## Suggested project explanation
+## 💡 Viva & Project Defense Guide
 
-The system addresses interview-practice limitations by combining RAG and Generative AI. Interview records are cleaned and embedded into ChromaDB. Relevant records are retrieved based on the student's selected interview type and domain. The retrieved context is inserted into a structured prompt, and the local LLM generates five interview questions. Student responses are then evaluated by the LLM for correctness, relevance, clarity and completeness. The application returns scores and personalized feedback through a Flask web interface.
-
-
-## Performance design note
-The interview-start step uses RAG retrieval directly to select five relevant questions instead of asking the local Gemma 4 model to rewrite/generate five questions. This keeps the interview responsive on CPU-constrained machines. Gemma 4 remains the Generative AI component for detailed answer evaluation and personalized feedback.
-
-## Final Fast Interactive Architecture
-- RAG semantic retrieval is precomputed when the index is rebuilt, so live question delivery does not call the embedding model.
-- Gemma 4 is retained for intelligent answer evaluation.
-- Evaluation uses a compact structured-output prompt and bounded generation for faster local inference.
-- Interview questions are normalized to end with `?` in the UI.
-
-After changing the question dataset, rebuild once with:
-`python -c "from rag import RAGStore; print(RAGStore().rebuild())"`
+* **RAG vs. Fine-Tuning:**
+  * *Accurate statement:* "We use the curated 400-question dataset as an external grounded knowledge base using ChromaDB and `nomic-embed-text`. The LLM is **not** fine-tuned on the dataset; instead, RAG prevents hallucinations and guarantees that questions reflect real campus placement standards."
+* **Hybrid Evaluation Architecture:**
+  * "To ensure a smooth, lag-free user experience on consumer hardware, answer evaluation uses a two-tier strategy: an instant concept-and-synonym preliminary score returned in under 50ms, followed by an asynchronous background evaluation job by Gemma 4 that provides deep qualitative feedback without freezing the UI."
+* **Behavioral / HR Scoring:**
+  * "HR questions are evaluated on demonstrated answer criteria and competencies (e.g., STAR framework, accountability, measurable impact) rather than checking if the candidate repeated words from the question prompt."
