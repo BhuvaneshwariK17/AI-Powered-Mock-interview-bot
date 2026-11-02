@@ -1388,10 +1388,12 @@
     "concept": "Tell me about yourself.",
     "question": "Tell me about yourself.",
     "keywords": [
-      "introduction",
-      "education",
+      "background",
+      "degree",
+      "projects",
       "skills",
-      "goal"
+      "passion",
+      "career goals"
     ]
   },
   {
@@ -1402,10 +1404,12 @@
     "concept": "Why do you want this job",
     "question": "Why do you want this job?",
     "keywords": [
-      "motivation",
-      "role",
-      "skills",
-      "career"
+      "passion",
+      "growth",
+      "impact",
+      "innovative technologies",
+      "culture",
+      "contribute"
     ]
   },
   {
@@ -1416,10 +1420,12 @@
     "concept": "What are your strengths",
     "question": "What are your strengths?",
     "keywords": [
-      "strength",
-      "example",
-      "skill",
-      "improvement"
+      "problem-solving",
+      "fast learner",
+      "consistency",
+      "clean code",
+      "collaboration",
+      "perseverance"
     ]
   },
   {
@@ -1430,10 +1436,12 @@
     "concept": "What is one weakness you are improving",
     "question": "What is one weakness you are improving?",
     "keywords": [
-      "weakness",
-      "improve",
-      "action",
-      "progress"
+      "self-awareness",
+      "public speaking",
+      "delegation",
+      "active steps",
+      "practice",
+      "measurable progress"
     ]
   },
   {
@@ -1444,10 +1452,12 @@
     "concept": "Describe a time you worked in a team.",
     "question": "Describe a time you worked in a team.",
     "keywords": [
-      "team",
-      "role",
-      "communication",
-      "result"
+      "collaboration",
+      "shared goal",
+      "divided tasks",
+      "open communication",
+      "mutual support",
+      "successful outcome"
     ]
   },
   {
@@ -1458,10 +1468,12 @@
     "concept": "How do you handle conflict in a team",
     "question": "How do you handle conflict in a team?",
     "keywords": [
-      "conflict",
-      "listen",
-      "communication",
-      "solution"
+      "stay calm",
+      "active listening",
+      "understand perspectives",
+      "focus on facts",
+      "healthy debate",
+      "mutual resolution"
     ]
   },
   {
@@ -1472,10 +1484,12 @@
     "concept": "Describe a situation where you showed leadership.",
     "question": "Describe a situation where you showed leadership.",
     "keywords": [
-      "leadership",
-      "responsibility",
-      "decision",
-      "result"
+      "took initiative",
+      "defined vision",
+      "delegated responsibilities",
+      "motivated team",
+      "removed blockers",
+      "delivered results"
     ]
   },
   {
@@ -1486,10 +1500,12 @@
     "concept": "Tell me about a failure and what you learned.",
     "question": "Tell me about a failure and what you learned.",
     "keywords": [
-      "failure",
-      "lesson",
-      "improvement",
-      "action"
+      "owned mistake",
+      "analyzed root cause",
+      "corrective action",
+      "key takeaway",
+      "growth mindset",
+      "applied in next project"
     ]
   },
   {
@@ -1500,10 +1516,12 @@
     "concept": "How do you handle pressure or deadlines",
     "question": "How do you handle pressure or deadlines?",
     "keywords": [
-      "pressure",
-      "priority",
-      "planning",
-      "deadline"
+      "prioritize tasks",
+      "stay calm",
+      "break into milestones",
+      "time management",
+      "clear focus",
+      "timely delivery"
     ]
   },
   {
@@ -1514,10 +1532,12 @@
     "concept": "How do you adapt to change",
     "question": "How do you adapt to change?",
     "keywords": [
-      "change",
-      "adapt",
-      "learning",
-      "flexibility"
+      "open mindset",
+      "quick learning curve",
+      "positive attitude",
+      "embrace new tools",
+      "pivot smoothly",
+      "continuous progress"
     ]
   },
   {
@@ -1528,10 +1548,12 @@
     "concept": "Describe a difficult problem you solved.",
     "question": "Describe a difficult problem you solved.",
     "keywords": [
-      "problem",
-      "analysis",
-      "solution",
-      "result"
+      "identified root cause",
+      "systematic debugging",
+      "evaluated trade-offs",
+      "implemented fix",
+      "tested thoroughly",
+      "measurable impact"
     ]
   },
   {
@@ -1542,10 +1564,12 @@
     "concept": "How do you explain a technical topic to a non-technical person",
     "question": "How do you explain a technical topic to a non-technical person?",
     "keywords": [
-      "simple",
-      "audience",
-      "communication",
-      "example"
+      "real-world analogies",
+      "avoid technical jargon",
+      "focus on business value",
+      "visual diagrams",
+      "checked comprehension",
+      "patient explanation"
     ]
   },
   {
@@ -1556,10 +1580,12 @@
     "concept": "Where do you see yourself in five years",
     "question": "Where do you see yourself in five years?",
     "keywords": [
-      "career",
-      "growth",
-      "skills",
-      "goal"
+      "technical domain expertise",
+      "senior engineering role",
+      "mentoring junior developers",
+      "architectural decisions",
+      "driving business impact",
+      "continuous growth"
     ]
   },
   {
@@ -1570,10 +1596,12 @@
     "concept": "Why should we hire you",
     "question": "Why should we hire you?",
     "keywords": [
-      "skills",
-      "fit",
-      "value",
-      "role"
+      "strong CS fundamentals",
+      "quick learner",
+      "hands-on project experience",
+      "work ethic",
+      "cultural alignment",
+      "eager to add value"
     ]
   },
   {
@@ -1584,10 +1612,12 @@
     "concept": "How would you handle an ethical problem at work",
     "question": "How would you handle an ethical problem at work?",
     "keywords": [
-      "ethics",
-      "policy",
-      "communication",
-      "decision"
+      "integrity",
+      "company policy compliance",
+      "objective facts",
+      "escalate to manager",
+      "protect user trust",
+      "confidentiality"
     ]
   },
   {
@@ -1598,10 +1628,12 @@
     "concept": "How do you learn a new technology",
     "question": "How do you learn a new technology?",
     "keywords": [
-      "learning",
-      "documentation",
-      "practice",
-      "project"
+      "official documentation",
+      "build hands-on mini projects",
+      "read open-source code",
+      "practice coding exercises",
+      "core concepts first",
+      "iterative development"
     ]
   },
   {
@@ -1612,10 +1644,12 @@
     "concept": "How do you prioritize multiple tasks",
     "question": "How do you prioritize multiple tasks?",
     "keywords": [
-      "priority",
-      "deadline",
-      "importance",
-      "planning"
+      "Eisenhower matrix",
+      "impact assessment",
+      "break into subtasks",
+      "calendar time-boxing",
+      "tackle high priority first",
+      "regular progress review"
     ]
   },
   {
@@ -1626,10 +1660,12 @@
     "concept": "How do you respond to constructive feedback",
     "question": "How do you respond to constructive feedback?",
     "keywords": [
-      "feedback",
-      "listen",
-      "improve",
-      "action"
+      "receptive without being defensive",
+      "listen actively",
+      "ask clarifying questions",
+      "create action plan",
+      "implement changes",
+      "follow up with progress"
     ]
   },
   {
@@ -1640,10 +1676,12 @@
     "concept": "What achievement are you most proud of",
     "question": "What achievement are you most proud of?",
     "keywords": [
-      "achievement",
-      "challenge",
-      "action",
-      "result"
+      "challenging project",
+      "consistent hard work",
+      "overcame obstacles",
+      "delivered on time",
+      "positive user feedback",
+      "lasting impact and pride"
     ]
   },
   {
@@ -1654,10 +1692,12 @@
     "concept": "Tell me about a project you worked on.",
     "question": "Tell me about a project you worked on.",
     "keywords": [
-      "project",
-      "role",
-      "technology",
-      "result"
+      "project problem statement",
+      "tech stack choices",
+      "individual contribution",
+      "technical challenges overcome",
+      "testing and deployment",
+      "key learnings and results"
     ]
   },
   {
@@ -1668,10 +1708,12 @@
     "concept": "Tell me about yourself.",
     "question": "Can you give a different example for: tell me about yourself.?",
     "keywords": [
-      "introduction",
-      "education",
-      "skills",
-      "goal"
+      "experience",
+      "technical stack",
+      "college background",
+      "achievements",
+      "interests",
+      "career aspirations"
     ]
   },
   {
@@ -1682,10 +1724,12 @@
     "concept": "Why do you want this job",
     "question": "Can you give a different example for: why do you want this job?",
     "keywords": [
-      "motivation",
-      "role",
-      "skills",
-      "career"
+      "aligns with goals",
+      "learning opportunity",
+      "challenging problems",
+      "engineering excellence",
+      "career development",
+      "company mission"
     ]
   },
   {
@@ -1696,10 +1740,12 @@
     "concept": "What are your strengths",
     "question": "Can you give a different example for: what are your strengths?",
     "keywords": [
-      "strength",
-      "example",
-      "skill",
-      "improvement"
+      "analytical thinking",
+      "adaptability",
+      "debugging skills",
+      "communication",
+      "time management",
+      "reliability"
     ]
   },
   {
@@ -1710,10 +1756,12 @@
     "concept": "What is one weakness you are improving",
     "question": "Can you give a different example for: what is one weakness you are improving?",
     "keywords": [
-      "weakness",
-      "improve",
-      "action",
-      "progress"
+      "perfectionism",
+      "time allocation",
+      "asking for help earlier",
+      "feedback loop",
+      "gradual improvement",
+      "conscious effort"
     ]
   },
   {
@@ -1724,10 +1772,12 @@
     "concept": "Describe a time you worked in a team.",
     "question": "Can you give a different example for: describe a time you worked in a team.?",
     "keywords": [
-      "team",
-      "role",
-      "communication",
-      "result"
+      "hackathon collaboration",
+      "group project",
+      "role clarity",
+      "active participation",
+      "peer feedback",
+      "delivered on time"
     ]
   },
   {
@@ -1738,10 +1788,12 @@
     "concept": "How do you handle conflict in a team",
     "question": "Can you give a different example for: how do you handle conflict in a team?",
     "keywords": [
-      "conflict",
-      "listen",
-      "communication",
-      "solution"
+      "private discussion",
+      "empathy",
+      "finding common ground",
+      "professionalism",
+      "win-win solution",
+      "aligned on goals"
     ]
   },
   {
@@ -1752,10 +1804,12 @@
     "concept": "Describe a situation where you showed leadership.",
     "question": "Can you give a different example for: describe a situation where you showed leadership.?",
     "keywords": [
-      "leadership",
-      "responsibility",
-      "decision",
-      "result"
+      "organized project roadmap",
+      "led technical design",
+      "encouraged peers",
+      "stepped up during crunch",
+      "successful delivery",
+      "team confidence"
     ]
   },
   {
@@ -1766,10 +1820,12 @@
     "concept": "Tell me about a failure and what you learned.",
     "question": "Can you give a different example for: tell me about a failure and what you learned.?",
     "keywords": [
-      "failure",
-      "lesson",
-      "improvement",
-      "action"
+      "missed edge case",
+      "transparent communication",
+      "rapid fix",
+      "implemented testing",
+      "resilience",
+      "long-term improvement"
     ]
   },
   {
@@ -1780,10 +1836,12 @@
     "concept": "How do you handle pressure or deadlines",
     "question": "Can you give a different example for: how do you handle pressure or deadlines?",
     "keywords": [
-      "pressure",
-      "priority",
-      "planning",
-      "deadline"
+      "triage issues",
+      "manage stress",
+      "consistent pacing",
+      "proactive updates",
+      "eliminated distractions",
+      "high quality output"
     ]
   },
   {
@@ -1794,10 +1852,12 @@
     "concept": "How do you adapt to change",
     "question": "Can you give a different example for: how do you adapt to change?",
     "keywords": [
-      "change",
-      "adapt",
-      "learning",
-      "flexibility"
+      "framework shift",
+      "adjust to new requirements",
+      "resilience",
+      "proactive upskilling",
+      "maintained momentum",
+      "team flexibility"
     ]
   },
   {
@@ -1808,10 +1868,12 @@
     "concept": "Describe a difficult problem you solved.",
     "question": "Can you give a different example for: describe a difficult problem you solved.?",
     "keywords": [
-      "problem",
-      "analysis",
-      "solution",
-      "result"
+      "performance bottleneck",
+      "data anomaly",
+      "algorithmic optimization",
+      "reproduced issue",
+      "optimized solution",
+      "verified results"
     ]
   },
   {
@@ -1822,10 +1884,12 @@
     "concept": "How do you explain a technical topic to a non-technical person",
     "question": "Can you give a different example for: how do you explain a technical topic to a non-technical person?",
     "keywords": [
-      "simple",
-      "audience",
-      "communication",
-      "example"
+      "relatable metaphors",
+      "high-level summary",
+      "interactive questions",
+      "tailored to listener",
+      "clarity over complexity",
+      "empathetic tone"
     ]
   },
   {
@@ -1836,10 +1900,12 @@
     "concept": "Where do you see yourself in five years",
     "question": "Can you give a different example for: where do you see yourself in five years?",
     "keywords": [
-      "career",
-      "growth",
-      "skills",
-      "goal"
+      "deep technical mastery",
+      "leading key modules",
+      "end-to-end ownership",
+      "contributing to tech community",
+      "expanded responsibilities",
+      "thought leadership"
     ]
   },
   {
@@ -1850,10 +1916,12 @@
     "concept": "Why should we hire you",
     "question": "Can you give a different example for: why should we hire you?",
     "keywords": [
-      "skills",
-      "fit",
-      "value",
-      "role"
+      "adaptable problem solver",
+      "ownership mindset",
+      "positive energy",
+      "fast turnaround",
+      "dedicated to excellence",
+      "strong culture fit"
     ]
   },
   {
@@ -1864,10 +1932,12 @@
     "concept": "How would you handle an ethical problem at work",
     "question": "Can you give a different example for: how would you handle an ethical problem at work?",
     "keywords": [
-      "ethics",
-      "policy",
-      "communication",
-      "decision"
+      "refuse unethical shortcut",
+      "transparent reporting",
+      "data privacy adherence",
+      "moral responsibility",
+      "whistleblower protocols",
+      "adhere to standards"
     ]
   },
   {
@@ -1878,10 +1948,12 @@
     "concept": "How do you learn a new technology",
     "question": "Can you give a different example for: how do you learn a new technology?",
     "keywords": [
-      "learning",
-      "documentation",
-      "practice",
-      "project"
+      "structured tutorials",
+      "reproduce examples",
+      "build end-to-end app",
+      "debug errors independently",
+      "write notes or blog",
+      "deepen understanding"
     ]
   },
   {
@@ -1892,10 +1964,12 @@
     "concept": "How do you prioritize multiple tasks",
     "question": "Can you give a different example for: how do you prioritize multiple tasks?",
     "keywords": [
-      "priority",
-      "deadline",
-      "importance",
-      "planning"
+      "identify dependencies",
+      "to-do list management",
+      "focus on blocking items",
+      "clear deadline targets",
+      "avoid multitasking",
+      "efficient execution"
     ]
   },
   {
@@ -1906,10 +1980,12 @@
     "concept": "How do you respond to constructive feedback",
     "question": "Can you give a different example for: how do you respond to constructive feedback?",
     "keywords": [
-      "feedback",
-      "listen",
-      "improve",
-      "action"
+      "growth mindset",
+      "thank the reviewer",
+      "reflect on suggestions",
+      "code quality improvement",
+      "tangible progress shown",
+      "professional maturity"
     ]
   },
   {
@@ -1920,10 +1996,12 @@
     "concept": "What achievement are you most proud of",
     "question": "Can you give a different example for: what achievement are you most proud of?",
     "keywords": [
-      "achievement",
-      "challenge",
-      "action",
-      "result"
+      "hackathon win or ranking",
+      "open source contribution",
+      "complex feature completed",
+      "academic milestone",
+      "team recognition",
+      "perseverance"
     ]
   },
   {
@@ -1934,10 +2012,12 @@
     "concept": "Tell me about a project you worked on.",
     "question": "Can you give a different example for: tell me about a project you worked on.?",
     "keywords": [
-      "project",
-      "role",
-      "technology",
-      "result"
+      "full-stack application",
+      "REST API integration",
+      "database design",
+      "user authentication",
+      "responsive frontend",
+      "live hosted demo"
     ]
   },
   {
@@ -1948,12 +2028,12 @@
     "concept": "What kind of work environment helps you perform at your best",
     "question": "What kind of work environment helps you perform at your best?",
     "keywords": [
-      "what",
-      "kind",
-      "of",
-      "work",
-      "environment",
-      "helps"
+      "collaborative team",
+      "continuous learning",
+      "open communication",
+      "psychological safety",
+      "ownership",
+      "constructive feedback"
     ]
   },
   {
@@ -1964,12 +2044,12 @@
     "concept": "What attracted you to this particular role",
     "question": "What attracted you to this particular role?",
     "keywords": [
-      "what",
-      "attracted",
-      "you",
-      "to",
-      "this",
-      "particular"
+      "scalable systems",
+      "hands-on responsibilities",
+      "mentorship opportunities",
+      "innovative tech stack",
+      "real-world user impact",
+      "career alignment"
     ]
   },
   {
@@ -1980,12 +2060,12 @@
     "concept": "Which technical or professional strength do you rely on most",
     "question": "Which technical or professional strength do you rely on most?",
     "keywords": [
-      "which",
-      "technical",
-      "or",
-      "professional",
-      "strength",
-      "do"
+      "analytical mindset",
+      "logical reasoning",
+      "quick grasping",
+      "structured debugging",
+      "attention to detail",
+      "consistency"
     ]
   },
   {
@@ -1996,12 +2076,12 @@
     "concept": "What skill are you currently trying to improve",
     "question": "What skill are you currently trying to improve?",
     "keywords": [
-      "what",
-      "skill",
-      "are",
-      "you",
-      "currently",
-      "trying"
+      "system design",
+      "cloud technologies",
+      "active listening",
+      "practice routine",
+      "mentorship guidance",
+      "practical projects"
     ]
   },
   {
@@ -2012,12 +2092,12 @@
     "concept": "How do you contribute when a team is divided on an approach",
     "question": "How do you contribute when a team is divided on an approach?",
     "keywords": [
-      "how",
-      "do",
-      "you",
-      "contribute",
-      "when",
-      "a"
+      "objective evaluation",
+      "pros and cons analysis",
+      "listening to viewpoints",
+      "data-driven tests",
+      "finding compromise",
+      "consensus building"
     ]
   },
   {
@@ -2028,12 +2108,12 @@
     "concept": "What would you do if you disagreed with a teammate about a technical decision",
     "question": "What would you do if you disagreed with a teammate about a technical decision?",
     "keywords": [
-      "what",
-      "would",
-      "you",
-      "do",
-      "if",
-      "you"
+      "benchmarks and evidence",
+      "technical proof of concept",
+      "trade-offs analysis",
+      "respectful discussion",
+      "team lead guidance",
+      "commit once decided"
     ]
   },
   {
@@ -2044,12 +2124,12 @@
     "concept": "How would you motivate a team that is losing confidence",
     "question": "How would you motivate a team that is losing confidence?",
     "keywords": [
-      "how",
-      "would",
-      "you",
-      "motivate",
-      "a",
-      "team"
+      "celebrate small wins",
+      "break down complexity",
+      "reassure strengths",
+      "lead by example",
+      "open retrospective",
+      "refocus on core goals"
     ]
   },
   {
@@ -2060,12 +2140,12 @@
     "concept": "Tell me about a mistake that taught you an important lesson.",
     "question": "Tell me about a mistake that taught you an important lesson.",
     "keywords": [
-      "tell",
-      "me",
-      "about",
-      "a",
-      "mistake",
-      "that"
+      "underestimated scope",
+      "better estimation techniques",
+      "early escalation",
+      "thorough validation",
+      "maturity",
+      "stronger development process"
     ]
   },
   {
@@ -2076,12 +2156,12 @@
     "concept": "How do you stay productive when several deadlines overlap",
     "question": "How do you stay productive when several deadlines overlap?",
     "keywords": [
-      "how",
-      "do",
-      "you",
-      "stay",
-      "productive",
-      "when"
+      "Eisenhower matrix",
+      "urgent vs important",
+      "negotiate scope if needed",
+      "deep work blocks",
+      "organized checklist",
+      "executed systematically"
     ]
   },
   {
@@ -2092,12 +2172,12 @@
     "concept": "How would you react if the requirements of your project changed suddenly",
     "question": "How would you react if the requirements of your project changed suddenly?",
     "keywords": [
-      "how",
-      "would",
-      "you",
-      "react",
-      "if",
-      "the"
+      "understand underlying business need",
+      "assess technical impact",
+      "refactor code cleanly",
+      "re-estimate timeline",
+      "collaborate with stakeholders",
+      "agile mindset"
     ]
   },
   {
@@ -2108,12 +2188,12 @@
     "concept": "Describe how you would approach a problem you have never seen before.",
     "question": "Describe how you would approach a problem you have never seen before.",
     "keywords": [
-      "describe",
-      "how",
-      "you",
-      "would",
-      "approach",
-      "a"
+      "break into smaller components",
+      "first principles thinking",
+      "research documentation and GitHub",
+      "prototype simplest case",
+      "iterative refinement",
+      "verify assumptions"
     ]
   },
   {
@@ -2124,12 +2204,11 @@
     "concept": "How would you explain a project delay to a stakeholder",
     "question": "How would you explain a project delay to a stakeholder?",
     "keywords": [
-      "how",
-      "would",
-      "you",
-      "explain",
-      "a",
-      "project"
+      "early transparent notification",
+      "state clear root cause",
+      "present mitigation options",
+      "revised realistic timeline",
+      "reassurance on quality and testing"
     ]
   },
   {
@@ -2140,12 +2219,12 @@
     "concept": "What type of role would you like to grow into over the next few years",
     "question": "What type of role would you like to grow into over the next few years?",
     "keywords": [
-      "what",
-      "type",
-      "of",
-      "role",
-      "would",
-      "you"
+      "full-stack or backend specialist",
+      "tech lead path",
+      "system architect",
+      "solving scalable challenges",
+      "impactful leadership",
+      "technical stewardship"
     ]
   },
   {
@@ -2156,12 +2235,12 @@
     "concept": "What would you research before attending an interview with a company",
     "question": "What would you research before attending an interview with a company?",
     "keywords": [
-      "what",
-      "would",
-      "you",
-      "research",
-      "before",
-      "attending"
+      "core products and architecture",
+      "engineering blog and GitHub",
+      "company mission and values",
+      "recent tech announcements",
+      "interview role requirements",
+      "business model"
     ]
   },
   {
@@ -2172,12 +2251,12 @@
     "concept": "What would you do if you noticed a teammate violating a company policy",
     "question": "What would you do if you noticed a teammate violating a company policy?",
     "keywords": [
-      "what",
-      "would",
-      "you",
-      "do",
-      "if",
-      "you"
+      "private conversation to understand",
+      "remind of security or policy risk",
+      "escalate if unresolved or critical",
+      "protect company assets",
+      "maintain professionalism",
+      "avoid gossip"
     ]
   },
   {
@@ -2188,12 +2267,12 @@
     "concept": "How do you decide what to learn when a technology is new to you",
     "question": "How do you decide what to learn when a technology is new to you?",
     "keywords": [
-      "how",
-      "do",
-      "you",
-      "decide",
-      "what",
-      "to"
+      "project requirements",
+      "industry adoption and community",
+      "fundamental architecture",
+      "official quickstart",
+      "practical utility",
+      "learning roadmap"
     ]
   },
   {
@@ -2204,12 +2283,12 @@
     "concept": "How do you estimate how long a task will take",
     "question": "How do you estimate how long a task will take?",
     "keywords": [
-      "how",
-      "do",
-      "you",
-      "estimate",
-      "how",
-      "long"
+      "break into atomic tasks",
+      "reference past similar work",
+      "buffer for testing and edge cases",
+      "consult senior engineer",
+      "iterative estimation",
+      "track velocity"
     ]
   },
   {
@@ -2220,12 +2299,12 @@
     "concept": "How do you react when feedback is different from your self-assessment",
     "question": "How do you react when feedback is different from your self-assessment?",
     "keywords": [
-      "how",
-      "do",
-      "you",
-      "react",
-      "when",
-      "feedback"
+      "pause and self-reflect",
+      "seek specific examples",
+      "understand reviewer perspective",
+      "identify blind spots",
+      "welcome opportunity to improve",
+      "adjust habits"
     ]
   },
   {
@@ -2236,12 +2315,12 @@
     "concept": "What accomplishment best demonstrates your ability to learn",
     "question": "What accomplishment best demonstrates your ability to learn?",
     "keywords": [
-      "what",
-      "accomplishment",
-      "best",
-      "demonstrates",
-      "your",
-      "ability"
+      "built app in unfamiliar tech stack",
+      "rapid prototyping under deadline",
+      "solved tough architectural bug",
+      "self-taught framework",
+      "successful deployment",
+      "high performance"
     ]
   },
   {
@@ -2252,12 +2331,12 @@
     "concept": "What was the most challenging part of a project you completed",
     "question": "What was the most challenging part of a project you completed?",
     "keywords": [
-      "what",
-      "was",
-      "the",
-      "most",
-      "challenging",
-      "part"
+      "complex async bugs or state management",
+      "database performance optimization",
+      "third-party API integration",
+      "systematic debugging",
+      "successful resolution",
+      "lessons learned"
     ]
   },
   {
@@ -2268,12 +2347,12 @@
     "concept": "What are three qualities you would bring to this role",
     "question": "What are three qualities you would bring to this role?",
     "keywords": [
-      "what",
-      "are",
-      "three",
-      "qualities",
-      "you",
-      "would"
+      "problem-solving agility",
+      "adaptability",
+      "consistency",
+      "team collaboration",
+      "curiosity",
+      "ownership mindset"
     ]
   },
   {
@@ -2284,12 +2363,11 @@
     "concept": "What motivates you to do your best work",
     "question": "What motivates you to do your best work?",
     "keywords": [
-      "what",
-      "motivates",
-      "you",
-      "to",
-      "do",
-      "your"
+      "solving difficult technical problems",
+      "seeing real user impact",
+      "continuous skill mastery",
+      "team collaboration and camaraderie",
+      "delivering high quality code"
     ]
   },
   {
@@ -2300,12 +2378,12 @@
     "concept": "Can you describe a situation where your strength made a difference",
     "question": "Can you describe a situation where your strength made a difference?",
     "keywords": [
-      "can",
-      "you",
-      "describe",
-      "a",
-      "situation",
-      "where"
+      "proactive initiative",
+      "systematic problem breakdown",
+      "resolved critical bottleneck",
+      "positive measurable outcome",
+      "milestone achieved",
+      "team recognition"
     ]
   },
   {
@@ -2316,12 +2394,12 @@
     "concept": "Tell me about a habit you changed to become more effective.",
     "question": "Tell me about a habit you changed to become more effective.",
     "keywords": [
-      "tell",
-      "me",
-      "about",
-      "a",
-      "habit",
-      "you"
+      "overcoming procrastination",
+      "daily planning and prioritization",
+      "Pomodoro focus sessions",
+      "calendar time-blocking",
+      "increased productivity",
+      "consistent discipline"
     ]
   },
   {
@@ -2332,12 +2410,12 @@
     "concept": "Tell me about a time you supported a teammate who was struggling.",
     "question": "Tell me about a time you supported a teammate who was struggling.",
     "keywords": [
-      "tell",
-      "me",
-      "about",
-      "a",
-      "time",
-      "you"
+      "empathetic approach",
+      "pair programming session",
+      "clarifying complex concepts",
+      "sharing workload during crunch",
+      "encouragement and patience",
+      "project delivered together"
     ]
   },
   {
@@ -2348,12 +2426,12 @@
     "concept": "How would you respond if a teammate misunderstood your feedback",
     "question": "How would you respond if a teammate misunderstood your feedback?",
     "keywords": [
-      "how",
-      "would",
-      "you",
-      "respond",
-      "if",
-      "a"
+      "clarify intent respectfully",
+      "speak one-on-one",
+      "take responsibility for communication gap",
+      "constructive and supportive tone",
+      "reassurance",
+      "strengthen working relationship"
     ]
   },
   {
@@ -2364,12 +2442,12 @@
     "concept": "What does good leadership mean to you",
     "question": "What does good leadership mean to you?",
     "keywords": [
-      "what",
-      "does",
-      "good",
-      "leadership",
-      "mean",
-      "to"
+      "servant leadership",
+      "empowering teammates",
+      "clear vision and expectations",
+      "accountability",
+      "empathy and listening",
+      "fostering team growth"
     ]
   },
   {
@@ -2380,12 +2458,12 @@
     "concept": "How do you recover after making an error in an important task",
     "question": "How do you recover after making an error in an important task?",
     "keywords": [
-      "how",
-      "do",
-      "you",
-      "recover",
-      "after",
-      "making"
+      "acknowledge mistake immediately",
+      "mitigate immediate impact",
+      "post-mortem analysis",
+      "implement safeguards to prevent recurrence",
+      "regain focus",
+      "learn and adapt"
     ]
   },
   {
@@ -2396,12 +2474,12 @@
     "concept": "What do you do when you receive an urgent task unexpectedly",
     "question": "What do you do when you receive an urgent task unexpectedly?",
     "keywords": [
-      "what",
-      "do",
-      "you",
-      "do",
-      "when",
-      "you"
+      "assess urgency and business impact",
+      "re-prioritize current task queue",
+      "inform stakeholders proactively",
+      "execute swiftly without panic",
+      "maintain quality",
+      "resume planned work"
     ]
   },
   {
@@ -2412,12 +2490,12 @@
     "concept": "Tell me about a time you had to learn a new tool quickly.",
     "question": "Tell me about a time you had to learn a new tool quickly.",
     "keywords": [
-      "tell",
-      "me",
-      "about",
-      "a",
-      "time",
-      "you"
+      "read official documentation",
+      "built working proof of concept",
+      "troubleshot errors independently",
+      "rapid comprehension",
+      "successfully integrated into project",
+      "shared knowledge with team"
     ]
   },
   {
@@ -2428,12 +2506,11 @@
     "concept": "What steps do you take before asking someone else for help",
     "question": "What steps do you take before asking someone else for help?",
     "keywords": [
-      "what",
-      "steps",
-      "do",
-      "you",
-      "take",
-      "before"
+      "examine error logs and stack traces",
+      "search documentation and StackOverflow",
+      "isolate reproducible minimal test case",
+      "prepare specific questions and tried solutions",
+      "respect colleague's time"
     ]
   },
   {
@@ -2444,12 +2521,12 @@
     "concept": "How do you make sure your written technical communication is clear",
     "question": "How do you make sure your written technical communication is clear?",
     "keywords": [
-      "how",
-      "do",
-      "you",
-      "make",
-      "sure",
-      "your"
+      "structured bullet points",
+      "clear PR descriptions with screenshots",
+      "reproduction steps",
+      "concise and polite language",
+      "context before details",
+      "proofread for clarity"
     ]
   },
   {
@@ -2460,12 +2537,12 @@
     "concept": "Which skills do you want to develop during your first year at work",
     "question": "Which skills do you want to develop during your first year at work?",
     "keywords": [
-      "which",
-      "skills",
-      "do",
-      "you",
-      "want",
-      "to"
+      "production code standards",
+      "CI/CD automated pipelines",
+      "cloud infrastructure and Docker",
+      "collaborative code reviews",
+      "scalable system design",
+      "domain business knowledge"
     ]
   },
   {
@@ -2476,12 +2553,11 @@
     "concept": "What factors do you consider when evaluating a company",
     "question": "What factors do you consider when evaluating a company?",
     "keywords": [
-      "what",
-      "factors",
-      "do",
-      "you",
-      "consider",
-      "when"
+      "engineering culture and excellence",
+      "steep learning curve",
+      "talented and supportive teammates",
+      "impactful product mission",
+      "work-life balance and ethical standards"
     ]
   },
   {
@@ -2492,12 +2568,11 @@
     "concept": "How would you handle a situation where meeting a deadline conflicts with quality",
     "question": "How would you handle a situation where meeting a deadline conflicts with quality?",
     "keywords": [
-      "how",
-      "would",
-      "you",
-      "handle",
-      "a",
-      "situation"
+      "prioritize core stability and security",
+      "transparent discussion on scope reduction",
+      "negotiate non-critical features",
+      "prevent technical debt",
+      "agree on MVP release with fast follow-up"
     ]
   },
   {
@@ -2508,12 +2583,11 @@
     "concept": "How do you turn something you learned into practical skill",
     "question": "How do you turn something you learned into practical skill?",
     "keywords": [
-      "how",
-      "do",
-      "you",
-      "turn",
-      "something",
-      "you"
+      "apply knowledge to real project",
+      "encounter and debug edge cases",
+      "request code review feedback",
+      "benchmark performance",
+      "write reusable libraries or modules"
     ]
   },
   {
@@ -2524,12 +2598,11 @@
     "concept": "What do you do when an important task takes longer than expected",
     "question": "What do you do when an important task takes longer than expected?",
     "keywords": [
-      "what",
-      "do",
-      "you",
-      "do",
-      "when",
-      "an"
+      "communicate delay proactively",
+      "re-assess bottlenecks and root causes",
+      "request senior guidance or pair program",
+      "cut non-essential complexity",
+      "focused sprint to completion"
     ]
   },
   {
@@ -2540,12 +2613,11 @@
     "concept": "Tell me about a time feedback changed the way you worked.",
     "question": "Tell me about a time feedback changed the way you worked.",
     "keywords": [
-      "tell",
-      "me",
-      "about",
-      "a",
-      "time",
-      "feedback"
+      "received feedback on code modularity",
+      "adopted unit testing and TDD habits",
+      "improved documentation practices",
+      "measurable code quality gain",
+      "grateful for constructive guidance"
     ]
   },
   {
@@ -2556,12 +2628,11 @@
     "concept": "Which academic or project achievement are you proud of and why",
     "question": "Which academic or project achievement are you proud of and why?",
     "keywords": [
-      "which",
-      "academic",
-      "or",
-      "project",
-      "achievement",
-      "are"
+      "capstone project completion",
+      "solved real-world problem",
+      "clean scalable software architecture",
+      "high grade or faculty recognition",
+      "invaluable teamwork experience"
     ]
   },
   {
@@ -2572,12 +2643,11 @@
     "concept": "How did you divide responsibilities in a team project",
     "question": "How did you divide responsibilities in a team project?",
     "keywords": [
-      "how",
-      "did",
-      "you",
-      "divide",
-      "responsibilities",
-      "in"
+      "mapped tasks to member strengths",
+      "defined clear module interfaces",
+      "agreed on API contracts early",
+      "scheduled regular sync check-ins",
+      "seamless integration with fewer merge conflicts"
     ]
   },
   {
@@ -2588,12 +2658,12 @@
     "concept": "How would your classmates describe your working style",
     "question": "How would your classmates describe your working style?",
     "keywords": [
-      "how",
-      "would",
-      "your",
-      "classmates",
-      "describe",
-      "your"
+      "dependable and punctual",
+      "collaborative and supportive",
+      "organized and systematic",
+      "calm under pressure",
+      "detail-oriented",
+      "approachable team member"
     ]
   },
   {
@@ -2604,12 +2674,11 @@
     "concept": "What would make you excited to join a company",
     "question": "What would make you excited to join a company?",
     "keywords": [
-      "what",
-      "would",
-      "make",
-      "you",
-      "excited",
-      "to"
+      "strong engineering-first culture",
+      "innovative products at scale",
+      "clear career growth path",
+      "talented teammates to learn from",
+      "collaborative and inclusive environment"
     ]
   },
   {
@@ -2620,12 +2689,12 @@
     "concept": "Which strength would your teammates mention first about you",
     "question": "Which strength would your teammates mention first about you?",
     "keywords": [
-      "which",
-      "strength",
-      "would",
-      "your",
-      "teammates",
-      "mention"
+      "reliability and follow-through",
+      "always willing to help",
+      "clear communication",
+      "staying calm during outages",
+      "hardworking dedication",
+      "solution-oriented mindset"
     ]
   },
   {
@@ -2636,12 +2705,12 @@
     "concept": "How do you make sure a weakness does not affect your work",
     "question": "How do you make sure a weakness does not affect your work?",
     "keywords": [
-      "how",
-      "do",
-      "you",
-      "make",
-      "sure",
-      "a"
+      "use checklists and templates",
+      "seek peer code review early",
+      "set automated calendar reminders",
+      "ask clarifying questions early",
+      "maintain accountability",
+      "track progress systematically"
     ]
   },
   {
@@ -2652,12 +2721,12 @@
     "concept": "How do you keep communication clear when working in a group",
     "question": "How do you keep communication clear when working in a group?",
     "keywords": [
-      "how",
-      "do",
-      "you",
-      "keep",
-      "communication",
-      "clear"
+      "regular daily standups",
+      "documented decisions in Notion or Jira",
+      "concise Slack updates",
+      "active listening",
+      "clear milestone tracking",
+      "complete transparency"
     ]
   },
   {
@@ -2668,12 +2737,12 @@
     "concept": "Describe how you would resolve a disagreement without delaying a project.",
     "question": "Describe how you would resolve a disagreement without delaying a project.",
     "keywords": [
-      "describe",
-      "how",
-      "you",
-      "would",
-      "resolve",
-      "a"
+      "timebox technical discussion",
+      "focus on MVP requirements",
+      "consult senior tech lead for tie-breaker",
+      "reach pragmatic compromise",
+      "keep momentum moving forward",
+      "iterate post-launch"
     ]
   },
   {
@@ -2684,12 +2753,12 @@
     "concept": "Tell me about a time you took responsibility without being asked.",
     "question": "Tell me about a time you took responsibility without being asked.",
     "keywords": [
-      "tell",
-      "me",
-      "about",
-      "a",
-      "time",
-      "you"
+      "spotted an unhandled bug or gap",
+      "proactive initiative to resolve",
+      "wrote missing documentation",
+      "automated manual repetitive step",
+      "prevented downstream delay",
+      "saved team valuable hours"
     ]
   },
   {
@@ -2700,12 +2769,12 @@
     "concept": "Describe how you would handle a project that did not meet its goal.",
     "question": "Describe how you would handle a project that did not meet its goal.",
     "keywords": [
-      "describe",
-      "how",
-      "you",
-      "would",
-      "handle",
-      "a"
+      "conduct blameless retrospective",
+      "review objective metrics and data",
+      "identify key failure points",
+      "extract constructive takeaways",
+      "formulate actionable improvements",
+      "pivot strategically"
     ]
   },
   {
@@ -2716,12 +2785,11 @@
     "concept": "How do you maintain accuracy while working under time pressure",
     "question": "How do you maintain accuracy while working under time pressure?",
     "keywords": [
-      "how",
-      "do",
-      "you",
-      "maintain",
-      "accuracy",
-      "while"
+      "run automated test suites",
+      "follow strict deployment checklist",
+      "avoid hasty shortcuts",
+      "double-check critical calculations and queries",
+      "maintain methodical calm process"
     ]
   },
   {
@@ -2732,12 +2800,12 @@
     "concept": "How do you adjust when your original plan no longer works",
     "question": "How do you adjust when your original plan no longer works?",
     "keywords": [
-      "how",
-      "do",
-      "you",
-      "adjust",
-      "when",
-      "your"
+      "analyze new constraints calmly",
+      "brainstorm viable alternative plans",
+      "adopt agile mindset",
+      "consult team for input",
+      "execute new path decisively",
+      "document lessons learned"
     ]
   },
   {
@@ -2748,12 +2816,11 @@
     "concept": "Tell me about a situation where you compared multiple solutions before deciding.",
     "question": "Tell me about a situation where you compared multiple solutions before deciding.",
     "keywords": [
-      "tell",
-      "me",
-      "about",
-      "a",
-      "situation",
-      "where"
+      "benchmarked latency and memory",
+      "compared time and space complexity",
+      "evaluated code maintainability",
+      "built decision matrix",
+      "justified chosen architecture with trade-offs"
     ]
   },
   {
@@ -2764,12 +2831,11 @@
     "concept": "What would you do if you realized your explanation was confusing someone",
     "question": "What would you do if you realized your explanation was confusing someone?",
     "keywords": [
-      "what",
-      "would",
-      "you",
-      "do",
-      "if",
-      "you"
+      "pause and read listener engagement",
+      "ask where confusion began",
+      "switch to a simple diagram or analogy",
+      "eliminate jargon terms",
+      "confirm understanding before proceeding"
     ]
   },
   {
@@ -2780,12 +2846,11 @@
     "concept": "How does this opportunity fit into your career plans",
     "question": "How does this opportunity fit into your career plans?",
     "keywords": [
-      "how",
-      "does",
-      "this",
-      "opportunity",
-      "fit",
-      "into"
+      "provides deep practical engineering exposure",
+      "mentorship from experienced engineers",
+      "aligns with backend and system interests",
+      "strong career foundation",
+      "long-term commitment to company mission"
     ]
   },
   {
@@ -2796,12 +2861,12 @@
     "concept": "What do you expect from a good manager",
     "question": "What do you expect from a good manager?",
     "keywords": [
-      "what",
-      "do",
-      "you",
-      "expect",
-      "from",
-      "a"
+      "clear goal expectations",
+      "regular constructive feedback",
+      "unblocking obstacles",
+      "long-term career mentorship",
+      "trust and psychological safety",
+      "autonomy to solve problems"
     ]
   },
   {
@@ -2812,12 +2877,11 @@
     "concept": "What would you do if you were asked to hide an important project issue",
     "question": "What would you do if you were asked to hide an important project issue?",
     "keywords": [
-      "what",
-      "would",
-      "you",
-      "do",
-      "if",
-      "you"
+      "stand firmly by honesty and ethics",
+      "explain technical and business risks of hiding",
+      "document issue factually and transparently",
+      "escalate to appropriate leadership",
+      "collaborate to fix the issue proactively"
     ]
   },
   {
@@ -2828,12 +2892,11 @@
     "concept": "What is the most effective learning method for you",
     "question": "What is the most effective learning method for you?",
     "keywords": [
-      "what",
-      "is",
-      "the",
-      "most",
-      "effective",
-      "learning"
+      "learning by building projects",
+      "hands-on coding and debugging",
+      "explaining concepts to peers",
+      "reading official documentation",
+      "active experimentation and trial"
     ]
   },
   {
@@ -2844,12 +2907,11 @@
     "concept": "How do you decide what to work on first when everything seems important",
     "question": "How do you decide what to work on first when everything seems important?",
     "keywords": [
-      "how",
-      "do",
-      "you",
-      "decide",
-      "what",
-      "to"
+      "align with sprint and business objectives",
+      "evaluate blocker and customer impact",
+      "tackle highest impact tasks first",
+      "clarify priorities with manager",
+      "execute in organized sequence"
     ]
   },
   {
@@ -2860,12 +2922,11 @@
     "concept": "How would you ask a manager for useful feedback",
     "question": "How would you ask a manager for useful feedback?",
     "keywords": [
-      "how",
-      "would",
-      "you",
-      "ask",
-      "a",
-      "manager"
+      "schedule dedicated 1-on-1 check-in",
+      "ask specific targeted questions on performance",
+      "request concrete areas for improvement",
+      "take notes with open mind",
+      "create action plan and follow up"
     ]
   },
   {
@@ -2876,12 +2937,11 @@
     "concept": "What result have you achieved through consistent effort",
     "question": "What result have you achieved through consistent effort?",
     "keywords": [
-      "what",
-      "result",
-      "have",
-      "you",
-      "achieved",
-      "through"
+      "mastered core algorithms and data structures",
+      "maintained daily problem-solving habit",
+      "built portfolio of full-stack projects",
+      "significant improvement in code quality",
+      "interview readiness and confidence"
     ]
   },
   {
@@ -2892,12 +2952,11 @@
     "concept": "What would you improve if you could rebuild one of your projects",
     "question": "What would you improve if you could rebuild one of your projects?",
     "keywords": [
-      "what",
-      "would",
-      "you",
-      "improve",
-      "if",
-      "you"
+      "modular decoupled architecture",
+      "comprehensive unit and integration tests",
+      "database indexing and Redis caching",
+      "robust error handling and logging",
+      "strict security and auth best practices"
     ]
   },
   {

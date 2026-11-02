@@ -10,7 +10,7 @@ from pathlib import Path
 import requests
 from flask import Flask, jsonify, render_template, request
 
-from evaluation import keyword_score
+from evaluation import keyword_score, match_concept, normalize
 from rag import RAGStore
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -79,11 +79,11 @@ def clean_list(value, limit=6):
     return out[:limit]
 
 
-def local_evaluation(answer, keywords):
+def local_evaluation(answer, keywords, interview_type="CS"):
     score = keyword_score(answer, keywords)
-    answer_n = answer.lower()
-    matched = [k for k in keywords if k.lower() in answer_n]
-    missing = [k for k in keywords if k.lower() not in answer_n]
+    answer_n = normalize(answer)
+    matched = [k for k in keywords if match_concept(k, answer_n)]
+    missing = [k for k in keywords if not match_concept(k, answer_n)]
     if score >= 9:
         rating = "Excellent"
     elif score >= 8:
@@ -94,6 +94,8 @@ def local_evaluation(answer, keywords):
         rating = "Developing"
     else:
         rating = "Needs Improvement"
+
+    is_hr = str(interview_type).upper() == "HR"
     strengths = []
     if matched:
         strengths.append("You addressed: " + ", ".join(matched[:3]) + ".")
@@ -103,8 +105,13 @@ def local_evaluation(answer, keywords):
         strengths.append("You gave a direct response to the question.")
     suggestions = []
     if missing:
-        suggestions.append("Cover the missing concepts: " + ", ".join(missing[:3]) + ".")
-    suggestions.append("Add a short example or use case to make the explanation interview-ready.")
+        term = "behavioral answer concepts" if is_hr else "missing concepts"
+        suggestions.append(f"Cover the {term}: " + ", ".join(missing[:3]) + ".")
+    suggestions.append(
+        "Use the STAR method (Situation → Task → Action → Result) with concrete examples."
+        if is_hr
+        else "Add a short example or use case to make the explanation interview-ready."
+    )
     return {
         "score": score,
         "rating": rating,
@@ -113,16 +120,28 @@ def local_evaluation(answer, keywords):
         "missing_concepts": missing[:6],
         "feedback": f"Instant preliminary evaluation: {len(matched)} of {len(keywords)} expected concepts were matched.",
         "suggestions": suggestions[:2],
-        "interview_tip": "Use a clear structure: definition → key points → example → conclusion.",
+        "interview_tip": (
+            "Use the STAR method: Situation → Task → Action → Result."
+            if is_hr
+            else "Use a clear structure: definition → key points → example → conclusion."
+        ),
     }
 
 
-def ai_evaluation_job(job_id, question, answer, keywords, concept):
-    prompt = f"""You are a placement interviewer. Evaluate this answer.
+def ai_evaluation_job(job_id, question, answer, keywords, concept, interview_type=""):
+    is_hr = (str(interview_type).upper() == "HR") or ("HR" in str(concept))
+    role_desc = "senior HR and behavioral placement interviewer" if is_hr else "placement interviewer"
+    rubric = (
+        "Look for STAR method (Situation, Task, Action, Result), communication clarity, ownership, and practical impact."
+        if is_hr
+        else "Look for technical accuracy, core principles, and practical examples."
+    )
+    prompt = f"""You are a {role_desc}. Evaluate this answer.
 Question: {question}
 Concept: {concept}
-Expected concepts: {', '.join(keywords)}
+Expected answer concepts: {', '.join(keywords)}
 Student answer: {answer}
+Evaluation rubric: {rubric}
 
 Return ONLY JSON. Be specific and fair. Score 0-10.
 Include: rating, 1-2 strengths, covered concepts, important missing/corrective concepts, 1-2 actionable suggestions, concise reason, one interview tip.
@@ -137,7 +156,12 @@ JSON: {{"score":0,"rating":"Developing","strengths":[],"covered_concepts":[],"mi
         result["missing_concepts"] = clean_list(result.get("missing_concepts", []), 6)
         result["suggestions"] = clean_list(result.get("suggestions", []), 4)
         result["feedback"] = str(result.get("feedback", "AI evaluation completed.")).strip()
-        result["interview_tip"] = str(result.get("interview_tip", "Use definition → key points → example.")).strip()
+        result["interview_tip"] = str(
+            result.get(
+                "interview_tip",
+                "Use the STAR method: Situation → Task → Action → Result." if is_hr else "Use definition → key points → example."
+            )
+        ).strip()
         with evaluation_lock:
             evaluation_jobs[job_id] = {"status": "done", "result": result, "mode": "gemma4_background"}
     except Exception as e:
@@ -209,16 +233,17 @@ def evaluate_answer():
     answer = str(data.get("answer", "")).strip()
     keywords = clean_list(data.get("keywords", []), 8)
     concept = str(data.get("concept", "")).strip()
+    interview_type = str(data.get("interview_type", "CS")).strip()
     if not answer:
         return jsonify({"success": False, "error": "Please enter an answer."}), 400
 
     # Return the useful preliminary evaluation immediately. Gemma 4 continues
     # in the background and the browser upgrades this result when ready.
-    result = local_evaluation(answer, keywords)
+    result = local_evaluation(answer, keywords, interview_type=interview_type)
     job_id = uuid.uuid4().hex
     with evaluation_lock:
         evaluation_jobs[job_id] = {"status": "processing"}
-    threading.Thread(target=ai_evaluation_job, args=(job_id, question, answer, keywords, concept), daemon=True).start()
+    threading.Thread(target=ai_evaluation_job, args=(job_id, question, answer, keywords, concept, interview_type), daemon=True).start()
     latency = round(time.perf_counter() - start, 3)
     return jsonify({"success": True, "result": result, "evaluation_latency_seconds": latency, "mode": "instant+gemma-background", "job_id": job_id})
 

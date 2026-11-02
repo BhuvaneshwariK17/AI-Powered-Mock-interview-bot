@@ -1337,6 +1337,7 @@ async function submitAnswer() {
         question: q.question,
         concept: q.concept,
         keywords: q.keywords,
+        interview_type: q.interview_type || State.interview.type || (DOM.typeEl ? DOM.typeEl.value : "CS"),
         answer
       })
     });
