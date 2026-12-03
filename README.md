@@ -191,7 +191,7 @@ python app.py
 ## 💡 Viva & Project Defense Guide
 
 * **RAG vs. Fine-Tuning:**
-  * *Accurate statement:* "We use the curated 400-question dataset as an external grounded knowledge base using ChromaDB and `nomic-embed-text`. The LLM is **not** fine-tuned on the dataset; instead, RAG prevents hallucinations and guarantees that questions reflect real campus placement standards."
+  * *Accurate statement:* "We use the curated 300-question dataset as an external grounded knowledge base using ChromaDB and `nomic-embed-text`. The LLM is **not** fine-tuned on the dataset; instead, RAG prevents hallucinations and guarantees that questions reflect real campus placement standards."
 * **Hybrid Evaluation Architecture:**
   * "To ensure a smooth, lag-free user experience on consumer hardware, answer evaluation uses a two-tier strategy: an instant concept-and-synonym preliminary score returned in under 50ms, followed by an asynchronous background evaluation job by Gemma 4 that provides deep qualitative feedback without freezing the UI."
 * **Behavioral / HR Scoring:**
